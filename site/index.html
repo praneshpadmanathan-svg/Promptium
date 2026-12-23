@@ -163,12 +163,13 @@ h2 i.s{font-size:1.1em}
 #cats .pin{display:flex;flex-direction:column;justify-content:center;gap:5vh;padding-top:56px}
 .ch{text-align:center;padding:0 22px;flex:none}
 .track{display:flex;gap:22px;padding:0 8vw;will-change:transform;width:max-content;flex:none}
-.cc{flex:none;width:min(380px,74vw,62vh);height:min(48vh,440px);border-radius:28px;position:relative;overflow:hidden;background:#111;box-shadow:0 0 0 1px #ffffff1f}
+.cc{flex:none;width:min(360px,74vw,56vh);border-radius:26px;position:relative;overflow:hidden;background:var(--card);box-shadow:0 0 0 1px #ffffff1f;display:flex;flex-direction:column}
+.cc .pvw{position:relative;height:min(34vh,300px);background:var(--g);overflow:hidden}
 .cc iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
-.cc .lab{position:absolute;inset:auto 0 0;padding:24px;background:linear-gradient(#0000,#000d)}
+.cc .lab{padding:18px 22px 20px;border-top:1px solid var(--line)}
 .cc .lab small{font-size:13px;color:#f5f5f7a6}
-.cc .lab h3{margin:4px 0 0;font-size:30px;letter-spacing:-.04em;font-weight:600}
-.prog{position:absolute;left:50%;bottom:4vh;translate:-50% 0;width:min(260px,50vw);height:2px;border-radius:2px;background:#ffffff1f;overflow:hidden}
+.cc .lab h3{margin:4px 0 0;font-size:26px;letter-spacing:-.04em;font-weight:600}
+.prog{position:relative;margin:0 auto;flex:none;width:min(260px,50vw);height:2px;border-radius:2px;background:#ffffff1f;overflow:hidden}
 .prog i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0)}
 
 /* 7 cta */
@@ -241,7 +242,7 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
 <div class="cur" id="cur"><span>View</span></div><i class="dot" id="dot"></i>
 <i class="bar-top" id="bt"></i>
 <div class="tint" id="tint"></div><canvas class="fall" id="fallR" aria-hidden="true"></canvas><canvas class="fall" id="fallL" aria-hidden="true"></canvas>
-<nav id="nav"><a class="logo" href="./"><b></b>Promptium</a><div class="r"><a class="hide" href="#feat">Why Promptium</a><a class="hide" href="llms.txt">For AI agents</a><a class="btn p sm mag" href="library.html">Open library</a></div></nav>
+<nav id="nav"><a class="logo" href="./"><b></b>Promptium</a><div class="r"><a class="hide" href="#feat">Why Promptium</a><a class="hide" href="#ai">How it works</a><a class="btn p sm mag" href="library.html">Open library</a></div></nav>
 
 <section class="scene" id="hero"><div class="pin">
   <canvas id="gl" aria-hidden="true"></canvas><div class="vig"></div>
@@ -280,7 +281,7 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
     <div class="f w2" style="--g:linear-gradient(135deg,#ff375f,#5e5ce6)"><span class="stat">513</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3l14 9-14 9z"/></svg></div><h3>Every preview is live</h3><p>Backgrounds, shaders, particles, cursor trails, text, fonts, buttons, loaders, 3D and scroll effects. All 513 run in the page, at full quality.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#0a84ff,#64d2ff)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><h3>One link per effect</h3><p>A clean Markdown spec any AI can read: the code, the settings and how to fit it into your stack.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#30d158,#64d2ff)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></div><h3>Copy-ready prompts</h3><p>One tap copies a prompt with the code inside, written to adapt the effect to React, Vue or plain HTML.</p></div>
-    <div class="f" style="--g:linear-gradient(135deg,#bf5af2,#ff375f)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg></div><h3>Built for agents</h3><p>An <code>llms.txt</code> index lets coding agents find and fetch any effect on their own.</p></div>
+    <div class="f" style="--g:linear-gradient(135deg,#bf5af2,#ff375f)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg></div><h3>Built for AI agents</h3><p>A built-in index lets coding agents like Claude Code or Cursor find and use any effect on their own.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#ff9f0a,#ff375f)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7L9 18l-5-5"/></svg></div><h3>Zero dependencies</h3><p>Plain HTML, CSS and JavaScript. Nothing to install, nothing to bloat your bundle.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#5e5ce6,#30d158)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 12h6M12 9v6"/></svg></div><h3>Free under MIT</h3><p>Use any effect in personal or commercial work. The fonts are open licensed too.</p></div>
   </div>
@@ -295,10 +296,10 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
 
 <section id="end"><div class="in">
   <h2 class="reveal">Start<br><i class="s grad">building.</i></h2>
-  <div class="cta reveal"><a class="btn p mag" href="library.html">Open the library <em>&rarr;</em></a><a class="btn g mag" href="llms.txt">Read llms.txt</a></div>
+  <div class="cta reveal"><a class="btn p mag" href="library.html">Open the library <em>&rarr;</em></a><a class="btn g mag" href="#ai">See how it works</a></div>
 </div></section>
 
-<footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="library.html">Library</a> · <a href="legal.html">License &amp; legal</a> · <a href="legal.html#privacy">Privacy</a> · <a href="llms.txt">llms.txt</a></span></div></footer>
+<footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="library.html">Library</a> · <a href="legal.html">License &amp; legal</a> · <a href="legal.html#privacy">Privacy</a> · <a href="llms.txt">AI index</a></span></div></footer>
 
 <script>
 const $=s=>document.querySelector(s),ORIGIN="https://promptium-jet.vercel.app",TOTAL=513,CC={"Backgrounds": 50, "Shaders": 72, "Particles": 44, "Cursor & Trails": 28, "Text": 55, "Fonts": 52, "Buttons & Hover": 119, "Loaders": 49, "3D": 26, "Scroll": 18};
@@ -344,7 +345,7 @@ const unload=el=>{if(!el.__l)return;el.__l=0;const i=el.querySelector('iframe');
 
 // ---- categories track ----
 const PICK={'Backgrounds':'mesh-gradient','Shaders':'liquid-shader','Particles':'galaxy','Cursor & Trails':'spotlight','Text':'scramble-text','Fonts':'shimmer-text','Buttons & Hover':'neon-button','Loaders':'orbits','3D':'tilting-tiles','Scroll':'dot-wave'};
-const track=$('#track'),ccs=CATS.map((c,i)=>{const a=document.createElement('a');a.className='cc';a.href='library.html';a.style.background=`linear-gradient(135deg,${HUE[i%HUE.length]})`;a.innerHTML=`<div class="lab"><small>${CC[c]} effects</small><h3>${c.replace('&','&amp;')}</h3></div>`;a.__s=PICK[c]||'aurora';track.appendChild(a);return a});
+const track=$('#track'),ccs=CATS.map((c,i)=>{const a=document.createElement('a');a.className='cc';a.href='library.html';a.style.setProperty('--g',`linear-gradient(135deg,${HUE[i%HUE.length]})`);a.innerHTML=`<div class="pvw"></div><div class="lab"><small>${CC[c]} effects</small><h3>${c.replace('&','&amp;')}</h3></div>`;a.__s=PICK[c]||'aurora';track.appendChild(a);return a});
 
 // ---- ai demo ----
 const LINK=`${base.replace(/^https?:\/\//,'')}/fx/aurora.md`,REPLY='Reading the Aurora spec. I added <code>components/Aurora.tsx</code> behind your hero, sized to the section and paused for reduced motion. Here it is running:';
@@ -378,7 +379,7 @@ function frame(){Y=TY;if(Y===LY&&innerWidth===LW){requestAnimationFrame(frame);r
   const st=p<.1?0:p<.36?1:p<.78?2:3;steps.forEach((li,i)=>li.classList.toggle('on',i<=st))}else unload($('#pv'));
  // horizontal categories
  if(inView(S.cats,.2)){const p=prog(S.cats),max=track.scrollWidth-vw;track.style.transform=`translate3d(${(-ease(ss(.05,.95,p))*max).toFixed(1)}px,0,0)`;$('#pg').style.transform=`scaleX(${p})`;
-  ccs.forEach(c=>{const r=c.getBoundingClientRect();(r.right>-200&&r.left<vw+200)?loadIn(c,c.__s):unload(c)})}else ccs.forEach(unload);
+  ccs.forEach(c=>{const r=c.getBoundingClientRect();(r.right>-200&&r.left<vw+200)?loadIn(c.firstChild,c.__s):unload(c.firstChild)})}else ccs.forEach(c=>unload(c.firstChild));
  requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 
