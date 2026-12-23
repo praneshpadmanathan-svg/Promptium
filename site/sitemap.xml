@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://promptium-jet.vercel.app/</loc></url>
+<url><loc>https://promptium-jet.vercel.app/library.html</loc></url>
 <url><loc>https://promptium-jet.vercel.app/llms.txt</loc></url>
 <url><loc>https://promptium-jet.vercel.app/legal.html</loc></url>
 <url><loc>https://promptium-jet.vercel.app/fx/aurora.md</loc></url>

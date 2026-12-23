@@ -74,9 +74,10 @@ for c in CATS:
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
 open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
-urls = [ORIGIN + "/", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
+shutil.copytree(os.path.join(os.path.dirname(__file__), "fonts"), os.path.join(OUT, "fonts"))
 for extra in ("legal.html","LICENSE.txt"):
     t = open(os.path.join(os.path.dirname(__file__), extra)).read()
     t = t.replace('<a href="mailto:__CONTACT__">__CONTACT__</a>', f'<a href="mailto:{CONTACT}">{CONTACT}</a>' if CONTACT else 'the site owner (a contact email will be listed here before launch)')
@@ -95,5 +96,9 @@ idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
           .replace("__CATS__", json.dumps(CATS))
           .replace("__ORIGIN__", ORIGIN)
           .replace("__STATIC__", "".join(f'<li><a href="fx/{f["slug"]}.md">{html.escape(f["name"])}</a> ({html.escape(f["cat"])})</li>' for f in FX)))
-open(os.path.join(OUT, "index.html"), "w").write(idx)
+open(os.path.join(OUT, "library.html"), "w").write(idx)
+home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read()
+home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
+            .replace("__CATCOUNTS__", json.dumps(counts)))
+open(os.path.join(OUT, "index.html"), "w").write(home)
 print(len(FX), "effects", counts)

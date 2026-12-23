@@ -7,7 +7,7 @@
 <meta name="claude:search" content="A minimal, premium gallery of __COUNT__ live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects. Each card plays live; open one to see it full size, read its code and copy an AI-ready prompt or link. Like a component library or effects gallery for developers and AI coding tools.">
 <meta name="description" content="Promptium is a library of __COUNT__ copy-ready web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects and loaders. Give any AI a link and it builds the effect for you.">
 <meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, loaders, ui animations, ai prompts, vibe coding">
-<link rel="canonical" href="__ORIGIN__/">
+<link rel="canonical" href="__ORIGIN__/library.html">
 <link rel="alternate" type="text/plain" title="LLM index" href="llms.txt">
 <meta property="og:title" content="Promptium · Web effects, ready for AI">
 <meta property="og:description" content="__COUNT__ live effects. One link, and your AI builds it.">
@@ -15,16 +15,19 @@
 <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:url" content="__ORIGIN__/">
+<meta property="og:url" content="__ORIGIN__/library.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff375f'/%3E%3Cstop offset='.5' stop-color='%235e5ce6'/%3E%3Cstop offset='1' stop-color='%2364d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
 <style>
+@font-face{font-family:"Geist";src:url(fonts/Geist-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--bg:#fbfbfd;--fg:#1d1d1f;--mute:#6e6e73;--btn:#0071e3;--line:#d2d2d7;--card:#fff;--chip:#e8e8ed;--accent:#0071e3;--nav:rgba(251,251,253,.72);--shadow:0 2px 6px rgba(0,0,0,.04),0 12px 32px rgba(0,0,0,.06)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#f5f5f7;--mute:#86868b;--line:#2c2c2e;--card:#111113;--chip:#1c1c1e;--accent:#2997ff;--btn:#0071e3;--nav:rgba(0,0,0,.72);--shadow:0 0 0 1px #ffffff12}}
 :root[data-theme="dark"]{--bg:#000;--fg:#f5f5f7;--mute:#86868b;--line:#2c2c2e;--card:#111113;--chip:#1c1c1e;--accent:#2997ff;--btn:#0071e3;--nav:rgba(0,0,0,.72);--shadow:0 0 0 1px #ffffff12}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",system-ui,sans-serif;font-feature-settings:"ss01","cv11";-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
@@ -46,8 +49,10 @@ nav .links a:hover{color:var(--fg)}
 .brand i{width:clamp(34px,4.4vw,46px);aspect-ratio:1;border-radius:12px;background:#000;display:grid;place-items:center;box-shadow:0 6px 20px #0003}
 .brand i::after{content:"";width:46%;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);animation:spin 6s linear infinite}
 .eyebrow{font-size:17px;font-weight:600;background:linear-gradient(90deg,#ff375f,#5e5ce6 50%,#0a84ff);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
-h1{text-align:center;width:100%;font-size:clamp(36px,8vw,96px);line-height:1.02;letter-spacing:-.045em;font-weight:700;margin:0}
-h1 span{color:var(--mute)}
+h1{text-align:center;width:100%;font-size:clamp(40px,8.4vw,104px);line-height:.98;letter-spacing:-.055em;font-weight:600;margin:0}
+h1>span,h1 .it{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.025em;font-size:1.12em}
+h1 .it span{background:linear-gradient(100deg,var(--mute) 20%,var(--fg) 45%,#5e5ce6 55%,var(--mute) 80%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards,sheen 7s linear 1.4s infinite}
+@keyframes sheen{to{background-position:-250% 0}}
 .sub{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--mute);max-width:640px;margin:22px auto 0;font-weight:400;letter-spacing:-.015em}
 .search{display:block;width:100%;margin:40px auto 0;max-width:520px;position:relative}
 .search input{width:100%;height:52px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:17px;padding:0 22px 0 50px;outline:none;transition:border-color .2s,box-shadow .2s}
@@ -168,22 +173,59 @@ summary::after{transition:transform .3s}details[open] summary::after{transform:r
 .top{position:fixed;right:22px;bottom:22px;z-index:15;width:44px;height:44px;border-radius:50%;border:0;background:var(--fg);color:var(--bg);font-size:18px;cursor:pointer;opacity:0;translate:0 16px;transition:opacity .3s,translate .4s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
 .top.on{opacity:1;translate:none;pointer-events:auto}.top:hover{translate:0 -3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.card,.reveal{opacity:1;transform:none;translate:none}.hero h1 .w>span{transform:none}}
+
+/* ---- search, v2 ---- */
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.search{z-index:5}
+.search .ring{position:absolute;inset:-1.5px;border-radius:999px;background:conic-gradient(from var(--a),#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);opacity:0;transition:opacity .4s;animation:ring 4s linear infinite;pointer-events:none}
+.search .ring::after{content:"";position:absolute;inset:-10px;border-radius:inherit;background:inherit;filter:blur(18px);opacity:.35}
+@keyframes ring{to{--a:1turn}}
+.search:focus-within .ring{opacity:1}
+.search input{position:relative;border-color:var(--line)}
+.search input:focus{border-color:transparent}
+.search svg{z-index:1;transition:color .3s,transform .4s cubic-bezier(.3,1.5,.5,1)}
+.search:focus-within svg{color:var(--accent);transform:scale(1.1) rotate(-8deg)}
+.search input::-webkit-search-cancel-button{display:none}
+.search kbd{z-index:1}
+.search .cnt{position:absolute;right:54px;top:16px;z-index:1;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;opacity:0;transition:opacity .2s}
+.search.has .cnt{opacity:1}.search.has kbd{opacity:0}
+.clr{position:absolute;z-index:1;right:14px;top:13px;width:26px;height:26px;border:0;border-radius:50%;background:var(--chip);color:var(--mute);font-size:11px;cursor:pointer;opacity:0;scale:.6;transition:opacity .2s,scale .3s cubic-bezier(.3,1.6,.5,1)}
+.search.has .clr{opacity:1;scale:1}
+.sugg{position:absolute;left:0;right:0;top:62px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.18);padding:8px;text-align:left;opacity:0;translate:0 -8px;scale:.98;transform-origin:top;pointer-events:none;transition:opacity .25s,translate .35s cubic-bezier(.2,.8,.2,1),scale .35s cubic-bezier(.2,.8,.2,1)}
+.sugg.on{opacity:1;translate:none;scale:1;pointer-events:auto}
+.sugg a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;font-size:15px;opacity:0;translate:0 6px;animation:sg .35s cubic-bezier(.2,.8,.2,1) forwards}
+.sugg a b{font-weight:500}.sugg a b mark{background:none;color:var(--accent);font-weight:600}
+.sugg a small{margin-left:auto;color:var(--mute);font-size:12px}
+.sugg a i{width:28px;height:28px;border-radius:8px;flex:none;background:var(--g)}
+.sugg a.act,.sugg a:hover{background:var(--chip)}
+.sugg .all{justify-content:center;color:var(--accent);font-size:14px;font-weight:500;border-top:1px solid var(--line);border-radius:0 0 14px 14px;margin-top:4px}
+.sugg .none{padding:14px;color:var(--mute);font-size:14px;text-align:center}
+@keyframes sg{to{opacity:1;translate:none}}
+.rs{text-align:center;color:var(--mute);font-size:14px;margin:8px 0 0;min-height:20px}
+.rs b{color:var(--fg);font-weight:600}
+/* site-wide effects from the library */
+.mag{transition:translate .5s cubic-bezier(.2,.8,.2,1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(500px circle at var(--sx,50%) var(--sy,-30%),color-mix(in srgb,var(--accent) 10%,transparent),transparent 60%)}
+.eyebrow{font-variant-numeric:tabular-nums}
+.card .pv{transition:scale .6s cubic-bezier(.2,.8,.2,1)}.card:hover .pv{scale:1.03}
+.card .meta b{display:inline-block}
+.grid.swap .card{animation-duration:.5s}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#"><i></i>Promptium</a><div class="links"><a href="#library">Library</a><a href="#how">For AI</a><a href="llms.txt">llms.txt</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="./"><i></i>Promptium</a><div class="links"><a href="./">Home</a><a href="#library">Library</a><a href="#how">For AI</a><a href="llms.txt">llms.txt</a></div></div></nav>
 
 <header class="hero">
   <div class="brand"><i></i>Promptium</div>
   <div class="eyebrow">__COUNT__ live web effects</div>
-  <h1 id="ttl">Effects, ready<br><span>for any AI.</span></h1>
+  <h1 id="ttl">Effects, ready<br><span class="it">for any AI.</span></h1>
   <p class="sub">Backgrounds, shaders, particles, cursor trails, text and more. Pick one, hand your AI the link, and it builds it into your site.</p>
-  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" aria-label="Search effects" placeholder="Search effects, like aurora, trail or glitch" autocomplete="off"><kbd>/</kbd></label>
+  <div class="search" id="sbox"><i class="ring"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" aria-label="Search effects" placeholder="Search effects" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="sugg"><span class="cnt" id="cnt"></span><button class="clr" id="clr" aria-label="Clear search">&#10005;</button><kbd>/</kbd><div class="sugg" id="sugg" role="listbox"></div></div>
   <div class="stats"><div><b data-n="__COUNT__">0</b> effects</div><div><b>0</b> dependencies</div><div><b>1</b> link per effect</div></div>
 </header>
 
 <div class="bar" id="library"><div class="wrap"><div class="chips" id="chips"></div></div></div>
-<main class="wrap"><div class="grid" id="grid"></div><noscript><ul>__STATIC__</ul></noscript><p class="empty" id="empty">No effects match that search.</p></main>
+<main class="wrap"><p class="rs" id="rs" aria-live="polite"></p><div class="grid" id="grid"></div><noscript><ul>__STATIC__</ul></noscript><p class="empty" id="empty">No effects match that search.</p></main>
 
 <section class="how" id="how"><div class="wrap">
   <h2 class="reveal">Built for AI, end to end.</h2>
@@ -236,15 +278,59 @@ function play(pv){if(paused||pv.querySelector('iframe'))return;const f=pv.__f;
  if(live.size>=MAX){let far=null,fd=-1;const mid=innerHeight/2;for(const p of live){const r=p.getBoundingClientRect(),dd=Math.abs(r.top+r.height/2-mid);if(dd>fd){fd=dd;far=p}}if(far)stop(far)}
  const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>i.classList.add('ready');i.src=`fx/run.html#${f.slug}`;pv.appendChild(i);live.add(pv)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.__in=e.isIntersecting;e.isIntersecting?play(e.target):stop(e.target)}),{rootMargin:'0px'});
+
+// ---- search: every word of the query must match part of a word, with typo tolerance and ranking ----
+const ALIAS={btn:'button',btns:'button',bg:'background',bgs:'background',backdrop:'background',anim:'animation',animated:'animation',txt:'text',type:'font',typeface:'font',typography:'font',fonts:'font',spinner:'loader',loading:'loader',progress:'loader',webgl:'shader',glsl:'shader',gl:'shader',mouse:'cursor',pointer:'cursor',trail:'trail',trails:'trail',hover:'hover',scroll:'scroll',parallax:'scroll',threed:'3d',three:'3d',particle:'particles',dots:'dot',sparkle:'sparkles',color:'colour',grad:'gradient'};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+FX.forEach(f=>{f._n=norm(f.name);f._t=norm(f.cat+' '+f.tags.join(' ')+' '+f.slug);f._s=norm(f.summary);f._w=[...new Set((f._n+' '+f._t+' '+f._s).split(' '))]});
+function ed(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];let lo=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));lo=Math.min(lo,c[j])}if(lo>m)return m+1;p=c}return p[b.length]}
+function sub(t,w){let i=0;for(const ch of w)if(ch===t[i])i++;return i===t.length}
+let fz=false;
+function tok(t,f){
+ if(f._n.split(' ').some(w=>w.startsWith(t)))return 12;
+ if(f._n.includes(t))return 9;
+ if(f._t.includes(t))return 7;
+ if(f._s.includes(t))return 4;
+ if(!fz)return 0;
+ if(t.length>=4){const m=t.length>=7?2:1;for(const w of f._n.split(' '))if(ed(t,w,m)<=m||(w.length>t.length&&ed(t,w.slice(0,t.length),1)<=1))return 3.5;for(const w of f._w){if(ed(t,w,m)<=m||(w.length>t.length&&ed(t,w.slice(0,t.length),1)<=1))return 2.5}}
+ if(t.length>=4&&sub(t,f._n.replace(/ /g,'')))return 1;
+ return 0}
+function search(raw){fz=false;let r=search1(raw);if(r.length||!norm(raw))return r;fz=true;r=search1(raw);fz=false;return r}
+function search1(raw){const qn=norm(raw);if(!qn)return FX;const ts=qn.split(' ');const out=[];
+ for(const f of FX){let sc=0,ok=true;for(const t of ts){const alts=[t];if(ALIAS[t])alts.push(ALIAS[t]);if(t.length>3&&t.endsWith('s'))alts.push(t.slice(0,-1));const v=Math.max(...alts.map(a=>tok(a,f)));if(!v){ok=false;break}sc+=v}
+  if(ok){if(f._n===qn)sc+=40;else if(f._n.startsWith(qn))sc+=15;out.push([sc,f])}}
+ return out.sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
+const HUE={'Backgrounds':'#5e5ce6,#64d2ff','Shaders':'#ff375f,#5e5ce6','Particles':'#64d2ff,#30d158','Cursor & Trails':'#ff9f0a,#ff375f','Text':'#1d1d1f,#86868b','Fonts':'#bf5af2,#ff375f','Buttons & Hover':'#0a84ff,#64d2ff','Loaders':'#30d158,#64d2ff','3D':'#ff9f0a,#bf5af2','Scroll':'#5e5ce6,#ff9f0a'};
+function hl(name,raw){const ts=norm(raw).split(' ').filter(t=>t.length>0).sort((a,b)=>b.length-a.length);let out=esc(name);for(const t of ts){const re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i');if(re.test(name)){out=esc(name).replace(new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>');break}}return out}
 const BIG=new Set(['Buttons & Hover','Loaders','Fonts','Text']);
 function render(){
- io.disconnect();live.clear();grid.innerHTML='';const s=q.toLowerCase().trim();let k=0;
- const list=FX.filter(f=>(cat==='All'||f.cat===cat)&&(!s||(f.name+' '+f.summary+' '+f.tags.join(' ')+' '+f.cat).toLowerCase().includes(s)));
+ io.disconnect();live.clear();grid.innerHTML='';let k=0;
+ const list=search(q).filter(f=>cat==='All'||f.cat===cat);
  for(const f of list){const a=document.createElement('a');a.className='card';a.href='#fx/'+f.slug;a.style.animationDelay=Math.min(k++,12)*35+'ms';
   a.innerHTML=`<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.firstChild;pv.__f=f;io.observe(pv);grid.appendChild(a)}
- $('#empty').style.display=list.length?'none':'block'}
+ $('#empty').style.display=list.length?'none':'block';$('#rs').innerHTML=q.trim()?`<b>${list.length}</b> ${list.length===1?'effect':'effects'} for “${esc(q.trim())}”${cat!=='All'?' in '+esc(cat):''}`:''}
 render();
-let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{q=e.target.value;render()},120)});
+
+const qi=$('#q'),sbox=$('#sbox'),sg=$('#sugg');let t,act=-1,sl=[];
+function suggest(){const v=qi.value;sbox.classList.toggle('has',!!v);if(!v.trim()){sg.classList.remove('on');qi.setAttribute('aria-expanded','false');$('#cnt').textContent='';return}
+ const r=search(v);sl=r.slice(0,6);act=-1;$('#cnt').textContent=r.length;
+ sg.innerHTML=(sl.length?sl.map((f,i)=>`<a href="#fx/${f.slug}" role="option" data-i="${i}" style="animation-delay:${i*30}ms;--g:linear-gradient(135deg,${HUE[f.cat]||'#5e5ce6,#64d2ff'})"><i></i><b>${hl(f.name,v)}</b><small>${esc(f.cat)}</small></a>`).join('')+`<a class="all" href="#library" data-all="1">See all ${r.length} results \u2193</a>`:`<div class="none">No effects match \u201c${esc(v)}\u201d. Try a shorter word.</div>`);
+ sg.classList.add('on');qi.setAttribute('aria-expanded','true')}
+function toLib(){sg.classList.remove('on');const y=$('#library').getBoundingClientRect().top+scrollY-48;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+qi.addEventListener('input',()=>{suggest();clearTimeout(t);t=setTimeout(()=>{q=qi.value;grid.classList.add('swap');render()},90)});
+qi.addEventListener('focus',()=>{if(qi.value.trim())suggest()});
+qi.addEventListener('keydown',e=>{const items=[...sg.querySelectorAll('a')];
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!items.length)return;e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items.forEach((a,i)=>a.classList.toggle('act',i===act));}
+ else if(e.key==='Enter'){e.preventDefault();clearTimeout(t);q=qi.value;render();const a=items[act];if(a&&!a.dataset.all){sg.classList.remove('on');location.hash=a.getAttribute('href')}else toLib()}
+ else if(e.key==='Escape'){if(qi.value){qi.value='';qi.dispatchEvent(new Event('input'))}else qi.blur()}});
+sg.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.all){e.preventDefault();toLib()}else sg.classList.remove('on')});
+document.addEventListener('pointerdown',e=>{if(!sbox.contains(e.target))sg.classList.remove('on')});
+$('#clr').onclick=()=>{qi.value='';qi.dispatchEvent(new Event('input'));qi.focus()};
+// placeholder types real effect names
+{const names=['aurora','magnetic button','glitch text','cursor trail','liquid chrome','starfield','typewriter','metaballs'];let ni=0,ci=0,del=false;
+ (function tick(){if(document.activeElement===qi||qi.value){qi.placeholder='Search effects';return setTimeout(tick,600)}const w=names[ni];ci+=del?-1:1;qi.placeholder='Search \u201c'+w.slice(0,ci)+'\u201d';
+  if(!del&&ci===w.length){del=true;return setTimeout(tick,1600)}if(del&&ci===0){del=false;ni=(ni+1)%names.length;return setTimeout(tick,300)}setTimeout(tick,del?40:85)})()}
+
 
 // sheet
 let cur=null,lastFocus=null,CODE=null;
@@ -263,7 +349,7 @@ $('#close').onclick=close;$('#scrim').onclick=close;addEventListener('keydown',e
 // ---- site micro-interactions ----
 {const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
  // headline words rise in
- const h=$('#ttl');let i=0;h.innerHTML=h.innerHTML.split('<br>').map(line=>line.replace(/(<span>)?([^<]+)(<\/span>)?/,(m,a,t,b)=>(a||'')+t.trim().split(' ').map(w=>`<span class="w"><span style="--i:${i++}">${w}</span></span>`).join(' ')+(b||''))).join('<br>');
+ const h=$('#ttl');let i=0;h.innerHTML=h.innerHTML.split('<br>').map(line=>line.replace(/(<span[^>]*>)?([^<]+)(<\/span>)?/,(m,a,t,b)=>(a||'')+t.trim().split(' ').map(w=>`<span class="w"><span style="--i:${i++}">${w}</span></span>`).join(' ')+(b||''))).join('<br>');
  // count up
  document.querySelectorAll('[data-n]').forEach(el=>{const to=+el.dataset.n,t0=performance.now();(function s(t){const k=rm?1:Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,4);el.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(s)})(t0)});
  // scroll reveal
@@ -280,6 +366,17 @@ $('#close').onclick=close;$('#scrim').onclick=close;addEventListener('keydown',e
  addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&!cur){e.preventDefault();$('#q').focus()}});
  // back to top
  const top=$('#top');addEventListener('scroll',()=>top.classList.toggle('on',scrollY>900),{passive:true});top.onclick=()=>scrollTo({top:0,behavior:rm?'auto':'smooth'});
+
+ // magnetic pull on buttons and links
+ if(!rm&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.btn,nav .links a,.top').forEach(el=>el.classList.add('mag'));
+  addEventListener('pointermove',e=>{const el=e.target.closest('.mag');document.querySelectorAll('.mag.pull').forEach(x=>{if(x!==el){x.classList.remove('pull');x.style.translate=''}});if(!el)return;const r=el.getBoundingClientRect(),k=.25;el.classList.add('pull');el.style.translate=`${(e.clientX-r.left-r.width/2)*k}px ${(e.clientY-r.top-r.height/2)*k}px`},{passive:true})}
+ // soft spotlight follows the pointer across the hero
+ const hero=document.querySelector('.hero');hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--sx',e.clientX-r.left+'px');hero.style.setProperty('--sy',e.clientY-r.top+'px')},{passive:true});
+ // card names scramble into place on hover
+ const G='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+ grid.addEventListener('pointerover',e=>{if(rm)return;const c=e.target.closest('.card');if(!c||c.contains(e.relatedTarget))return;const b=c.querySelector('.meta b');if(b.__s)return;const txt=b.textContent;b.__s=1;let f=0;const n=txt.length;(function s(){b.textContent=txt.split('').map((ch,i)=>i<f/2||ch===' '?ch:G[Math.random()*52|0]).join('');if(f++<n*2)requestAnimationFrame(s);else{b.textContent=txt;b.__s=0}})()});
+ // eyebrow counts with the effects
+ const eb=document.querySelector('.eyebrow');{const to=FX.length,t0=performance.now();(function s(t){const k=rm?1:Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,4);eb.textContent=Math.round(to*e)+' live web effects';if(k<1)requestAnimationFrame(s)})(t0)}
  // copy buttons confirm with a check
  const flash=(b,txt)=>{const o=b.textContent;b.classList.add('done');b.textContent=txt;setTimeout(()=>{b.classList.remove('done');b.textContent=o},1500)};
  $('#copy-link').addEventListener('click',e=>flash(e.currentTarget,'\u2713 Link copied'));$('#copy-prompt').addEventListener('click',e=>flash(e.currentTarget,'\u2713 Prompt copied'));
