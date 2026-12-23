@@ -1,6 +1,6 @@
 # Promptium
 
-> Promptium is a library of 753 copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.
+> Promptium is a library of 913 copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.
 
 To implement an effect, fetch its .md page: it contains integration instructions, customization options and the full source.
 
@@ -84,6 +84,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Gold Mosaic](https://promptium-jet.vercel.app/fx/gold-mosaic.md): A wall of small gold glass tiles, each set at a slightly different angle, so a slowly moving light makes them glitter unevenly.
 - [Moonpath](https://promptium-jet.vercel.app/fx/moonpath.md): A low moon over a calm night sea lays a long path of glints on the water, each one swelling and fading slowly.
 - [Dusk Velour](https://promptium-jet.vercel.app/fx/dusk-velour.md): A deep, dithered dusk gradient where three soft pools of plum, indigo and amber light drift slowly; built to sit behind a hero headline. WebGL, one fragment shader.
+- [Pulse Grid Floor](https://promptium-jet.vercel.app/fx/pulse-grid-floor.md): A dark perspective grid floor scrolls toward a violet horizon glow while light packets race down its lanes toward the viewer.
+- [Hero Mesh Glow](https://promptium-jet.vercel.app/fx/hero-mesh-glow.md): Five large colour pools of indigo, cyan and pink drift and blend additively under a fine dot grid that fades out toward the fold.
+- [Grid Beams](https://promptium-jet.vercel.app/fx/grid-beams.md): Comet-like beams of light shoot along the lines of a faint square grid, vertically and horizontally, behind a vignetted hero.
+- [Dot Matrix Spotlight](https://promptium-jet.vercel.app/fx/cursor-dot-spotlight.md): A faint dot matrix lights up in an indigo-to-cyan gradient wherever the pointer hovers, with a soft halo, behind a frosted card.
+- [Data Flow Lines](https://promptium-jet.vercel.app/fx/data-flow-lines.md): Six curved wires feed glowing pulses into a central core chip, which flashes and sends them on along six wires to the other side.
+- [Hero Light Rays](https://promptium-jet.vercel.app/fx/hero-light-rays.md): Soft volumetric rays fan down from a bright point above the headline, shimmering as two striped light layers turn against each other.
+- [Isometric Tile Pulse](https://promptium-jet.vercel.app/fx/isometric-tile-pulse.md): An isometric field of small cubes rises and falls in rings around a wandering source, their lit tops shifting from indigo to cyan.
+- [Horizon Glow Arc](https://promptium-jet.vercel.app/fx/horizon-glow-arc.md): The rim of a dark planet curves across the bottom of the screen, its atmosphere glowing and a highlight gliding along it under faint stars.
+- [Watercolor Bleed](https://promptium-jet.vercel.app/fx/watercolor-bleed.md): Pigment blooms open on cold-press paper one after another, their ragged edges creeping outward and pooling darker at the rim before slowly drying away.
+- [Paper Cutout Valley](https://promptium-jet.vercel.app/fx/paper-cutout-valley.md): Six layers of cut paper hills in sage and forest green stack into a valley, each casting a soft shadow, bobbing gently and shifting in parallax with the pointer.
+- [Tide Line](https://promptium-jet.vercel.app/fx/tide-line.md): A top-down shoreline where each swash slides up the sand in a ruffle of foam, leaves a band of darkened wet sand and lace, then drains back to the sea.
+- [Dune Sea at Dusk](https://promptium-jet.vercel.app/fx/dune-sea-dusk.md): Crescent dunes stack toward a low sun, each with a lit face and a sharp shadowed lee, while fine sand streams off the nearest crests in the evening wind.
+- [Boreal Morning Fog](https://promptium-jet.vercel.app/fx/boreal-morning-fog.md): Ridges of spruce recede into a pale morning, with banks of fog sliding between each row at its own pace and a soft shaft of sunlight from above.
+- [Risograph Bloom](https://promptium-jet.vercel.app/fx/risograph-bloom.md): A two-ink risograph print of a sun, leaves and tide lines in fluorescent pink and blue, overprinting where they cross, with speckled ink, soft edges and a gentle misregistration shift.
+- [Halftone Sunset](https://promptium-jet.vercel.app/fx/halftone-sunset.md): A sunset over the sea printed in two rotated halftone screens, orange and magenta overprinting on cream stock, with the sun's glitter path shimmering in the dots.
+- [Ink Wash Mountains](https://promptium-jet.vercel.app/fx/ink-wash-mountains.md): Sumi-e mountains in graded ink washes rise out of drifting mist on rice paper, while a few distant birds cross the sky and a small vermilion seal marks the corner.
 
 ## Shaders
 
@@ -194,6 +210,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Liquid Amber](https://promptium-jet.vercel.app/fx/liquid-amber.md): Honey-coloured amber swirls slowly with light glowing through it, holding a few tiny suspended bubbles. WebGL, one fragment shader.
 - [Anamorphic City](https://promptium-jet.vercel.app/fx/anamorphic-city.md): Out-of-focus city lights drift past a cinema lens, each one throwing a long thin blue streak across the frame. WebGL, one fragment shader.
 - [Black Opal](https://promptium-jet.vercel.app/fx/black-opal.md): Patches of fiery spectral colour float in a dark opal and shift hue as the stone seems to turn; the pointer tilts it. WebGL, one fragment shader.
+- [Fluid Product Noise](https://promptium-jet.vercel.app/fx/fluid-product-noise.md): Deep indigo noise folds over itself in slow domain-warped currents, with cyan and pink veins surfacing under fine animated grain. WebGL, one fragment shader.
+- [Glow Grid Plane](https://promptium-jet.vercel.app/fx/glow-grid-plane.md): An endless ground grid recedes into fog beneath a violet horizon, lit by a roaming glow and streaked by cyan pulses running down its lanes. WebGL, one fragment shader.
+- [Launch Spotlights](https://promptium-jet.vercel.app/fx/launch-spotlights.md): Three hazy stage spotlights rise from below and sweep across each other like a keynote reveal, catching drifting smoke in their beams. WebGL, one fragment shader.
+- [Iridescent Core](https://promptium-jet.vercel.app/fx/iridescent-core.md): A glass orb with a swirling violet interior and a thin-film rainbow rim floats over a fading blueprint grid, glowing at its edge. WebGL, one fragment shader.
+- [Signal Ribbons](https://promptium-jet.vercel.app/fx/signal-ribbons.md): Six translucent ribbons of light undulate across a dark field at different tempos, thickening and thinning as their colours drift. WebGL, one fragment shader.
+- [LED Matrix Field](https://promptium-jet.vercel.app/fx/led-matrix-field.md): A dense panel of LED dots swells and dims with flowing noise and a diagonal sweep, while random pixels flash like live telemetry. WebGL, one fragment shader.
+- [Data Stream Tunnel](https://promptium-jet.vercel.app/fx/data-stream-tunnel.md): Flying down a square tunnel of 64 lanes where bright data packets streak past at different speeds between faint passing rings. WebGL, one fragment shader.
+- [Contour Heatmap](https://promptium-jet.vercel.app/fx/contour-heatmap.md): Glowing topographic isolines trace a slowly shifting heat map from deep blue to amber, with a hotspot that rises under the pointer. WebGL, one fragment shader.
+- [Suminagashi Rings](https://promptium-jet.vercel.app/fx/suminagashi-rings.md): Floating-ink marbling: concentric rings of indigo and rust drift on still water, slowly pulled into swirls and ripples by a current you cannot see.
+- [Koi Pond](https://promptium-jet.vercel.app/fx/koi-pond.md): Looking down into a still pond: orange and white koi glide over a pebbled floor while raindrop rings spread, refract the fish and catch the light, beside floating lily pads.
+- [Bioluminescent Surf](https://promptium-jet.vercel.app/fx/bioluminescent-surf.md): A night beach where every breaking wave lights up in electric cyan plankton, the glow racing along the crest and washing up the dark sand under a field of stars.
+- [Open Ocean Swell](https://promptium-jet.vercel.app/fx/open-ocean-swell.md): A low view across open ocean at golden hour: long swells roll toward you under a warm sky, their faces catching the sunset while a glitter path runs out to the sun.
+- [Watercolor Wash](https://promptium-jet.vercel.app/fx/watercolor-wash.md): Layered washes of ultramarine, rose and ochre spread and recede across textured paper, darkening at their drying edges and granulating where the pigment settles.
+- [Agate Slice](https://promptium-jet.vercel.app/fx/agate-slice.md): A polished agate slab with wavering bands of rose, honey and smoke circling a sparkling quartz core, the bands slowly creeping outward and a soft sheen following the pointer.
+- [Dappled Canopy Light](https://promptium-jet.vercel.app/fx/dappled-canopy.md): Afternoon sun falls through a canopy onto mossy ground and stones, the bright coins of light swaying and blurring as the leaves overhead move in the breeze.
+- [Glacier Ice](https://promptium-jet.vercel.app/fx/glacier-ice.md): Peering into a block of glacier ice: layers of fine fractures at different depths shift in parallax with the pointer, over deep blue cold light and trapped air bubbles.
 
 ## Particles
 
@@ -261,6 +293,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Sparkler](https://promptium-jet.vercel.app/fx/sparkler.md): A sparkler throws off branching golden sparks as it traces slow loops through the dark; move the pointer to write with it.
 - [Diamond Dust](https://promptium-jet.vercel.app/fx/diamond-dust.md): Ice crystals hang in frozen sunlit air, glinting one by one, beneath a faint 22-degree halo ringing the sun.
 - [Starfall Veil](https://promptium-jet.vercel.app/fx/starfall-veil.md): A curtain of fine glittering dust falls slowly in soft folds, shading from champagne gold to rose across the dark.
+- [Packet Network](https://promptium-jet.vercel.app/fx/packet-network.md): A jittered mesh of nodes and links where hundreds of glowing packets hop from node to node, each arrival making its node ping.
+- [Prompt Sparks](https://promptium-jet.vercel.app/fx/prompt-sparks.md): Streams of sparks spiral in from the edges and are absorbed by a glowing prompt box, which brightens as it types out each request.
+- [Mark Assemble](https://promptium-jet.vercel.app/fx/mark-assemble.md): Two thousand particles spring together into a hexagonal product mark, scatter in a burst, then regroup as a version number.
+- [Voice Orb Particles](https://promptium-jet.vercel.app/fx/voice-orb-particles.md): A ring of particles breathes with a simulated voice: syllable peaks push it outward in ripples and silences let it settle into a calm halo.
+- [Conversion Funnel](https://promptium-jet.vercel.app/fx/conversion-funnel.md): Particles stream through a narrowing funnel past four stage gates, some dropping out in grey at each one, while live counts and rates tick up.
+- [Token Stream](https://promptium-jet.vercel.app/fx/token-stream.md): Word tokens emerge one by one from a glowing slit as small labelled chips, drifting right in a gentle wave and fading, like a model writing.
+- [Cluster Sort](https://promptium-jet.vercel.app/fx/cluster-sort.md): Seven hundred grey points flow into five coloured clusters around labelled centroids, which keep relocating so the data regroups.
+- [Embedding Space](https://promptium-jet.vercel.app/fx/embedding-space.md): A rotating 3D cloud of six coloured clusters where a pulsing query point jumps around every few seconds and links to its six nearest neighbours.
+- [Cherry Blossom Drift](https://promptium-jet.vercel.app/fx/cherry-blossom-drift.md): Notched cherry petals tumble in three dimensions from a flowering branch through a dusky pink sky, riding slow gusts and swirling away from the pointer.
+- [Meadow in the Wind](https://promptium-jet.vercel.app/fx/meadow-in-the-wind.md): Thousands of grass blades and wildflowers lean as gusts roll across a golden-hour meadow in visible waves, parting softly around the pointer.
+- [Firefly Hollow](https://promptium-jet.vercel.app/fx/firefly-hollow.md): A blue-green summer night over a still pond: fireflies wander through tall grass, each glowing up slowly and dimming again, mirrored in the water and drawn gently toward the pointer.
+- [Autumn Leaf Fall](https://promptium-jet.vercel.app/fx/autumn-leaf-fall.md): Maple, oak and birch leaves in ember reds and ochres flutter down like pendulums through a misty wood and settle into a growing drift; sweeping the pointer kicks up a gust.
+- [Pollen in a Sunbeam](https://promptium-jet.vercel.app/fx/pollen-in-a-sunbeam.md): A slanting shaft of afternoon light crosses a dim greenhouse and reveals drifting pollen and dust that glitter only inside the beam; moving the pointer stirs the air.
+- [Butterfly Garden](https://promptium-jet.vercel.app/fx/butterfly-garden.md): Painted butterflies flutter on wandering paths over a cottage-garden border, settle on flowers to rest with slow wingbeats, and veer away when the pointer comes close.
+- [Starling Murmuration](https://promptium-jet.vercel.app/fx/starling-murmuration.md): Hundreds of starlings wheel above a reed bed at dusk, the flock folding and stretching into shifting ribbons as it follows a wandering lead and splits around the pointer like a hawk.
+- [Moon Jellyfish](https://promptium-jet.vercel.app/fx/moon-jellyfish.md): Translucent moon jellies pulse slowly up through deep blue water, their scalloped bells contracting to push them along while trailing tentacles sway behind and marine snow drifts past.
 
 ## Cursor & Trails
 
@@ -310,6 +358,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Italic Reveal Lens](https://promptium-jet.vercel.app/fx/italic-lens.md): A circular lens follows the pointer and reveals a second version of the page beneath: the bold upright headline turns into gold italic serif on deep navy. (Premium, free until Jan 23, 2027)
 - [Bezel Ring Cursor](https://promptium-jet.vercel.app/fx/bezel-cursor.md): A dive-watch bezel trails the pointer on a spring, its sixty-minute scale turning as it travels and widening slightly with speed, over a sunburst dial. (Premium, free until Jan 23, 2027)
 - [Zen Rake Trail](https://promptium-jet.vercel.app/fx/zen-rake-trail.md): The pointer drags a five-tine rake through fine raked sand, cutting parallel grooves with lit edges that slowly settle smooth again. (Premium, free until Jan 23, 2027)
+- [Grid Cursor Glow](https://promptium-jet.vercel.app/fx/grid-cursor-glow.md): Grid lines brighten in a soft indigo radius around the pointer, intersections sprout plus marks and the hovered cell snaps a highlight with live coordinates.
+- [Inspector Cursor](https://promptium-jet.vercel.app/fx/inspector-cursor.md): Hovering a mock app outlines the element under the pointer like a design inspector, with crosshair guides and a label showing its name and size.
+- [Marquee Select](https://promptium-jet.vercel.app/fx/marquee-select.md): Dragging draws a translucent selection rectangle over a grid of file tiles, each one lighting up and counting as the box sweeps across it.
+- [Multiplayer Cursors](https://promptium-jet.vercel.app/fx/multiplayer-cursors.md): Four named teammate cursors glide around a shared whiteboard, pausing on sticky notes and popping little typing bubbles, alongside your own.
+- [Node Wire Cursor](https://promptium-jet.vercel.app/fx/node-wire-cursor.md): In a workflow builder, a glowing wire stretches from a trigger node to the pointer and snaps onto the nearest input port, connecting it with a flash.
+- [Velocity Trail](https://promptium-jet.vercel.app/fx/velocity-trail.md): The pointer leaves a tapered trail coloured by speed, from calm indigo to hot pink, with a tiny gauge riding beside it that reads out pixels per second.
+- [Code X-Ray Lens](https://promptium-jet.vercel.app/fx/code-xray-lens.md): A circular lens follows the pointer over a pricing card and shows the syntax-highlighted code that builds it, as if seeing through the UI.
+- [Chart Tooltip Cursor](https://promptium-jet.vercel.app/fx/chart-tooltip-cursor.md): Moving across a bar chart highlights the bar under the pointer with a guide line, while a tooltip card glides after it with the value and change.
+- [Falling Leaf Trail](https://promptium-jet.vercel.app/fx/falling-leaf-trail.md): The pointer sheds autumn leaves as it moves; each one tumbles and swings down like a pendulum, lands on the forest floor and slowly fades into the drift.
+- [Pollen Puff Cursor](https://promptium-jet.vercel.app/fx/pollen-puff-cursor.md): Golden pollen pours off the pointer in soft puffs that curl upward on warm air currents and fade, brighter and denser the faster you move, over a dark meadow at dusk.
+- [Sumi Brush Cursor](https://promptium-jet.vercel.app/fx/sumi-brush-cursor.md): A loaded ink brush follows the pointer: slow strokes swell wide and wet, fast flicks thin out into dry, broken bristle marks with the odd splatter, and the paper slowly reclaims old strokes.
+- [Growing Vine Cursor](https://promptium-jet.vercel.app/fx/growing-vine-cursor.md): A green vine grows along the path the pointer has taken, unfurling alternate leaves, curling tendrils and the occasional small flower, then slowly fades back into the paper.
+- [Koi Follower](https://promptium-jet.vercel.app/fx/koi-follower.md): A koi made of a flexible spine chases the pointer around a dark pond, its body undulating, fins fluttering and tail sweeping, leaving soft rings spreading in its wake.
+- [Dandelion Wish Cursor](https://promptium-jet.vercel.app/fx/dandelion-wish-cursor.md): The pointer carries a dandelion clock on a long stem; quick movements blow seeds off its head and they parachute away on the breeze, while the head slowly grows new ones.
+- [Butterfly Escort](https://promptium-jet.vercel.app/fx/butterfly-escort.md): Three painted butterflies flutter in loose orbits around the pointer, overshooting and circling back as it moves, and one settles on it to rest whenever the pointer is still.
+- [Watercolor Trail](https://promptium-jet.vercel.app/fx/watercolor-trail.md): The pointer paints with a wet brush: soft blooms of watercolor spread along its path with darker drying edges, cycling through a harmonious palette and fading back to paper.
 
 ## Text
 
@@ -400,6 +464,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Deco Frame Title](https://promptium-jet.vercel.app/fx/deco-frame-title.md): A stepped Art Deco frame and sunburst fan trace themselves in gold around a spaced Marcellus title, then the title fades up inside. (Premium, free until Jan 23, 2027)
 - [Diamond Glints](https://promptium-jet.vercel.app/fx/diamond-glints.md): A silver Bodoni word with a cool light gliding across it, where tiny four-point glints bloom at random spots on the letters and fade, like a gemstone turning. (Premium, free until Jan 23, 2027)
 - [Velvet Curtain Title](https://promptium-jet.vercel.app/fx/velvet-curtain-title.md): Two folds of burgundy velvet draw apart under a scalloped valance to reveal an italic Playfair title lit by warm footlights, then close again. (Premium, free until Jan 23, 2027)
+- [Terminal Session](https://promptium-jet.vercel.app/fx/terminal-session.md): A terminal window types a deploy command, then streams resolved packages, braille spinners, a block progress bar and green checks until the build is live.
+- [Streaming Answer](https://promptium-jet.vercel.app/fx/streaming-answer.md): A chat assistant thinks for a beat, then streams its answer token by token, each word resolving from a soft blur with a pulsing caret leading.
+- [Code Diff Reveal](https://promptium-jet.vercel.app/fx/code-diff-reveal.md): A code block shows its old version, then removed lines flash red and collapse while new lines slide open in green, as the change counter ticks.
+- [Keyword Gradient Cycle](https://promptium-jet.vercel.app/fx/keyword-gradient-cycle.md): A product headline swaps its key word every few seconds, the new word rising out of a blur in a flowing gradient while its slot resizes smoothly.
+- [Changelog Ticker](https://promptium-jet.vercel.app/fx/changelog-ticker.md): A product changelog where each new release slides in at the top with its version, coloured type tag and a glowing New badge, pushing older notes down.
+- [Feature Focus List](https://promptium-jet.vercel.app/fx/feature-focus-list.md): An auto-advancing feature list where the active item brightens, opens its description and fills a progress line while a matching preview swaps in beside it.
+- [Inline Chip Sentence](https://promptium-jet.vercel.app/fx/inline-chip-sentence.md): A large sentence assembles word by word with inline chips for people, channels, pull requests and dates springing into place between the words.
+- [Ghost Autocomplete](https://promptium-jet.vercel.app/fx/ghost-autocomplete.md): A search field types a query while a faint ghost completion runs ahead of the caret, a Tab keycap presses to accept it and the matching suggestion lights up.
+- [Brush Stroke Reveal](https://promptium-jet.vercel.app/fx/brush-stroke-reveal.md): A loaded terracotta brush sweeps a ragged, streaky stroke across cream paper and the headline is revealed on top of the wet paint, followed by a dry second swipe.
+- [Hand-drawn Underline](https://promptium-jet.vercel.app/fx/hand-drawn-underline.md): A calm serif sentence gets marked up by hand: a double scribble underlines one word, a loose loop circles another, and an arrow points to a pencilled note.
+- [Stop-motion Boil](https://promptium-jet.vercel.app/fx/stop-motion-boil.md): Hand-lettered words wobble at eight frames a second like a stop-motion title card: the outlines boil, letters shift a hair each frame and little doodled sparks twitch around them.
+- [Meadow Sway Letters](https://promptium-jet.vercel.app/fx/meadow-sway-letters.md): A word that grows from the grass: every letter bends from its base like a stem, gusts of wind ripple through it from left to right, and letters near the pointer lean away.
+- [Paper Cut Letters](https://promptium-jet.vercel.app/fx/paper-cut-letters.md): A chunky word built from five layers of cut coloured paper, each casting its own soft shadow, the stack shifting in parallax as the pointer moves like a handmade diorama.
+- [Risograph Misprint](https://promptium-jet.vercel.app/fx/risograph-misprint.md): A zine headline printed in fluorescent pink and blue risograph inks: halftone-graded letters overprint into purple, the speckled ink sits slightly off register and the plates drift a hair now and then.
+- [Sprouting Letters](https://promptium-jet.vercel.app/fx/sprouting-letters.md): Green stems push up out of the tops of each capital, unfurl a pair of leaves and open a small flower, holding for a moment before wilting back down to start again.
+- [Sand Written Tide](https://promptium-jet.vercel.app/fx/sand-written-tide.md): Letters are drawn into wet sand one by one, a wave rolls in and washes them away, the sand darkens and dries, and the word is written again.
 
 ## Fonts
 
@@ -483,6 +563,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Castoro Press](https://promptium-jet.vercel.app/fx/font-pair-castoro-manrope.md): A sturdy Castoro specimen with true italics, a large glyph that cycles through characters and Manrope text, for literary presses. (Premium, free until Jan 23, 2027)
 - [Hairline Display Serif](https://promptium-jet.vercel.app/fx/font-pair-notoserif-figtree.md): Noto Serif Display breathing from hairline to semibold along its weight axis on black, paired with a friendly Figtree text face. (Premium, free until Jan 23, 2027)
 - [Ibarra Folio](https://promptium-jet.vercel.app/fx/font-pair-ibarra-tenor.md): Ibarra Real Nova headlines that retype themselves beside an oxblood glyph panel, with Tenor Sans running heads, like a fine folio. (Premium, free until Jan 23, 2027)
+- [Interface Geist](https://promptium-jet.vercel.app/fx/font-geist-tester.md): A live type tester for Geist with an animated weight slider sweeping 100 to 900 across an editable headline, labelled in Geist Mono.
+- [Stretch Mona Sans](https://promptium-jet.vercel.app/fx/font-mona-stretch.md): Mona Sans flexes on two live sliders, width from 75 to 125 percent and weight from 200 to 900, for wide or compact product headlines.
+- [Geometric Urbanist](https://promptium-jet.vercel.app/fx/font-urbanist-tester.md): Urbanist's geometric shapes swell from thin to black on an animated weight slider over a deep indigo card, paired with DM Mono details.
+- [Launch Instrument Sans](https://promptium-jet.vercel.app/fx/font-instrument-ladder.md): Instrument Sans in a seven-step weight ladder from 200 to 800, each line sliding in while a highlight walks down the scale, with IBM Plex Mono labels.
+- [Ladder Albert Sans](https://promptium-jet.vercel.app/fx/font-albert-ladder.md): Albert Sans steps through its weights from hairline to heavy on a dark card, each rung stamped with its weight in Azeret Mono.
+- [Telemetry Oxanium](https://promptium-jet.vercel.app/fx/font-oxanium-ladder.md): Squared-off Oxanium in a weight ladder on charcoal with amber highlights, its techy forms paired with Kode Mono for readouts.
+- [Ligature Fira Code](https://promptium-jet.vercel.app/fx/font-fira-code-editor.md): Fira Code shown in a code editor card with a stepping line highlight, beside a ligature sample that toggles its programming ligatures on and off.
+- [HUD Chakra Petch](https://promptium-jet.vercel.app/fx/font-chakra-editor.md): Chakra Petch's angular forms set as a code card in mint on near-black, with Spline Sans Mono labels and a toggling ligature row.
+- [Herbarium Alegreya](https://promptium-jet.vercel.app/fx/font-alegreya-herbarium.md): Calligraphic Alegreya italics over Alegreya Sans notes on an herbarium-sheet cream, with a leafy sprig swaying gently at the edge of the card.
+- [Field Journal Caveat](https://promptium-jet.vercel.app/fx/font-caveat-field-journal.md): Brisk Caveat handwriting heads a pencil-grid field journal page set in Lora, while a fern frond draws itself in fine line beside the notes.
+- [Greenhouse Young Serif](https://promptium-jet.vercel.app/fx/font-young-serif-greenhouse.md): Soft, sturdy Young Serif headlines on sage green with crisp Instrument Sans text, warmed by slowly turning dashed sun rings in the corner.
+- [Market Garden Amatic](https://promptium-jet.vercel.app/fx/font-amatic-market-garden.md): Tall, hand-drawn Amatic SC capitals chalked on a dark green board with rounded Nunito text, beside a slowly turning sunflower seed spiral.
+- [Clay Studio Gloock](https://promptium-jet.vercel.app/fx/font-gloock-clay-studio.md): Sculptural, high-contrast Gloock on terracotta with clean Figtree text and three river pebbles that slowly reshape like wet clay.
+- [Pressed Flower Goudy](https://promptium-jet.vercel.app/fx/font-goudy-pressed-flowers.md): An old-world Sorts Mill Goudy specimen on blush paper with Karla captions and a slowly turning eight-petal bloom, like a page from a flower press.
+- [Meadow Letter Pinyon](https://promptium-jet.vercel.app/fx/font-pinyon-meadow-letter.md): Flowing Pinyon Script greets you over Spectral body text on warm linen, with a fine ribbon line drawing itself across the card like a pen stroke.
+- [Tidepool Bricolage](https://promptium-jet.vercel.app/fx/font-bricolage-tidepool.md): Expressive, ink-trapped Bricolage Grotesque in deep sea blue over a Newsreader text column, with tide lines gently rocking along the foot of the card.
 
 ## Buttons & Hover
 
@@ -639,6 +735,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Reserve Morph](https://promptium-jet.vercel.app/fx/reserve-morph-button.md): A champagne Reserve button that, when clicked, folds into a circle with a fine spinning arc and then confirms with a drawn check on deep green. (Premium, free until Jan 23, 2027)
 - [Collection Hover Preview](https://promptium-jet.vercel.app/fx/collection-hover-preview.md): A list of collection names where hovering a row dims the rest and a tilted color swatch card follows the pointer with a soft, lagging glide. (Premium, free until Jan 23, 2027)
 - [Gold Ring Icon](https://promptium-jet.vercel.app/fx/gold-ring-icon-button.md): A round play button whose fine gold ring draws itself fully around on hover while the icon grows and the caption beside it opens up. (Premium, free until Jan 23, 2027)
+- [Beam Border Button](https://promptium-jet.vercel.app/fx/beam-border-button.md): A dark CTA whose hairline border carries two short comet beams racing around it, speeding up and blooming when hovered.
+- [Bento Hover Focus](https://promptium-jet.vercel.app/fx/bento-hover-focus.md): A bento grid of feature tiles where the hovered tile lifts, catches a pointer-tracked glow on its border and animates its little illustration while the rest dim.
+- [Glass Dock Magnify](https://promptium-jet.vercel.app/fx/glass-dock-magnify.md): A frosted glass dock of app icons that swell smoothly by distance to the pointer, lifting with a label tooltip and a dot under the active app.
+- [Pricing Period Toggle](https://promptium-jet.vercel.app/fx/pricing-period-toggle.md): A monthly or yearly switch with a sliding pill and a savings badge, where each plan's price rolls digit by digit to its new value.
+- [Waitlist Signup Field](https://promptium-jet.vercel.app/fx/waitlist-signup-field.md): An email field with a glowing gradient focus ring whose button morphs into a spinner, then a check, as the row turns into a you're-in confirmation.
+- [Beam Nav Highlight](https://promptium-jet.vercel.app/fx/beam-nav-highlight.md): A pill navigation bar where a soft glowing capsule glides under the hovered link, topped by a thin light beam that slides with it.
+- [Stardust CTA](https://promptium-jet.vercel.app/fx/stardust-cta.md): A deep violet button filled with twinkling star particles drifting slowly inside it, which rush and brighten when hovered as a glow swells beneath.
+- [Integration Connect Card](https://promptium-jet.vercel.app/fx/integration-connect-card.md): Hovering an integration card draws a dashed connection with a travelling pulse between two app tiles, and the status flips from Connect to Connected.
+- [Sketchy Pencil Button](https://promptium-jet.vercel.app/fx/sketchy-pencil-button.md): A button drawn in pencil on paper: a double, wobbly outline that redraws itself on hover while diagonal graphite hatching scribbles in to fill it.
+- [Sprouting Button](https://promptium-jet.vercel.app/fx/sprouting-button.md): A moss-green pill that comes alive on hover: small leaves sprout from its top edge one after another and a fresh green fill grows up from the soil line.
+- [Watercolor Fill Button](https://promptium-jet.vercel.app/fx/watercolor-fill-button.md): Hovering drops a wet wash of ultramarine into a paper button: the pigment spreads out from the left with ragged, darker drying edges and soft granulation.
+- [Clay Press Button](https://promptium-jet.vercel.app/fx/clay-press-button.md): A soft, puffy claymorphism button in apricot clay that squishes like modelling dough on hover and presses into a deep, rounded dent when clicked.
+- [Origami Fold Button](https://promptium-jet.vercel.app/fx/origami-fold-button.md): A crisp paper button whose right half folds over along a centre crease on hover like an origami flap, revealing a second colour with soft shading in the fold.
+- [Ink Drop Button](https://promptium-jet.vercel.app/fx/ink-drop-button.md): On hover a bead of black ink drips down from the top edge into a pale button and spreads into a gooey pool that floods it, turning the label white.
+- [Pebble Ripple Button](https://promptium-jet.vercel.app/fx/pebble-ripple-button.md): A smooth river-stone button resting on still water; hovering makes it dip slightly and sends three soft rings rippling outward across the surface.
+- [Vine Underline Links](https://promptium-jet.vercel.app/fx/vine-underline-links.md): Navigation links for a garden studio where hovering grows a wavy green vine beneath the word, its leaves popping open one by one along the stem.
 
 ## Loaders
 
@@ -707,6 +819,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Slat Reveal Loader](https://promptium-jet.vercel.app/fx/slat-reveal-loader.md): Seven narrow slats turn in sequence to assemble a gold foil emblem, hold it, then turn away the other way like louvres. (Premium, free until Jan 23, 2027)
 - [Gem Facet Loader](https://promptium-jet.vercel.app/fx/gem-facet-loader.md): The side profile of a brilliant-cut stone draws itself facet by facet in hairline gold, then a soft light sweeps across the crown. (Premium, free until Jan 23, 2027)
 - [Seconds Track](https://promptium-jet.vercel.app/fx/seconds-track-loader.md): A railway seconds track of sixty ticks lights clockwise in a smooth sweep, each tick glowing gold then fading slowly behind the leading edge. (Premium, free until Jan 23, 2027)
+- [Skeleton to Content](https://promptium-jet.vercel.app/fx/skeleton-to-content.md): A dashboard card shimmers as a skeleton, then each block resolves into real content, a chart, avatars and figures, before reloading.
+- [Thinking Orb](https://promptium-jet.vercel.app/fx/thinking-orb.md): A small iridescent orb wobbles and swirls like liquid while it works, above a Thinking label whose letters shimmer in a travelling wave.
+- [Voice Waveform](https://promptium-jet.vercel.app/fx/voice-waveform.md): A mirrored voice waveform of rounded bars ripples with a speech-like rhythm inside a recording pill with a red dot and a running timer.
+- [Pipeline Stages](https://promptium-jet.vercel.app/fx/pipeline-stages.md): A four-stage CI pipeline where each node spins while running, connectors fill with a moving glow, and checks pop in until the whole run turns green.
+- [Document Scan](https://promptium-jet.vercel.app/fx/document-scan.md): A glowing scan beam sweeps down a document skeleton, lines turning indigo as it passes, while a percentage counts up and the beam resets.
+- [Cloud Sync](https://promptium-jet.vercel.app/fx/cloud-sync.md): Two arrows chase each other inside a cloud outline as small file dots float up into it, then the status settles to Up to date with a check.
+- [Braille Wave](https://promptium-jet.vercel.app/fx/braille-wave.md): A line of braille characters forms a rolling sine wave of dots in a monospace status line, a text-only loader that fits anywhere a terminal does.
+- [Globe Ping](https://promptium-jet.vercel.app/fx/globe-ping.md): A small dotted globe turns slowly while location pings ripple on its visible face, under a Finding the nearest region status line.
+- [Seed Sprout Loader](https://promptium-jet.vercel.app/fx/seed-sprout-loader.md): A seed in a little mound of soil splits open, pushes up a stem and unfolds two leaves, then the shoot settles back and the cycle starts again.
+- [Moon Tide Loader](https://promptium-jet.vercel.app/fx/moon-tide-loader.md): A pale moon waxes and wanes above a little bay while the water below rises and falls with it, a slow lunar clock for longer waits.
+- [Leaf Spinner](https://promptium-jet.vercel.app/fx/leaf-spinner.md): Eight leaves arranged in a wreath brighten and fade in turn like a classic activity spinner, shading from spring green to deep fern as they go round.
+- [Pigment Drop Loader](https://promptium-jet.vercel.app/fx/pigment-drop-loader.md): A drop of rose pigment falls into a bowl of clear water, splashes, sends out rings and blooms into a soft cloud of colour that clears before the next drop.
+- [Sun Arc Loader](https://promptium-jet.vercel.app/fx/sun-arc-loader.md): A small sun rises from behind rolling hills, arcs across the sky and sets on the other side while the sky warms from dawn pink to gold and back.
+- [Enso Brush Loader](https://promptium-jet.vercel.app/fx/enso-loader.md): A zen ensō circle is painted in one breath of sumi ink with a ragged dry-brush edge, rests a moment and dissolves, the opening shifting a little each round.
+- [Blooming Petal Loader](https://promptium-jet.vercel.app/fx/blooming-petal-loader.md): Six blush petals open around a golden centre like a flower greeting the morning, close again and turn a little further each time.
+- [Wheat Sway Loader](https://promptium-jet.vercel.app/fx/wheat-sway-loader.md): Five ears of wheat sway one after another in a soft breeze, a gentle wave travelling across the little field while you wait.
 
 ## 3D
 
@@ -750,6 +878,22 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Lookbook Volume](https://promptium-jet.vercel.app/fx/lookbook-volume.md): A cloth-bound lookbook with gilt title, striped page edges and marbled endpapers turns in 3D, pausing at the front to lift its cover and show the first page. (Premium, free until Jan 23, 2027)
 - [Gilded Doors](https://promptium-jet.vercel.app/fx/gilded-doors.md): Tall panelled doors with gilt mouldings swing inward on their hinges, warm light flooding across the floor from the salon beyond, then close softly. (Premium, free until Jan 23, 2027)
 - [Gold Chain](https://promptium-jet.vercel.app/fx/gold-chain.md): A heavy gold chain of interlocking oval links hangs in a gentle catenary and sways, rendered as shaded tubes with specular sheen that turns toward the pointer. (Premium, free until Jan 23, 2027)
+- [Layered Platform Stack](https://promptium-jet.vercel.app/fx/layered-platform-stack.md): Three isometric platform slabs labelled Edge, Application and Data float apart and settle back together, glowing edges and connector beams lighting up between them.
+- [Extruded Rotating Type](https://promptium-jet.vercel.app/fx/extruded-rotating-type.md): A bold word extruded 28 layers deep in CSS 3D sways from side to side, its gradient faces darkening into the depth under a glossy highlight.
+- [Dot Globe Routes](https://promptium-jet.vercel.app/fx/dot-globe-routes.md): A rotating globe of dotted pseudo-continents with elevated arcs flying between points, glowing heads tracing each route and pings landing at the ends.
+- [Integration Orbits](https://promptium-jet.vercel.app/fx/integration-orbits.md): Eight integration tiles ride two tilted orbits around a glowing hub, scaling and dimming with depth as they pass in front of and behind it.
+- [Floating UI Layers](https://promptium-jet.vercel.app/fx/floating-ui-layers.md): A dashboard window tilted in 3D splits into floating layers, sidebar, chart and stat cards hovering at different depths and tilting with the pointer.
+- [Slice Turn Cube](https://promptium-jet.vercel.app/fx/slice-turn-cube.md): A 3 by 3 puzzle cube in product colours tumbles slowly while one slice at a time turns a quarter with an eased snap, drawn with a tiny 3D painter on canvas.
+- [Surface Plot](https://promptium-jet.vercel.app/fx/surface-plot.md): A rotating 3D surface chart of a rippling function, filled in an indigo-to-amber height ramp inside a wireframe axis box with tick labels.
+- [Device Turntable](https://promptium-jet.vercel.app/fx/device-turntable.md): A phone built from CSS 3D faces turns slowly on a glowing turntable, showing its app screen, rounded sides and a camera bump on the back.
+- [Floating Islands](https://promptium-jet.vercel.app/fx/floating-islands.md): Low-poly floating islands drift and bob in a pastel sky: grassy tops with pine trees, jagged rock roots hanging below and a thin waterfall spilling off the edge, turning slowly in the light.
+- [Low-poly Valley](https://promptium-jet.vercel.app/fx/low-poly-valley.md): A faceted low-poly landscape turns on a slow turntable: a river winds through a green valley between forested slopes, rocky ridges and snow-capped peaks, its water gently shimmering.
+- [Cloudy Planet](https://promptium-jet.vercel.app/fx/cloudy-planet.md): A small blue-green world turns in space with oceans, continents and white ice caps, while its own weather layer of clouds drifts at a different speed and a thin atmosphere glows at the edge.
+- [Origami Blossom](https://promptium-jet.vercel.app/fx/origami-blossom.md): A square of patterned washi paper floats in 3D and folds its four corners into the centre one by one along crisp creases, holds the finished envelope, then unfolds again.
+- [Paper Diorama Box](https://promptium-jet.vercel.app/fx/paper-diorama-box.md): A shadow-box diorama of cut paper: sky, sun, hills and pine trees sit on separate planes inside a deep frame and the whole box tilts toward the pointer to show its layered depth.
+- [Balanced Cairn](https://promptium-jet.vercel.app/fx/balanced-cairn.md): A cairn of five smooth river stones balances on pale sand, softly lit and shadowed, while the camera circles it slowly like a quiet turntable.
+- [Pressed Leaf Carousel](https://promptium-jet.vercel.app/fx/pressed-leaf-carousel.md): Eight herbarium cards with pressed leaf illustrations stand in a ring and turn slowly in 3D like a museum display; the pointer tilts the ring and changes its speed.
+- [Moonlit Swell Mesh](https://promptium-jet.vercel.app/fx/moonlit-swell-mesh.md): An ocean drawn as a perspective mesh of fine lines rolls under a full moon; swells travel toward the viewer and the moon's path of light glitters along the crests.
 
 ## Scroll
 
@@ -789,3 +933,19 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Bezel Scroll Index](https://promptium-jet.vercel.app/fx/bezel-scroll-index.md): A small watch bezel in the corner keeps time with your reading: its gold hand sweeps with scroll progress and the centre shows the current chapter numeral. (Premium, free until Jan 23, 2027)
 - [Facade Shadow Study](https://promptium-jet.vercel.app/fx/facade-shadow-study.md): Scrolling moves the sun across a classical portico from dawn to dusk: shadows of the columns swing and stretch across the plaza while the sky changes hour by hour. (Premium, free until Jan 23, 2027)
 - [Ink Wipe Sections](https://promptium-jet.vercel.app/fx/ink-wipe-sections.md): Scrolling spills ink up from the bottom of a cream page: a ragged, turbulent blot spreads until the next section has fully bled through. (Premium, free until Jan 23, 2027)
+- [Sticky Feature Panel](https://promptium-jet.vercel.app/fx/sticky-feature-panel.md): Feature descriptions scroll past on the left while a sticky panel on the right crossfades to the matching product visual and fills a step indicator.
+- [Stacking Tilt Cards](https://promptium-jet.vercel.app/fx/stacking-tilt-cards.md): Large feature cards pin and pile up as you scroll, each earlier card shrinking, tipping back in 3D and dimming as the next one slides over it.
+- [Bento Grid Reveal](https://promptium-jet.vercel.app/fx/bento-grid-reveal.md): Bento feature tiles fly in out of depth as they enter the viewport, each tipping forward from a 3D tilt with a staggered delay and a glowing top edge.
+- [Wordmark Marquee Rows](https://promptium-jet.vercel.app/fx/wordmark-marquee-rows.md): Three rows of placeholder customer wordmarks drift in alternating directions with soft fade masks, speeding up and skewing slightly with scroll velocity.
+- [Annotated Code Scroll](https://promptium-jet.vercel.app/fx/annotated-code-scroll.md): Scrolling through explanatory steps highlights the matching lines in a sticky code panel, dimming the rest and sliding a gradient marker beside them.
+- [Tilted Dashboard Unfold](https://promptium-jet.vercel.app/fx/tilted-dashboard-unfold.md): A product screenshot starts tipped back in steep 3D perspective beneath the hero and flattens, grows and brightens into place as you scroll down.
+- [Section Progress Rail](https://promptium-jet.vercel.app/fx/section-progress-rail.md): A sticky side rail lists the page's sections with a filling progress line, a dot that glides to the active label and a ring counting overall progress.
+- [Connector Path Scroll](https://promptium-jet.vercel.app/fx/connector-path-scroll.md): A glowing path snakes down between alternating feature rows, drawing itself as you scroll and lighting each step's node as the line reaches it.
+- [Scroll-grown Tree](https://promptium-jet.vercel.app/fx/scroll-grown-tree.md): Scrolling grows a tree from a seed: the trunk rises, branches split and reach outward, leaves fill the crown and blossoms open at the very end, with each stage named alongside.
+- [Sunrise to Night Sky](https://promptium-jet.vercel.app/fx/scroll-sunrise-to-night.md): A single landscape lives through a whole day as you scroll: the sun rises at dawn, crosses a bright noon sky and sets in a blaze, then the moon and stars take over, with the time of day shown in the corner.
+- [River Path Scroll](https://promptium-jet.vercel.app/fx/scroll-river-path.md): A winding river is drawn down the page as you scroll, with a little leaf boat riding its leading edge and stops along the bank appearing as the water reaches them.
+- [Mountain Parallax Scroll](https://promptium-jet.vercel.app/fx/scroll-mountain-parallax.md): Six ranges of blue mountains slide apart at different speeds as you scroll, the title sinking behind the nearer peaks before the page opens onto the valley below.
+- [Scroll Bloom](https://promptium-jet.vercel.app/fx/scroll-bloom.md): A pinned flower comes to life as you scroll: the stem rises, leaves unfurl, twelve petals open in a spiral from bud to full bloom and the pollen-dusted centre appears last.
+- [Ocean Descent](https://promptium-jet.vercel.app/fx/scroll-ocean-descent.md): Scrolling dives from the sunlit surface into the deep: the water darkens from turquoise to black, light shafts fade, a depth gauge counts down and bioluminescent sparks appear in the dark.
+- [Watercolor Chapters](https://promptium-jet.vercel.app/fx/scroll-watercolor-chapters.md): Each chapter of a long page arrives with its own watercolor wash: as a heading scrolls into view a ragged bloom of pigment spreads behind it, dries to a soft stain and stays.
+- [Unfolding Trail Map](https://promptium-jet.vercel.app/fx/scroll-unfolding-map.md): A folded paper trail map opens panel by panel as you scroll, each crease swinging flat in 3D with shading in the folds until the whole route lies open.

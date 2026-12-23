@@ -77,8 +77,11 @@ h1 .it span{background:linear-gradient(100deg,var(--mute) 20%,var(--fg) 45%,#5e5
 .card:hover{translate:0 -4px;scale:1.01}
 .card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @keyframes in{to{opacity:1;transform:none}}
-.pv{aspect-ratio:16/10;background:#0b0b0d;position:relative;overflow:hidden}
-.pv iframe{position:absolute;inset:0;width:200%;height:200%;transform:scale(.5);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .6s}
+.pv{aspect-ratio:16/10;background:radial-gradient(120% 90% at 30% 20%,var(--h1,#2a2850) ,transparent 60%),radial-gradient(100% 80% at 80% 90%,var(--h2,#3a2a20),transparent 60%),#0b0b0d;position:relative;overflow:hidden}
+.pv::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff14 50%,transparent 70%) 0 0/250% 100%;animation:skel 1.6s linear infinite;z-index:0}
+.pv.on::before{display:none}
+@keyframes skel{to{background-position:-250% 0}}
+.pv iframe{position:absolute;inset:0;width:150%;height:150%;transform:scale(.6667);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .6s}
 .pv iframe.ready{opacity:1}
 .pv.big iframe{width:133.4%;height:133.4%;transform:scale(.75)}
 .meta{padding:15px 18px 17px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
@@ -273,7 +276,7 @@ summary::after{transition:transform .3s}details[open] summary::after{transform:r
 </header>
 
 <div class="bar" id="library"><div class="wrap"><div class="chips" id="chips"></div></div></div>
-<main class="wrap"><p class="rs" id="rs" aria-live="polite"></p><div class="grid" id="grid"></div><noscript><ul>__STATIC__</ul></noscript><p class="empty" id="empty">No effects match that search.</p></main>
+<main class="wrap"><p class="rs" id="rs" aria-live="polite"></p><div class="grid" id="grid"></div><div id="sentinel" style="height:1px"></div><noscript><ul>__STATIC__</ul></noscript><p class="empty" id="empty">No effects match that search.</p></main>
 
 <section class="how" id="how"><div class="wrap">
   <h2 class="reveal">Built for AI, end to end.</h2>
@@ -326,7 +329,7 @@ const chips=$('#chips');
 let READY=false;
 {const pre=$('#pre'),pn=$('#pn'),pl=$('#pl'),hd=$('#hd'),lb=$('#lb'),rmq=matchMedia('(prefers-reduced-motion:reduce)').matches;
  const done=()=>{pre.classList.add('out');setTimeout(()=>{pre.classList.add('go');READY=true;document.querySelectorAll('.pv').forEach(pv=>{if(pv.__in)play(pv)})},380);setTimeout(()=>pre.remove(),1800)};
- if(rmq||location.hash.startsWith('#fx/')){pre.remove();READY=true}else{const t0=performance.now(),D=1400;let ls=0;
+ if(rmq||location.hash.startsWith('#fx/')){pre.remove();READY=true}else{const t0=performance.now(),D=700;let ls=0;
   (function s(t){const k=Math.min(1,(t-t0)/D),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,w=lb.clientWidth-4;
    pn.textContent=String(Math.round(e*100)).padStart(3,'0');pl.style.width=(e*w)+'px';hd.style.left=(2+e*w)+'px';
    if(t-ls>40&&k<1){ls=t;const sp=document.createElement('i');sp.className='sp';sp.style.cssText=`left:${2+e*w}px;top:${4+Math.random()*4}px;--dx:${-10-Math.random()*26}px;--dy:${(Math.random()-.5)*22}px`;lb.appendChild(sp);setTimeout(()=>sp.remove(),900)}
@@ -334,10 +337,10 @@ let READY=false;
 if(!PROMO)$('#promo-bar').remove();
 // lazy live previews: only cards in view play, at most MAX at once, paused while the sheet is open
 const MAX=8,live=new Set();let paused=false;
-function stop(pv){const i=pv.querySelector('iframe');if(i)i.remove();live.delete(pv)}
+function stop(pv){const i=pv.querySelector('iframe');if(i)i.remove();pv.classList.remove('on');live.delete(pv)}
 function play(pv){if(paused||!READY||pv.querySelector('iframe'))return;const f=pv.__f;
  if(live.size>=MAX){let far=null,fd=-1;const mid=innerHeight/2;for(const p of live){const r=p.getBoundingClientRect(),dd=Math.abs(r.top+r.height/2-mid);if(dd>fd){fd=dd;far=p}}if(far)stop(far)}
- const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>i.classList.add('ready');i.src=demo(f.slug);pv.appendChild(i);live.add(pv)}
+ const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>{i.classList.add('ready');pv.classList.add('on')};i.src=demo(f.slug);pv.appendChild(i);live.add(pv)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.__in=e.isIntersecting;e.isIntersecting?play(e.target):stop(e.target)}),{rootMargin:'120px 0px'});
 
 // ---- search: every word of the query must match part of a word, with typo tolerance and ranking ----
@@ -367,9 +370,13 @@ const BIG=new Set(['Buttons & Hover','Loaders','Fonts','Text']);
 function render(){
  io.disconnect();live.clear();grid.innerHTML='';let k=0;
  const list=search(q).filter(f=>cat==='All'||f.cat===cat);
- for(const f of list){const a=document.createElement('a');a.className='card';a.href='#fx/'+f.slug;a.style.animationDelay=Math.min(k++,12)*35+'ms';
-  a.innerHTML=`${f.premium?'<span class="prem"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>Premium'+(PROMO?' · Free':'')+'</span>':''}<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.querySelector('.pv');pv.__f=f;io.observe(pv);grid.appendChild(a)}
- $('#empty').style.display=list.length?'none':'block';$('#rs').innerHTML=q.trim()?`<b>${list.length}</b> ${list.length===1?'effect':'effects'} for “${esc(q.trim())}”${cat!=='All'?' in '+esc(cat):''}`:''}
+ SHOWN=list;LIM=0;more();
+ $('#empty').style.display=list.length?'none':'block';RS(list)}
+let SHOWN=[],LIM=0;
+const more=()=>{const end=Math.min(SHOWN.length,LIM+48);let k=0;for(const f of SHOWN.slice(LIM,end)){const a=document.createElement('a');a.className='card';a.href='#fx/'+f.slug;a.style.animationDelay=Math.min(k++,12)*35+'ms';
+  a.innerHTML=`${f.premium?'<span class="prem"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>Premium'+(PROMO?' · Free':'')+'</span>':''}<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.querySelector('.pv');pv.__f=f;const hu=(HUE[f.cat]||'#5e5ce6,#64d2ff').split(',');pv.style.setProperty('--h1',hu[0]+'55');pv.style.setProperty('--h2',hu[1]+'44');io.observe(pv);grid.appendChild(a)}LIM=end};
+const sent=new IntersectionObserver(es=>{if(es[0].isIntersecting&&LIM<SHOWN.length)more()},{rootMargin:'800px 0px'});sent.observe(document.getElementById('sentinel'));
+function RS(list){$('#rs').innerHTML=q.trim()?`<b>${list.length}</b> ${list.length===1?'effect':'effects'} for “${esc(q.trim())}”${cat!=='All'?' in '+esc(cat):''}`:''}
 render();
 
 const qi=$('#q'),sbox=$('#sbox'),sg=$('#sugg');let t,act=-1,sl=[];
@@ -398,10 +405,11 @@ let cur=null,lastFocus=null,CODE=null;
 const UNL={code:null};
 {const u=new URLSearchParams(location.search).get('session_id');if(u&&/^cs_/.test(u)){localStorage.setItem('pm-session',u);history.replaceState(null,'',location.pathname+location.hash)}}
 {const SID=localStorage.getItem('pm-session');if(SID&&HOSTED)fetch('api/premium?session_id='+encodeURIComponent(SID)).then(r=>r.json()).then(j=>{if(j.ok){UNL.code=j.code;document.body.classList.add('unlocked');toast('Premium unlocked. Enjoy the Luxury collection.')}}).catch(()=>{})}
+let PARAMS=null;const getParams=async f=>{if(!PARAMS)PARAMS=fetch('fx/params.json').then(r=>r.json()).catch(()=>({}));return (await PARAMS)[f.slug]||[]};
 const getCode=async f=>{if(f.premium&&UNL.code){f.code=UNL.code[f.slug]||'';return f.code}if(!CODE)CODE=fetch('fx/code.json').then(r=>r.json());const all=await CODE;f.code=all[f.slug]||'';return f.code};
 function open(f){cur=f;const unlocked=!!UNL.code||!!PROMO;$('#sheet').classList.toggle('is-prem',!!f.premium&&!unlocked);$('#sheet').classList.toggle('prem-open',!!f.premium&&unlocked&&!PROMO);$('#sh-promo').style.display=f.premium&&PROMO?'block':'none';$('#go-prem').href=PREMIUM_URL||'pricing.html';lastFocus=document.activeElement;paused=true;[...live].forEach(stop);$('#sh-cat').textContent=f.cat;$('#sh-name').textContent=f.name;$('#sh-sum').textContent=f.summary;
  $('#sh-tags').innerHTML=f.tags.map(x=>`<span>${esc(x)}</span>`).join('');
- $('#sh-params').innerHTML=f.params.map(([k,v])=>`<div><b>${esc(k)}</b> ${esc(v)}</div>`).join('');
+ $('#sh-params').innerHTML='';getParams(f).then(ps=>{if(cur===f)$('#sh-params').innerHTML=ps.map(([k,v])=>`<div><b>${esc(k)}</b> ${esc(v)}</div>`).join('');});
  $('#sh-code').textContent='Loading code…';getCode(f).then(c=>{if(cur===f)$('#sh-code').textContent=c});$('#sh-link').textContent=mdURL(f);$('#open-full').href=demo(f.slug);
  const fr=$('#sh-frame');fr.src='about:blank';setTimeout(()=>fr.src=demo(f.slug),30);$('#scrim').classList.add('open');$('#sheet').classList.add('open');document.body.style.overflow='hidden';document.title=`${f.name} · Promptium`;setTimeout(()=>$('#close').focus(),50)}
 function close(){paused=false;setTimeout(()=>document.querySelectorAll('.pv').forEach(pv=>{if(pv.__in)play(pv)}),450);if(lastFocus&&lastFocus.focus)lastFocus.focus();$('#scrim').classList.remove('open');$('#sheet').classList.remove('open');document.body.style.overflow='';setTimeout(()=>{if(!cur)$('#sh-frame').src='about:blank'},400);cur=null;document.title='Promptium · '+FX.length+' web effects, ready for AI';if(location.hash.startsWith('#fx/'))history.replaceState(null,'',location.pathname+location.search)}

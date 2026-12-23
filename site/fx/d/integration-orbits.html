@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration Orbits · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#05050b}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+const INT=[["CI", "#818cf8"], ["DB", "#22d3ee"], ["Mail", "#f472b6"], ["Pay", "#4ade80"], ["Chat", "#fb923c"], ["Auth", "#a78bfa"], ["Logs", "#facc15"], ["CDN", "#38bdf8"]];
+function tile(px,py,s,lab,col,a){x.globalAlpha=a;x.save();x.shadowColor=col;x.shadowBlur=18*d*s;x.fillStyle='#11111c';x.beginPath();x.roundRect(px-22*d*s,py-22*d*s,44*d*s,44*d*s,11*d*s);x.fill();x.restore();x.globalAlpha=a;
+ x.strokeStyle=col;x.lineWidth=1.2*d;x.beginPath();x.roundRect(px-22*d*s,py-22*d*s,44*d*s,44*d*s,11*d*s);x.stroke();x.fillStyle='#f2f2fa';x.font=`600 ${Math.round(11*d*s)}px -apple-system,system-ui,sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(lab,px,py);x.globalAlpha=1}
+function frame(){x.fillStyle='#05050b';x.fillRect(0,0,w,h);const cx=w/2,cy=h/2,M=Math.min(w,h);const g=x.createRadialGradient(cx,cy,0,cx,cy,M*.5);g.addColorStop(0,'rgba(124,108,255,.25)');g.addColorStop(1,'rgba(124,108,255,0)');x.fillStyle=g;x.fillRect(0,0,w,h);
+ const O=[{r:M*.25,tl:.32,sp:.25,ph:0},{r:M*.4,tl:-.5,sp:-.16,ph:1}],items=[];
+ O.forEach((o,oi)=>{x.strokeStyle='rgba(165,160,255,.16)';x.lineWidth=d;x.beginPath();for(let a=0;a<=6.3;a+=.05){const X=Math.cos(a)*o.r,Z=Math.sin(a)*o.r;const y=Z*Math.sin(.95),z=Z*Math.cos(.95);const X2=X*Math.cos(o.tl)-y*Math.sin(o.tl),Y2=X*Math.sin(o.tl)+y*Math.cos(o.tl);a?x.lineTo(cx+X2,cy+Y2):x.moveTo(cx+X2,cy+Y2)}x.stroke();
+  for(let k=0;k<4;k++){const a=T*o.sp+k*Math.PI/2+o.ph,X=Math.cos(a)*o.r,Z=Math.sin(a)*o.r,y=Z*Math.sin(.95),z=Z*Math.cos(.95),X2=X*Math.cos(o.tl)-y*Math.sin(o.tl),Y2=X*Math.sin(o.tl)+y*Math.cos(o.tl);items.push({x:cx+X2,y:cy+Y2,z:z/o.r,i:oi*4+k})}});
+ const hub=()=>{x.save();x.shadowColor='#818cf8';x.shadowBlur=40*d;const hs=36*d;const hg=x.createLinearGradient(cx-hs,cy-hs,cx+hs,cy+hs);hg.addColorStop(0,'#6366f1');hg.addColorStop(1,'#22d3ee');x.fillStyle=hg;x.beginPath();x.roundRect(cx-hs,cy-hs,hs*2,hs*2,18*d);x.fill();x.restore();
+  x.strokeStyle='rgba(255,255,255,.9)';x.lineWidth=2.4*d;x.beginPath();x.arc(cx,cy,12*d,0,7);x.stroke();x.beginPath();x.arc(cx,cy,4*d,0,7);x.fillStyle='#fff';x.fill()};
+ items.sort((a,b)=>a.z-b.z);let drawn=false;for(const it of items){if(!drawn&&it.z>0){hub();drawn=true}const s=.75+(it.z+1)*.25;tile(it.x,it.y,s,INT[it.i][0],INT[it.i][1],.45+(it.z+1)*.275)}if(!drawn)hub()}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

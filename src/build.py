@@ -7,6 +7,7 @@ import fx16, fx17  # the Luxury collection: Premium
 _N2 = len(FX)
 PREMIUM = {f["slug"] for f in FX[_N:_N2]}
 import fx15  # lighting batch (free)
+import fx18, fx19  # tech and nature batches (free)
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
 import datetime
 PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "2027-01-23")  # Premium is free for everyone until this date (inclusive)
@@ -115,7 +116,8 @@ json.dump({d["slug"]: d["code"] for d in data if d["code"]}, open(os.path.join(O
 _pd = os.path.join(os.path.dirname(os.path.abspath(OUT)), "premium")
 os.makedirs(_pd, exist_ok=True)
 json.dump({f["slug"]: f["code"] for f in FX if f["slug"] in PREMIUM}, open(os.path.join(_pd, "code.json"), "w"), separators=(",",":"))
-lite = [{k: v for k, v in d.items() if k != "code"} for d in data]
+lite = [{k: v for k, v in d.items() if k not in ("code", "params")} for d in data]
+json.dump({d["slug"]: d["params"] for d in data}, open(os.path.join(OUT, "fx", "params.json"), "w"), separators=(",",":"))
 idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
           .replace("__COUNT__", str(len(FX)))
           .replace("__CATS__", json.dumps(CATS))

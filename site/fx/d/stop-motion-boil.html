@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop-motion Boil · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<svg width="0" height="0" style="position:absolute"><filter id="b0"><feTurbulence type="turbulence" baseFrequency=".035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter><filter id="b1"><feTurbulence type="turbulence" baseFrequency=".035" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter><filter id="b2"><feTurbulence type="turbulence" baseFrequency=".035" numOctaves="2" seed="15"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg><div class="w" id="w"><h1><span class="l" style="--i:0">H</span><span class="l" style="--i:1">a</span><span class="l" style="--i:2">n</span><span class="l" style="--i:3">d</span><span class="l" style="--i:4">m</span><span class="l" style="--i:5">a</span><span class="l" style="--i:6">d</span><span class="l" style="--i:7">e</span><br><span class="l" style="--i:0">f</span><span class="l" style="--i:1">r</span><span class="l" style="--i:2">a</span><span class="l" style="--i:3">m</span><span class="l" style="--i:4">e</span><span class="l" style="--i:5">&nbsp;</span><span class="l" style="--i:6">b</span><span class="l" style="--i:7">y</span><span class="l" style="--i:8">&nbsp;</span><span class="l" style="--i:9">f</span><span class="l" style="--i:10">r</span><span class="l" style="--i:11">a</span><span class="l" style="--i:12">m</span><span class="l" style="--i:13">e</span></h1><svg class="sp" viewBox="0 0 400 200" aria-hidden="true"><g fill="none" stroke="#e2553f" stroke-width="4" stroke-linecap="round"><path d="M30 40l12 12M42 40L30 52M36 30v32M20 46h32"/><path d="M360 150l10-10M370 150l-10-10M365 132v26M352 145h26"/><path d="M350 30q10 10 0 20t0 20"/><circle cx="60" cy="160" r="8"/></g></svg></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f1e6d0;color:#2b2118;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.w{position:relative;padding:6vmin;filter:url(#b0)}
+h1{margin:0;text-align:center;font:400 13vmin/1 'Patrick Hand',cursive;color:#2b2118;text-shadow:.04em .05em 0 #f2b04a}
+h1 .l{display:inline-block}
+.sp{position:absolute;inset:-6%;width:112%;height:112%;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const w=document.getElementById('w'),L=[...document.querySelectorAll('.l')];let f=0;
+function tick(){f=(f+1)%3;w.style.filter=`url(#b${f})`;L.forEach(l=>{l.style.transform=`translate(${(Math.random()-.5)*2.4}px,${(Math.random()-.5)*2.4}px) rotate(${(Math.random()-.5)*3.5}deg)`})}
+if(!RM)setInterval(tick,125);
+</script>
+</body></html>

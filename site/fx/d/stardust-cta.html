@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stardust CTA · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="sd"><canvas></canvas><span>Generate with AI</span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.sd{position:relative;padding:18px 34px;border:0;border-radius:14px;background:radial-gradient(120% 140% at 50% 120%,#7c3aed,#1e1b4b 60%,#0b0a1a);color:#fff;font:600 16px -apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;cursor:pointer;overflow:hidden;box-shadow:inset 0 0 0 1px #c4b5fd55,inset 0 1px 0 #ffffff44,0 10px 40px #7c3aed55;transition:box-shadow .4s,transform .3s}.sd canvas{position:absolute;inset:0;width:100%;height:100%}.sd span{position:relative;text-shadow:0 0 14px #c4b5fd}.sd:hover,.sd.demo{box-shadow:inset 0 0 0 1px #ddd6fe99,inset 0 1px 0 #ffffff66,0 14px 60px #8b5cf6aa;transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const b=document.querySelector('.sd'),c=b.querySelector('canvas'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let P=[],hov=0,tg=0;
+function size(){c.width=b.offsetWidth*d;c.height=b.offsetHeight*d;P=Array.from({length:70},()=>({x:Math.random()*c.width,y:Math.random()*c.height,z:.3+Math.random()*.7,p:Math.random()*6}))}size();addEventListener('resize',size);
+b.addEventListener('pointerenter',()=>tg=1);b.addEventListener('pointerleave',()=>tg=0);
+const it=setInterval(()=>{tg=1-tg;b.classList.toggle('demo',tg===1)},1800);addEventListener('pointermove',()=>{clearInterval(it);b.classList.remove('demo')},{once:true});
+(function l(t){hov+=(tg-hov)*.06;x.clearRect(0,0,c.width,c.height);for(const p of P){p.x+=(.15+hov*2.2)*p.z*d;if(p.x>c.width)p.x=0;const tw=.5+.5*Math.sin(t/400+p.p);x.globalAlpha=(.25+tw*.75)*p.z*(.6+hov*.4);x.fillStyle='#ede9fe';
+ const s=(.6+p.z*1.1)*d*(1+hov*.4);x.fillRect(p.x,p.y,s,s);if(hov>.2&&p.z>.8){x.globalAlpha*=.4;x.fillRect(p.x-s*4*hov,p.y+s*.25,s*4*hov,s*.5)}}x.globalAlpha=1;if(!RM)requestAnimationFrame(l)})(0);
+</script>
+</body></html>

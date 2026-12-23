@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grid Beams · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="hc"><small>Infrastructure</small><h1>Every request,<br>accounted for.</h1></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased}.bm{position:fixed;pointer-events:none;will-change:transform}.bm.v{top:0;width:1px;height:160px;background:linear-gradient(transparent,#8b7cff,#fff);box-shadow:0 0 10px #8b7cff}.bm.hz{left:0;height:1px;width:160px;background:linear-gradient(90deg,transparent,#22d3ee,#fff);box-shadow:0 0 10px #22d3ee}.bm.v.rv{background:linear-gradient(#fff,#8b7cff,transparent)}.bm.hz.rv{background:linear-gradient(90deg,#fff,#22d3ee,transparent)}body{background-image:linear-gradient(#ffffff0e 1px,transparent 1px),linear-gradient(90deg,#ffffff0e 1px,transparent 1px);background-size:64px 64px}body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 45%,transparent,#07070b 85%);pointer-events:none;z-index:2}.hc{position:fixed;inset:0;z-index:3;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center}.hc small{font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;color:#a5a3ff}.hc h1{margin:0;font-size:clamp(28px,7.5vmin,68px);line-height:1.02;letter-spacing:-.045em;font-weight:650;background:linear-gradient(#fff,#a1a1b5);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const G=64;
+function beam(){const v=Math.random()<.6,back=Math.random()<.3,e=document.createElement('i');e.className='bm '+(v?'v':'hz')+(back?' rv':'');const n=Math.floor((v?innerWidth:innerHeight)/G),k=1+Math.floor(Math.random()*Math.max(1,n-1));
+ if(v)e.style.left=k*G+'px';else e.style.top=k*G+'px';document.body.appendChild(e);const L=(v?innerHeight:innerWidth)+160,ax=v?'Y':'X';
+ const fr=[{transform:`translate${ax}(-160px)`},{transform:`translate${ax}(${L}px)`}];if(back)fr.reverse();
+ const a=e.animate(fr,{duration:1700+Math.random()*1700,easing:'cubic-bezier(.45,0,.25,1)'});a.onfinish=()=>e.remove()}
+if(RM){for(let i=0;i<5;i++)beam();document.getAnimations().forEach(a=>{a.currentTime=700;a.pause()})}else{beam();setInterval(beam,520)}
+</script>
+</body></html>

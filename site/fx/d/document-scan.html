@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Scan · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="dc"><div class="pg"><i style="width:72%"></i><i style="width:94%"></i><i style="width:88%"></i><i style="width:60%"></i><i style="width:0%"></i><i style="width:90%"></i><i style="width:84%"></i><i style="width:96%"></i><i style="width:52%"></i><i style="width:0%"></i><i style="width:80%"></i><i style="width:70%"></i></div><div class="pg hi"><i style="width:72%"></i><i style="width:94%"></i><i style="width:88%"></i><i style="width:60%"></i><i style="width:0%"></i><i style="width:90%"></i><i style="width:84%"></i><i style="width:96%"></i><i style="width:52%"></i><i style="width:0%"></i><i style="width:80%"></i><i style="width:70%"></i></div><b class="bm"></b></div><p>Scanning document <span>0%</span></p>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+@property --p{syntax:'<number>';inherits:true;initial-value:0}.dc{position:relative;width:min(70vw,240px);aspect-ratio:3/4;padding:26px 22px;box-sizing:border-box;border-radius:12px;background:#0e0e17;box-shadow:inset 0 0 0 1px #ffffff14,0 30px 60px #0008;animation:sc 2.8s cubic-bezier(.45,0,.55,1) infinite}.pg{position:absolute;inset:26px 22px;display:grid;align-content:start;gap:10px}.pg i{display:block;height:7px;border-radius:4px;background:#ffffff14}.pg i[style*='width:0']{height:4px;background:none}.pg.hi i{background:linear-gradient(90deg,#818cf8,#67e8f9)}.pg.hi{clip-path:inset(0 0 calc((1 - var(--p))*100%) 0)}.bm{position:absolute;left:10px;right:10px;top:calc(26px + var(--p)*(100% - 52px));height:2px;border-radius:2px;background:#c7d2fe;box-shadow:0 0 14px 3px #818cf8,0 -18px 30px #818cf833}p{margin:18px 0 0;text-align:center;font:500 13px -apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;color:#9a9ab0}p span{display:inline-block;min-width:4ch;color:#e0e7ff;font-variant-numeric:tabular-nums}@keyframes sc{0%{--p:0}85%,100%{--p:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dc=document.querySelector('.dc'),sp=document.querySelector('p span');if(!RM)(function l(){sp.textContent=Math.round(parseFloat(getComputedStyle(dc).getPropertyValue('--p'))*100||0)+'%';requestAnimationFrame(l)})();else sp.textContent='100%';
+</script>
+</body></html>

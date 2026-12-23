@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isometric Tile Pulse · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#06060d}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+const N=16;
+function face(pts,col){x.fillStyle=col;x.beginPath();x.moveTo(pts[0],pts[1]);for(let i=2;i<pts.length;i+=2)x.lineTo(pts[i],pts[i+1]);x.closePath();x.fill()}
+function frame(){x.fillStyle='#06060d';x.fillRect(0,0,w,h);const s=Math.min(w*.46/N,h*.62/N),cx=w/2,cy=h/2-N*s*.5+s*.6;
+ const si=N/2+Math.sin(T*.5)*N*.3,sj=N/2+Math.cos(T*.37)*N*.3;
+ for(let j=0;j<N;j++)for(let i=0;i<N;i++){const dist=Math.hypot(i-si,j-sj),k=Math.pow(Math.sin(dist*.62-T*2.4)*.5+.5,3)*Math.max(0,1-dist/(N*.8)),H=k*s*1.7+s*.12;
+  const px=cx+(i-j)*s,py=cy+(i+j)*s*.5,tp=py-H;
+  face([px,tp-s*.5,px+s,tp,px,tp+s*.5,px-s,tp],`hsl(${238-k*50},${70+k*20}%,${22+k*48}%)`);
+  face([px-s,tp,px,tp+s*.5,px,py+s*.5,px-s,py],`hsl(${240-k*40},45%,${12+k*18}%)`);
+  face([px+s,tp,px,tp+s*.5,px,py+s*.5,px+s,py],`hsl(${242-k*40},45%,${8+k*12}%)`);
+  if(k>.6){x.fillStyle=`rgba(120,240,255,${(k-.6)*1.2})`;x.beginPath();x.arc(px,tp,1.6*d,0,7);x.fill()}}}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

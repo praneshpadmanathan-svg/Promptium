@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice Waveform · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="vw"><i class="dot"></i><div class="bars"></div><time>0:00</time></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.vw{display:flex;align-items:center;gap:16px;padding:14px 20px;border-radius:99px;background:#0e0e17;box-shadow:inset 0 0 0 1px #ffffff14,0 20px 50px #0008}.dot{width:10px;height:10px;border-radius:50%;background:#ef4444;box-shadow:0 0 12px #ef4444;animation:pu 1.2s ease-in-out infinite}.bars{display:flex;align-items:center;gap:3px;height:44px}.bars i{width:3px;height:100%;border-radius:3px;background:linear-gradient(#a5b4fc,#818cf8,#a5b4fc);transform:scaleY(.08);transition:transform .09s linear}time{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#9a9ab0;min-width:4ch}@keyframes pu{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const B=document.querySelector('.bars'),tm=document.querySelector('time'),N=34;B.innerHTML='<i></i>'.repeat(N);const I=[...B.children];let lv=Array(N).fill(.08);
+function env(t){const s=Math.max(0,Math.sin(t*6.1))*Math.max(0,Math.sin(t*1.7+.5))*(.6+.4*Math.sin(t*11.3));return Math.sin(t*.5)>-.4?s:0}
+(function l(ms){const t=ms/1000,e=env(t);lv.pop();lv.unshift(.08+e*(.6+.4*Math.random()));I.forEach((b,i)=>{const j=Math.abs(i-N/2)/(N/2),v=lv[Math.round(j*(N-1)*.5)]*(1-j*.35);b.style.transform=`scaleY(${v.toFixed(3)})`});
+ tm.textContent=`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;if(!RM)requestAnimationFrame(l)})(0);
+</script>
+</body></html>

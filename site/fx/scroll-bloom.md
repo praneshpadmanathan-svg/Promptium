@@ -1,0 +1,50 @@
+# Scroll Bloom (Scroll)
+
+> A pinned flower comes to life as you scroll: the stem rises, leaves unfurl, twelve petals open in a spiral from bud to full bloom and the pollen-dusted centre appears last.
+
+Source: https://promptium-jet.vercel.app/fx/scroll-bloom.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#scroll-bloom · Library: https://promptium-jet.vercel.app
+
+Tags: scroll, svg, flower, growth, botanical
+
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
+
+## Instructions for the AI implementing this
+
+1. The code below is a complete, working HTML snippet with no libraries (the Fonts effects only load Google Fonts). Recreate the same visual effect in the user's project.
+2. Adapt it to the user's stack (plain HTML, React, Vue, Svelte, Next.js, etc.). In React, put the markup in JSX, the CSS in the component's stylesheet, and run the script in a `useEffect` with cleanup (cancel `requestAnimationFrame`, remove event listeners).
+3. Scope it: the demo fills the whole viewport (`html, body` rules, `position: fixed`, `innerWidth`). If the user wants it inside a section, size it to that container instead (use the container's `getBoundingClientRect()` and a `ResizeObserver`), and prefix CSS class names to avoid collisions.
+4. Keep the auto-demo behavior only if the user wants motion without interaction; otherwise remove it (scripts that animate on their own until a pointer event, or toggle a `.demo` class).
+5. Respect `prefers-reduced-motion` and keep `devicePixelRatio` handling for sharp canvases. A canvas needs both its pixel size (`width`/`height` attributes, times devicePixelRatio) and a CSS size (for example `width:100%;height:100%`), or it will look cropped on high-density screens.
+6. If the code loads Google Fonts, keep the `<link>` tags (or self-host the same font files, which are under the SIL Open Font License).
+
+## Customize
+
+- `section heights`: scroll distance for each stage
+- `progress()`: 0..1 progress through the pinned section
+- `auto-scroll`: demo only; it stops on wheel, touch or key and can be deleted
+- `12 petals`: petal count and spiral stagger
+- `stage ranges`: stem 0-0.25, leaves 0.2-0.45, petals 0.35-0.9, centre 0.8-1
+
+## Code
+
+```html
+<div class="w" id="w"><div class="pin"><svg viewBox="-200 -260 400 620" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="-1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#e98aa3"/><stop offset="1" stop-color="#fbe3ea"/></linearGradient></defs><path class="stm" id="stm" pathLength="1" d="M0 360 C -20 260, 24 160, 0 0"/><path class="lf" id="l1" d="M0 220 C -60 200, -110 150, -120 120 C -70 120, -20 160, 0 220Z" style="transform-origin:100% 100%"/><path class="lf" id="l2" d="M4 140 C 60 120, 104 80, 112 52 C 64 54, 20 90, 4 140Z" style="transform-origin:0 100%"/><g id="fl"><path class="pt" style="--i:0;--a:0deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:1;--a:30deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:2;--a:60deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:3;--a:90deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:4;--a:120deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:5;--a:150deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:6;--a:180deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:7;--a:210deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:8;--a:240deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:9;--a:270deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:10;--a:300deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><path class="pt" style="--i:11;--a:330deg" d="M0 0 C -26 -40, -18 -110, 0 -130 C 18 -110, 26 -40, 0 0Z"/><circle class="ce" id="ce" r="34"/><g id="po"><circle class="po" cx="-1.6" cy="1.5" r="2.2"/><circle class="po" cx="0.3" cy="-3.1" r="2.2"/><circle class="po" cx="2.3" cy="3.0" r="2.2"/><circle class="po" cx="-4.3" cy="-0.8" r="2.2"/><circle class="po" cx="4.2" cy="-2.6" r="2.2"/><circle class="po" cx="-1.4" cy="5.2" r="2.2"/><circle class="po" cx="-2.7" cy="-5.2" r="2.2"/><circle class="po" cx="5.8" cy="2.1" r="2.2"/><circle class="po" cx="-6.1" cy="2.5" r="2.2"/><circle class="po" cx="2.9" cy="-6.3" r="2.2"/><circle class="po" cx="2.2" cy="7.0" r="2.2"/><circle class="po" cx="-6.6" cy="-3.8" r="2.2"/><circle class="po" cx="7.7" cy="-1.7" r="2.2"/><circle class="po" cx="-4.7" cy="6.7" r="2.2"/><circle class="po" cx="-1.1" cy="-8.4" r="2.2"/><circle class="po" cx="6.7" cy="5.7" r="2.2"/><circle class="po" cx="-9.1" cy="0.4" r="2.2"/><circle class="po" cx="6.6" cy="-6.6" r="2.2"/><circle class="po" cx="-0.4" cy="9.6" r="2.2"/><circle class="po" cx="-6.3" cy="-7.6" r="2.2"/><circle class="po" cx="10.0" cy="1.3" r="2.2"/><circle class="po" cx="-8.5" cy="5.9" r="2.2"/><circle class="po" cx="2.3" cy="-10.3" r="2.2"/><circle class="po" cx="5.4" cy="9.4" r="2.2"/><circle class="po" cx="-10.5" cy="-3.3" r="2.2"/><circle class="po" cx="10.2" cy="-4.7" r="2.2"/><circle class="po" cx="-4.4" cy="10.5" r="2.2"/><circle class="po" cx="-3.9" cy="-11.0" r="2.2"/><circle class="po" cx="10.5" cy="5.5" r="2.2"/><circle class="po" cx="-11.7" cy="3.1" r="2.2"/><circle class="po" cx="6.6" cy="-10.3" r="2.2"/><circle class="po" cx="2.1" cy="12.3" r="2.2"/><circle class="po" cx="-10.0" cy="-7.7" r="2.2"/><circle class="po" cx="12.8" cy="-1.1" r="2.2"/><circle class="po" cx="-8.8" cy="9.6" r="2.2"/><circle class="po" cx="0.1" cy="-13.2" r="2.2"/><circle class="po" cx="9.0" cy="9.9" r="2.2"/><circle class="po" cx="-13.5" cy="-1.2" r="2.2"/><circle class="po" cx="10.9" cy="-8.3" r="2.2"/><circle class="po" cx="-2.5" cy="13.7" r="2.2"/><circle class="po" cx="-7.5" cy="-11.9" r="2.2"/><circle class="po" cx="13.8" cy="3.8" r="2.2"/><circle class="po" cx="-12.8" cy="6.6" r="2.2"/><circle class="po" cx="5.1" cy="-13.7" r="2.2"/><circle class="po" cx="5.6" cy="13.7" r="2.2"/><circle class="po" cx="-13.5" cy="-6.4" r="2.2"/><circle class="po" cx="14.4" cy="-4.4" r="2.2"/><circle class="po" cx="-7.7" cy="13.2" r="2.2"/><circle class="po" cx="-3.2" cy="-15.1" r="2.2"/><circle class="po" cx="12.7" cy="9.0" r="2.2"/><circle class="po" cx="-15.6" cy="1.9" r="2.2"/><circle class="po" cx="10.3" cy="-12.1" r="2.2"/><circle class="po" cx="0.6" cy="16.0" r="2.2"/><circle class="po" cx="-11.3" cy="-11.5" r="2.2"/><circle class="po" cx="16.3" cy="0.8" r="2.2"/><circle class="po" cx="-12.7" cy="10.5" r="2.2"/><circle class="po" cx="2.3" cy="-16.5" r="2.2"/><circle class="po" cx="9.5" cy="13.8" r="2.2"/><circle class="po" cx="-16.5" cy="-3.8" r="2.2"/><circle class="po" cx="14.8" cy="-8.4" r="2.2"/><circle class="po" cx="-5.3" cy="16.3" r="2.2"/><circle class="po" cx="-7.2" cy="-15.8" r="2.2"/><circle class="po" cx="16.1" cy="6.8" r="2.2"/><circle class="po" cx="-16.6" cy="5.9" r="2.2"/><circle class="po" cx="8.3" cy="-15.7" r="2.2"/><circle class="po" cx="4.5" cy="17.3" r="2.2"/><circle class="po" cx="-15.1" cy="-9.8" r="2.2"/><circle class="po" cx="17.9" cy="-3.0" r="2.2"/><circle class="po" cx="-11.3" cy="14.4" r="2.2"/></g></g></svg><p class="cap"><small id="st">Stage</small><span id="nm">A bud</span></p></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto!important}body{margin:0}.w{height:420vh;background:linear-gradient(#f6ede8,#f0dcd8)}.pin{position:sticky;top:0;height:100vh;display:grid;place-items:center}svg{width:min(80vw,70vh);height:90vh;overflow:visible}.stm{fill:none;stroke:#4f7a3a;stroke-width:7;stroke-linecap:round}.lf{fill:#6b9a4a;transform-box:fill-box}.pt{fill:url(#pg);stroke:#d77a92;stroke-width:1.2;transform-origin:0 0}.ce{fill:#e0a72e}.po{fill:#f6d27a}.cap{position:absolute;left:8vw;bottom:10vh;font:italic 400 4.6vmin Georgia,serif;color:#7a3646}.cap small{display:block;font:500 1.4vmin system-ui;letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:#b07a86}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=(v,a,b)=>v<a?a:v>b?b:v;function progress(el){const r=el.getBoundingClientRect();return cl(-r.top/Math.max(1,r.height-innerHeight),0,1)}
+const W=document.getElementById('w'),stm=document.getElementById('stm'),l1=document.getElementById('l1'),l2=document.getElementById('l2'),P=[...document.querySelectorAll('.pt')],ce=document.getElementById('ce'),po=document.getElementById('po'),nm=document.getElementById('nm'),st=document.getElementById('st');
+stm.style.strokeDasharray='1 1';const ez=k=>1-Math.pow(1-k,3);
+function upd(){const p=progress(W),s=ez(cl(p/.25,0,1)),lf=ez(cl((p-.2)/.25,0,1)),op=cl((p-.35)/.55,0,1),cc=ez(cl((p-.8)/.2,0,1));stm.style.strokeDashoffset=(1-s).toFixed(3);
+ l1.style.transform=`scale(${lf})`;l2.style.transform=`scale(${lf})`;
+ P.forEach((e,i)=>{const k=ez(cl(op*1.6-i/12*.6,0,1)),sp=.25+.75*k;e.style.transform=`rotate(${i*30+(1-k)*60}deg) rotate(${(1-k)*-((i%2)?8:-8)}deg) scale(${(.3+.7*k)*sp},${sp}) translateY(${(-k*6).toFixed(1)}px)`;e.style.opacity=s>.95?1:0});
+ ce.style.transform=`scale(${.4+.6*cc})`;po.style.opacity=cc;
+ st.textContent='Stage '+(1+Math.min(4,Math.floor(p*5)));nm.textContent=p<.22?'A green shoot':p<.4?'Leaves unfold':p<.65?'The bud loosens':p<.88?'Petals open':'Full bloom'}
+addEventListener('scroll',upd);upd();
+let au=!RM;['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>au=false,{once:true}));let dir=1;(function as(){if(!au)return;scrollBy(0,dir*2);if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();
+</script>
+```

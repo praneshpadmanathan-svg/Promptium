@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Promptium · 753 web effects your AI can build</title>
-<meta name="description" content="Promptium is a free library of 753 live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover effects. Each one has a link your AI can read and build.">
+<title>Promptium · 913 web effects your AI can build</title>
+<meta name="description" content="Promptium is a free library of 913 live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover effects. Each one has a link your AI can read and build.">
 <meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, button animations, loaders, ai prompts, vibe coding, llms.txt">
 <link rel="canonical" href="https://promptium-jet.vercel.app/">
 <link rel="alternate" type="text/plain" title="LLM index" href="llms.txt">
 <meta property="og:title" content="Promptium · Every effect, one link away">
-<meta property="og:description" content="753 live web effects. Hand your AI one link and it builds the effect into your site.">
+<meta property="og:description" content="913 live web effects. Hand your AI one link and it builds the effect into your site.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://promptium-jet.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -221,10 +221,12 @@ h1,h2{font-weight:500}
 #pre small{display:flex;justify-content:space-between;width:min(300px,64vw);margin:16px auto 0;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-variant-numeric:tabular-nums}
 #gl{transition:transform 1.8s cubic-bezier(.16,1,.3,1),opacity 1.4s}
 body:not(.ready) #gl{transform:scale(1.18);opacity:0}
-.cur{position:fixed;left:0;top:0;z-index:90;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;box-shadow:inset 0 0 0 1px #f3efe880;pointer-events:none;display:grid;place-items:center;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0a0a09;transition:width .45s var(--ease),height .45s var(--ease),margin .45s var(--ease),background .45s,box-shadow .45s;mix-blend-mode:normal}
-.cur.big{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--gold);box-shadow:none}
-.cur span{opacity:0;transition:opacity .3s}.cur.big span{opacity:1}
-.dot{position:fixed;left:0;top:0;z-index:91;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--fg);pointer-events:none}
+.cur{position:fixed;left:0;top:0;z-index:90;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:999px;border:1px solid #d9c4a099;pointer-events:none;display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;font-weight:500;letter-spacing:.06em;color:#0a0a09;white-space:nowrap;overflow:hidden;transition:width .45s var(--ease),height .45s var(--ease),margin .45s var(--ease),background .35s,border-color .35s,opacity .3s}
+.cur.link{width:44px;height:44px;margin:-22px 0 0 -22px;background:#d9c4a01f;border-color:#d9c4a0}
+.cur.big{width:86px;height:32px;margin:-16px 0 0 -43px;background:#d9c4a0;border-color:#d9c4a0}
+.cur span{opacity:0;transition:opacity .25s;transform:translateY(2px)}.cur.big span{opacity:1}
+.dot{position:fixed;left:0;top:0;z-index:91;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#f3efe8;pointer-events:none;mix-blend-mode:difference;box-shadow:0 0 10px #f3efe8aa;transition:opacity .3s,transform .08s}
+.cur.big~.dot{opacity:0}
 @media (hover:hover) and (pointer:fine){body.ccur,body.ccur a{cursor:none}}
 
 /* luminous waterfall down both sides, driven by scroll */
@@ -240,7 +242,7 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
 </head>
 <body>
 <div id="pre" aria-hidden="true"><i class="pa"></i><i class="pb"></i><div class="pc"><span class="wm">Promptium</span><div class="lb" id="lb"><i class="fl" id="pl"></i><i class="hd" id="hd"></i></div><small><span>Loading effects</span><span id="pn">000</span></small></div></div>
-<div class="cur" id="cur"><span>View</span></div><i class="dot" id="dot"></i>
+<div class="cur" id="cur"><span>View &rarr;</span></div><i class="dot" id="dot"></i>
 <i class="bar-top" id="bt"></i>
 <div class="tint" id="tint"></div><canvas class="fall" id="fallR" aria-hidden="true"></canvas>
 <nav id="nav"><a class="logo" href="./"><b></b>Promptium</a><div class="r"><a class="hide" href="#feat">Why Promptium</a><a class="hide" href="#ai">How it works</a><a class="hide" href="pricing.html">Premium</a><a class="btn p sm mag" href="library.html">Open library</a></div></nav>
@@ -279,7 +281,7 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
 <section id="feat"><div class="wrap">
   <div class="lbl reveal"><b>04</b> Why Promptium</div><h2 class="reveal">Why people<br><i class="s grad">build with Promptium.</i></h2>
   <div class="fg">
-    <div class="f w2" style="--g:linear-gradient(135deg,#ff375f,#5e5ce6)"><span class="stat">753</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3l14 9-14 9z"/></svg></div><h3>Every preview is live</h3><p>Backgrounds, shaders, particles, cursor trails, text, fonts, buttons, loaders, 3D and scroll effects. All 753 run in the page, at full quality.</p></div>
+    <div class="f w2" style="--g:linear-gradient(135deg,#ff375f,#5e5ce6)"><span class="stat">913</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3l14 9-14 9z"/></svg></div><h3>Every preview is live</h3><p>Backgrounds, shaders, particles, cursor trails, text, fonts, buttons, loaders, 3D and scroll effects. All 913 run in the page, at full quality.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#0a84ff,#64d2ff)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><h3>One link per effect</h3><p>A clean Markdown spec any AI can read: the code, the settings and how to fit it into your stack.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#30d158,#64d2ff)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></div><h3>Copy-ready prompts</h3><p>One tap copies a prompt with the code inside, written to adapt the effect to React, Vue or plain HTML.</p></div>
     <div class="f" style="--g:linear-gradient(135deg,#bf5af2,#ff375f)"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg></div><h3>Built for AI agents</h3><p>A built-in index lets coding agents like Claude Code or Cursor find and use any effect on their own.</p></div>
@@ -303,7 +305,7 @@ body:not(.ready) #gl{transform:scale(1.18);opacity:0}
 <footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="library.html">Library</a> · <a href="legal.html">License &amp; legal</a> · <a href="legal.html#privacy">Privacy</a> · <a href="llms.txt">AI index</a></span></div></footer>
 
 <script>
-const $=s=>document.querySelector(s),ORIGIN="https://promptium-jet.vercel.app",TOTAL=753,CC={"Backgrounds": 75, "Shaders": 107, "Particles": 64, "Cursor & Trails": 46, "Text": 87, "Fonts": 80, "Buttons & Hover": 153, "Loaders": 65, "3D": 40, "Scroll": 36};
+const $=s=>document.querySelector(s),ORIGIN="https://promptium-jet.vercel.app",TOTAL=913,CC={"Backgrounds": 91, "Shaders": 123, "Particles": 80, "Cursor & Trails": 62, "Text": 103, "Fonts": 96, "Buttons & Hover": 169, "Loaders": 81, "3D": 56, "Scroll": 52};
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover)').matches;
 const base=/^https?:/.test(location.protocol)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=t=>1-Math.pow(1-t,3),ss=(a,b,v)=>clamp((v-a)/(b-a));
@@ -391,15 +393,16 @@ requestAnimationFrame(frame);
 // ---- preloader: a floating bar fills, then the screen splits open into the hero ----
 {const pre=$('#pre'),pn=$('#pn'),pl=$('#pl'),hd=$('#hd'),lb=$('#lb');
  const done=()=>{pre.classList.add('out');setTimeout(()=>{pre.classList.add('go');document.body.classList.add('ready')},380);setTimeout(()=>pre.remove(),1800)};
- if(rm){pre.remove();document.body.classList.add('ready')}else{const t0=performance.now(),D=1700;let ls=0;
+ if(rm){pre.remove();document.body.classList.add('ready')}else{const t0=performance.now(),D=1100;let ls=0;
   (function s(t){const k=Math.min(1,(t-t0)/D),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,w=lb.clientWidth-4;
    pn.textContent=String(Math.round(e*100)).padStart(3,'0');pl.style.width=(e*w)+'px';hd.style.left=(2+e*w)+'px';
    if(t-ls>40&&k<1){ls=t;const sp=document.createElement('i');sp.className='sp';sp.style.cssText=`left:${2+e*w}px;top:${4+Math.random()*4}px;--dx:${-10-Math.random()*26}px;--dy:${(Math.random()-.5)*22}px`;lb.appendChild(sp);setTimeout(()=>sp.remove(),900)}
    k<1?requestAnimationFrame(s):setTimeout(done,220)})(t0)}}
 // ---- custom cursor ----
 if(fine&&!rm){document.body.classList.add('ccur');const c=$('#cur'),d=$('#dot');let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
- addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;d.style.transform=`translate(${x}px,${y}px)`;const a=e.target.closest('.lc,.cc,a.kick');c.classList.toggle('big',!!a);const l=e.target.closest('a,button');c.style.boxShadow=l&&!a?'inset 0 0 0 1px #d9c4a0':''},{passive:true});
- (function f(){cx=lerp(cx,x,.16);cy=lerp(cy,y,.16);c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(f)})()}else{$('#cur').remove();$('#dot').remove()}
+ addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;d.style.transform=`translate(${x}px,${y}px)`;const a=e.target.closest('.lc,.cc');c.classList.toggle('big',!!a);c.classList.toggle('link',!a&&!!e.target.closest('a,button'))},{passive:true});
+ document.addEventListener('pointerleave',()=>{c.style.opacity=0;d.style.opacity=0});document.addEventListener('pointerenter',()=>{c.style.opacity='';d.style.opacity=''});
+ (function f(){cx=lerp(cx,x,.2);cy=lerp(cy,y,.2);c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(f)})()}else{$('#cur').remove();$('#dot').remove()}
 // ---- marquee moves with scroll speed ----
 {const mq=$('#mq'),W=['Aurora','Liquid Chrome','Magnetic Button','Glitch Text','Starfield','Metaballs','Typewriter','Plasma','Ferrofluid','Galaxy'];mq.innerHTML=[...W,...W,...W].map(w=>`<span>${w}</span>`).join('');let off=0,last=scrollY;
  (function f(){const v=scrollY-last;last=scrollY;off-=(rm?0:.4)+Math.abs(v)*.25;const half=mq.scrollWidth/3;if(-off>half)off+=half;mq.style.transform=`translateX(${off}px)`;requestAnimationFrame(f)})()}

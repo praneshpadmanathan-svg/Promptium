@@ -1,0 +1,35 @@
+# Risograph Bloom (Backgrounds)
+
+> A two-ink risograph print of a sun, leaves and tide lines in fluorescent pink and blue, overprinting where they cross, with speckled ink, soft edges and a gentle misregistration shift.
+
+Source: https://promptium-jet.vercel.app/fx/risograph-bloom.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#risograph-bloom · Library: https://promptium-jet.vercel.app
+
+Tags: svg, risograph, print, grain, art
+
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
+
+## Instructions for the AI implementing this
+
+1. The code below is a complete, working HTML snippet with no libraries (the Fonts effects only load Google Fonts). Recreate the same visual effect in the user's project.
+2. Adapt it to the user's stack (plain HTML, React, Vue, Svelte, Next.js, etc.). In React, put the markup in JSX, the CSS in the component's stylesheet, and run the script in a `useEffect` with cleanup (cancel `requestAnimationFrame`, remove event listeners).
+3. Scope it: the demo fills the whole viewport (`html, body` rules, `position: fixed`, `innerWidth`). If the user wants it inside a section, size it to that container instead (use the container's `getBoundingClientRect()` and a `ResizeObserver`), and prefix CSS class names to avoid collisions.
+4. Keep the auto-demo behavior only if the user wants motion without interaction; otherwise remove it (scripts that animate on their own until a pointer event, or toggle a `.demo` class).
+5. Respect `prefers-reduced-motion` and keep `devicePixelRatio` handling for sharp canvases. A canvas needs both its pixel size (`width`/`height` attributes, times devicePixelRatio) and a CSS size (for example `width:100%;height:100%`), or it will look cropped on high-density screens.
+6. If the code loads Google Fonts, keep the `<link>` tags (or self-host the same font files, which are under the SIL Open Font License).
+
+## Customize
+
+- `#ff4fa3 / #1b6fd1`: the two ink colours
+- `feColorMatrix -2.4 2.05`: ink coverage (speckle)
+- `mis keyframes`: registration shift per ink
+
+## Code
+
+```html
+<svg width="0" height="0" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 2.05" result="k"/><feComposite in="SourceGraphic" in2="k" operator="in" result="g"/><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="8" result="wv"/><feDisplacementMap in="g" in2="wv" scale="6"/></filter></svg><svg class="ly pk" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"><g fill="#ff4fa3"><g class="s"><circle cx="520" cy="330" r="170"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(0 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(30 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(60 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(90 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(120 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(150 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(180 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(210 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(240 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(270 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(300 520 330)"/><rect x="512" y="110" width="16" height="44" rx="8" transform="rotate(330 520 330)"/></g><g class="sw"><path transform="translate(300 470) rotate(-20) scale(1.6)" d="M0 -90 C 55 -60 60 40 0 95 C -60 40 -55 -60 0 -90Z M0 -80 L0 90" stroke="#f3eee2" stroke-width="5"/></g><circle cx="830" cy="560" r="40"/><circle cx="160" cy="160" r="22"/></g></svg><svg class="ly bl" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"><g fill="#1b6fd1"><g class="sw" style="animation-delay:-4s"><path transform="translate(720 450) rotate(25) scale(1.9)" d="M0 -90 C 55 -60 60 40 0 95 C -60 40 -55 -60 0 -90Z M0 -80 L0 90" stroke="#f3eee2" stroke-width="4"/></g><g class="tl" fill="none" stroke="#1b6fd1" stroke-width="16" stroke-linecap="round"><path d="M-200 560 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0"/><path d="M-200 596 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0"/><path d="M-200 632 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0"/><path d="M-200 668 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0 q 50 -26 100 0 t 100 0"/></g><circle cx="440" cy="250" r="90" opacity=".85"/></g></svg><i class="grain" aria-hidden="true"></i>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#f3eee2}svg.ly{position:fixed;inset:0;width:100%;height:100%;mix-blend-mode:multiply;filter:url(#ink)}.pk{animation:mis 6s steps(1) infinite}.bl{animation:mis 6s steps(1) infinite -3s}.pk .s{animation:spin 80s linear infinite;transform-origin:520px 330px}.sw{animation:sw 9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}.tl{animation:tl 12s linear infinite}@keyframes mis{0%{transform:translate(0,0)}33%{transform:translate(2px,-1px)}66%{transform:translate(-1px,2px)}}@keyframes spin{to{transform:rotate(1turn)}}@keyframes sw{to{transform:rotate(7deg)}}@keyframes tl{to{transform:translateX(-200px)}}.grain{position:fixed;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.8%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23n%29%27/%3E%3C/svg%3E");opacity:.32;mix-blend-mode:multiply}.grain::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27400%27%20height%3D%27400%27%3E%3Cfilter%20id%3D%27f%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.012%20.09%27%20numOctaves%3D%273%27%20seed%3D%274%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23f%29%27/%3E%3C/svg%3E");opacity:.35;mix-blend-mode:multiply}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+```
