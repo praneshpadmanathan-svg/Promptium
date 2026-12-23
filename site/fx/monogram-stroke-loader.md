@@ -1,8 +1,35 @@
-# Monogram Stroke Loader (Loaders) · Premium
+# Monogram Stroke Loader (Loaders)
 
 > A geometric monogram draws itself in fine gold strokes, fills with a soft gilt glow, holds, then fades to draw again.
 
-This effect is part of the Promptium Premium Luxury collection. Its code and AI-ready spec come with Premium: https://promptium-jet.vercel.app/pricing.html
+Source: https://promptium-jet.vercel.app/fx/monogram-stroke-loader.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#monogram-stroke-loader · Library: https://promptium-jet.vercel.app
 
-Live demo: https://promptium-jet.vercel.app/library.html#fx/monogram-stroke-loader
 Tags: loader, svg, stroke, monogram
+
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
+
+## Instructions for the AI implementing this
+
+1. The code below is a complete, working HTML snippet with no libraries (the Fonts effects only load Google Fonts). Recreate the same visual effect in the user's project.
+2. Adapt it to the user's stack (plain HTML, React, Vue, Svelte, Next.js, etc.). In React, put the markup in JSX, the CSS in the component's stylesheet, and run the script in a `useEffect` with cleanup (cancel `requestAnimationFrame`, remove event listeners).
+3. Scope it: the demo fills the whole viewport (`html, body` rules, `position: fixed`, `innerWidth`). If the user wants it inside a section, size it to that container instead (use the container's `getBoundingClientRect()` and a `ResizeObserver`), and prefix CSS class names to avoid collisions.
+4. Keep the auto-demo behavior only if the user wants motion without interaction; otherwise remove it (scripts that animate on their own until a pointer event, or toggle a `.demo` class).
+5. Respect `prefers-reduced-motion` and keep `devicePixelRatio` handling for sharp canvases. A canvas needs both its pixel size (`width`/`height` attributes, times devicePixelRatio) and a CSS size (for example `width:100%;height:100%`), or it will look cropped on high-density screens.
+6. If the code loads Google Fonts, keep the `<link>` tags (or self-host the same font files, which are under the SIL Open Font License).
+
+## Customize
+
+- `paths`: your own monogram strokes (each with pathLength=1)
+- `4.4s`: full cycle
+- `animation-delay`: stagger between strokes
+
+## Code
+
+```html
+<div><svg viewBox="0 0 120 120" width="150"><circle class="p p1" cx="60" cy="60" r="54" pathLength="1"/><path class="p p2" d="M60 10 L110 60 L60 110 L10 60 Z" pathLength="1"/><path class="p p3 fl" d="M60 32 L88 60 L60 88 L32 60 Z" pathLength="1"/><path class="p p4" d="M60 10 V110 M10 60 H110" pathLength="1"/></svg><p class="cp">Atelier</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+svg{display:block;overflow:visible}.p{fill:none;stroke:#c9a96e;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 4.4s cubic-bezier(.65,0,.35,1) infinite}.p2{animation-delay:.15s}.p3{animation-delay:.3s}.p4{animation-delay:.45s;stroke-width:.6}.fl{fill:#c9a96e;fill-opacity:0;animation-name:dr,fi}@keyframes dr{0%{stroke-dashoffset:1;opacity:1}40%,78%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}@keyframes fi{0%,38%{fill-opacity:0}55%,78%{fill-opacity:.85}92%,100%{fill-opacity:0}}.cp{margin-top:22px;font:500 10px/1 system-ui;letter-spacing:.45em;text-transform:uppercase;color:#c9a96e;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+```

@@ -105,10 +105,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <main><div class="wrap">
 <div class="lbl">Premium</div>
 <h1>The Luxury<br><i class="s grad">collection.</i></h1>
-<p class="lead">__NPREM__ effects inspired by award-winning luxury websites: watch loaders, gold foil, page transitions, editorial type and more. Pay once, keep them forever.</p>
+<p class="lead">For a limited time, Premium is free for everyone until __PROMO__. __NPREM__ effects inspired by award-winning luxury websites: watch loaders, gold foil, page transitions, editorial type and more. After that, Premium is __PRICE__ one time.</p>
 <div class="plans">
  <div class="plan"><h2>Free</h2><div class="pr">$0</div><p>Everything you need to start.</p><ul><li>__NFREE__ effects with full code</li><li>An AI link for every effect</li><li>Copy-ready prompts</li><li>Free for commercial use (MIT)</li></ul><a class="btn g" href="library.html">Browse free effects</a></div>
- <div class="plan gold"><span class="badge">Lifetime</span><h2>Premium</h2><div class="pr">__PRICE__<small>one time</small></div><p>The full library, including every Luxury effect.</p><ul><li>All __NPREM__ Luxury collection effects</li><li>Full code and copy-ready AI prompts</li><li>Every Premium effect added later</li><li>Use in personal and client work</li></ul><a class="btn goldb" id="buy" href="__PREMIUM_URL__">Get Premium</a></div>
+ <div class="plan gold"><span class="badge">Launch offer</span><h2>Premium</h2><div class="pr"><s style="color:#8d877d;font-size:.6em">__PRICE__</s> Free<small>until __PROMO__</small></div><p>The full library, including every Luxury effect.</p><ul><li>All __NPREM__ Luxury collection effects</li><li>Full code and copy-ready AI prompts</li><li>Every Premium effect added later</li><li>Use in personal and client work</li></ul><a class="btn goldb" id="buy" href="library.html">Get Premium free</a></div>
 </div>
 <section class="faq"><h2>Questions</h2>
 <details><summary>How do I unlock Premium after paying?</summary><p>After checkout you return to the library and Premium unlocks in that browser. Keep your receipt email; if you change browsers, contact us with the receipt and we will restore access.</p></details>
@@ -119,5 +119,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </section>
 </div></main>
 <footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="library.html">Library</a> · <a href="legal.html">License &amp; legal</a> · <a href="legal.html#privacy">Privacy</a></span></div></footer>
-<script>{const b=document.getElementById('buy');if(!/^https:\/\/(buy\.stripe\.com|checkout\.stripe\.com)\//.test(b.getAttribute('href'))){b.textContent='Coming soon';b.setAttribute('aria-disabled','true');b.removeAttribute('href')}}</script>
+<script>{const b=document.getElementById('buy');if(b.getAttribute('href')==='library.html')b.dataset.ok=1;else if(!/^https:\/\/(buy\.stripe\.com|checkout\.stripe\.com)\//.test(b.getAttribute('href'))){b.textContent='Coming soon';b.setAttribute('aria-disabled','true');b.removeAttribute('href')}}</script>
 </body></html>

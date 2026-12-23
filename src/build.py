@@ -8,6 +8,11 @@ _N2 = len(FX)
 PREMIUM = {f["slug"] for f in FX[_N:_N2]}
 import fx15  # lighting batch (free)
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
+import datetime
+PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "2027-01-23")  # Premium is free for everyone until this date (inclusive)
+PROMO = bool(PROMO_UNTIL) and datetime.date.today() <= datetime.date.fromisoformat(PROMO_UNTIL)
+PROMO_LABEL = datetime.date.fromisoformat(PROMO_UNTIL).strftime("%b %-d, %Y") if PROMO_UNTIL else ""
+LOCKED = set() if PROMO else PREMIUM
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", "site")
 SITE = "Promptium"
@@ -61,7 +66,7 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 ```html
 {f['code'].rstrip()}
 ```
-""" if f["slug"] not in PREMIUM else f"""# {f['name']} ({f['cat']}) · Premium
+""" if f["slug"] not in LOCKED else f"""# {f['name']} ({f['cat']}) · Premium
 
 > {f['summary']}
 
@@ -74,7 +79,7 @@ Tags: {', '.join(f['tags'])}
 data = []
 for f in FX:
     open(os.path.join(OUT, "fx", f["slug"] + ".md"), "w").write(spec(f))
-    data.append({k: f[k] for k in ("slug","name","cat","summary","tags")} | {"params": f["params"], "code": "" if f["slug"] in PREMIUM else f["code"]} | ({"premium": True} if f["slug"] in PREMIUM else {}))
+    data.append({k: f[k] for k in ("slug","name","cat","summary","tags")} | {"params": f["params"], "code": "" if f["slug"] in LOCKED else f["code"]} | ({"premium": True} if f["slug"] in PREMIUM else {}))
 
 # llms.txt (index) and llms-full.txt (everything)
 lines = [f"# {SITE}", "", f"> {SITE} is a library of {len(FX)} copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.", "",
@@ -83,10 +88,10 @@ for c in CATS:
     lines.append(f"## {c}\n")
     for f in FX:
         if f["cat"] == c:
-            lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}" + (" (Premium)" if f['slug'] in PREMIUM else ""))
+            lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}" + (((" (Premium, free until " + PROMO_LABEL + ")") if PROMO else " (Premium)") if f['slug'] in PREMIUM else ""))
     lines.append("")
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
-open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in PREMIUM))
+open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in LOCKED))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
 urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
@@ -114,15 +119,15 @@ lite = [{k: v for k, v in d.items() if k != "code"} for d in data]
 idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
           .replace("__COUNT__", str(len(FX)))
           .replace("__CATS__", json.dumps(CATS))
-          .replace("__ORIGIN__", ORIGIN).replace("__PREMIUM_URL__", PREMIUM_URL)
+          .replace("__ORIGIN__", ORIGIN).replace("__PREMIUM_URL__", PREMIUM_URL).replace("__PROMO__", PROMO_LABEL if PROMO else "")
           .replace("__STATIC__", "".join(f'<li><a href="fx/{f["slug"]}.md">{html.escape(f["name"])}</a> ({html.escape(f["cat"])})</li>' for f in FX)))
 open(os.path.join(OUT, "library.html"), "w").write(idx)
 home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read()
 home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
-            .replace("__CATCOUNTS__", json.dumps(counts)))
+            .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else ""))
 open(os.path.join(OUT, "index.html"), "w").write(home)
 pr = open(os.path.join(os.path.dirname(__file__), "pricing.template.html")).read()
 pr = (pr.replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX))).replace("__NPREM__", str(len(PREMIUM))).replace("__NFREE__", str(len(FX) - len(PREMIUM)))
-        .replace("__PRICE__", os.environ.get("PRICE", "$4.99")).replace("__PREMIUM_URL__", PREMIUM_URL or "#"))
+        .replace("__PRICE__", os.environ.get("PRICE", "$4.99")).replace("__PREMIUM_URL__", PREMIUM_URL or "#").replace("__PROMO__", PROMO_LABEL if PROMO else ""))
 open(os.path.join(OUT, "pricing.html"), "w").write(pr)
 print(len(FX), "effects", counts)

@@ -251,12 +251,16 @@ summary::after{transition:transform .3s}details[open] summary::after{transform:r
 .sheet.is-prem .sh-prem{display:block}
 .sheet.is-prem #copy-prompt,.sheet.is-prem #copy-link,.sheet.is-prem details{display:none}
 .sheet.prem-open #copy-link,.sheet.prem-open .linkbox{display:none}
+.sh-promo{display:none;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#f6e3b433,#d9b46a33);border:1px solid #d9b46a66;font-size:14px}
+.promo-bar{position:relative;z-index:21;text-align:center;font-size:13px;padding:9px 16px;background:linear-gradient(90deg,#f6e3b4,#d9b46a,#f3dca5);color:#2a1f0a}
+.promo-bar a{text-decoration:underline}
 .btn.gold{background:linear-gradient(135deg,#f6e3b4,#d9b46a 55%,#f3dca5);color:#2a1f0a}
 @media (prefers-reduced-motion:reduce){.card:hover::after{animation:none}}
 </style>
 </head>
 <body>
 <div id="pre" aria-hidden="true"><i class="pa"></i><i class="pb"></i><div class="pc"><span class="wm">Promptium</span><div class="lb" id="lb"><i class="fl" id="pl"></i><i class="hd" id="hd"></i></div><small><span>Opening the library</span><span id="pn">000</span></small></div></div>
+<div class="promo-bar" id="promo-bar">Launch offer: all Premium effects are free until __PROMO__. <a href="pricing.html">Learn more</a></div>
 <nav><div class="wrap"><a class="logo" href="./"><i></i>Promptium</a><div class="links"><a href="./">Home</a><a href="#library">Library</a><a href="pricing.html">Premium</a><a href="#how">For AI</a><a href="llms.txt">llms.txt</a></div></div></nav>
 
 <header class="hero">
@@ -293,7 +297,7 @@ summary::after{transition:transform .3s}details[open] summary::after{transform:r
       <div class="tags" id="sh-tags"></div>
       <div class="params" id="sh-params"></div>
     </div>
-    <div class="actions"><div class="sh-prem"><b>Premium effect</b><br>The code and AI link for this effect come with Promptium Premium.<br><a class="btn gold" id="go-prem" style="margin-top:12px" href="#" target="_blank" rel="noopener">Get Premium</a></div>
+    <div class="actions"><div class="sh-promo" id="sh-promo">Premium effect, <b>free for everyone until __PROMO__</b>.</div><div class="sh-prem"><b>Premium effect</b><br>The code and AI link for this effect come with Promptium Premium.<br><a class="btn gold" id="go-prem" style="margin-top:12px" href="#" target="_blank" rel="noopener">Get Premium</a></div>
       <button class="btn p" id="copy-prompt">Copy prompt for AI</button>
       <button class="btn s" id="copy-link">Copy AI link</button>
       <div class="linkbox"><span id="sh-link"></span></div>
@@ -306,7 +310,7 @@ summary::after{transition:transform .3s}details[open] summary::after{transform:r
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const FX=__DATA__,CATS=__CATS__,ORIGIN="__ORIGIN__",PREMIUM_URL="__PREMIUM_URL__";
+const FX=__DATA__,CATS=__CATS__,ORIGIN="__ORIGIN__",PREMIUM_URL="__PREMIUM_URL__",PROMO="__PROMO__";
 const $=s=>document.querySelector(s),grid=$('#grid'),esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));let cat='All',q='';
 const base=/^https?:/.test(location.protocol)&&/(^|\.)vercel\.app$|promptium/.test(location.host)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
 const mdURL=f=>`${base}/fx/${f.slug}.md`;
@@ -327,6 +331,7 @@ let READY=false;
    pn.textContent=String(Math.round(e*100)).padStart(3,'0');pl.style.width=(e*w)+'px';hd.style.left=(2+e*w)+'px';
    if(t-ls>40&&k<1){ls=t;const sp=document.createElement('i');sp.className='sp';sp.style.cssText=`left:${2+e*w}px;top:${4+Math.random()*4}px;--dx:${-10-Math.random()*26}px;--dy:${(Math.random()-.5)*22}px`;lb.appendChild(sp);setTimeout(()=>sp.remove(),900)}
    k<1?requestAnimationFrame(s):setTimeout(done,200)})(t0)}}
+if(!PROMO)$('#promo-bar').remove();
 // lazy live previews: only cards in view play, at most MAX at once, paused while the sheet is open
 const MAX=8,live=new Set();let paused=false;
 function stop(pv){const i=pv.querySelector('iframe');if(i)i.remove();live.delete(pv)}
@@ -363,7 +368,7 @@ function render(){
  io.disconnect();live.clear();grid.innerHTML='';let k=0;
  const list=search(q).filter(f=>cat==='All'||f.cat===cat);
  for(const f of list){const a=document.createElement('a');a.className='card';a.href='#fx/'+f.slug;a.style.animationDelay=Math.min(k++,12)*35+'ms';
-  a.innerHTML=`${f.premium?'<span class="prem"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>Premium</span>':''}<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.querySelector('.pv');pv.__f=f;io.observe(pv);grid.appendChild(a)}
+  a.innerHTML=`${f.premium?'<span class="prem"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>Premium'+(PROMO?' · Free':'')+'</span>':''}<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.querySelector('.pv');pv.__f=f;io.observe(pv);grid.appendChild(a)}
  $('#empty').style.display=list.length?'none':'block';$('#rs').innerHTML=q.trim()?`<b>${list.length}</b> ${list.length===1?'effect':'effects'} for “${esc(q.trim())}”${cat!=='All'?' in '+esc(cat):''}`:''}
 render();
 
@@ -394,7 +399,7 @@ const UNL={code:null};
 {const u=new URLSearchParams(location.search).get('session_id');if(u&&/^cs_/.test(u)){localStorage.setItem('pm-session',u);history.replaceState(null,'',location.pathname+location.hash)}}
 {const SID=localStorage.getItem('pm-session');if(SID&&HOSTED)fetch('api/premium?session_id='+encodeURIComponent(SID)).then(r=>r.json()).then(j=>{if(j.ok){UNL.code=j.code;document.body.classList.add('unlocked');toast('Premium unlocked. Enjoy the Luxury collection.')}}).catch(()=>{})}
 const getCode=async f=>{if(f.premium&&UNL.code){f.code=UNL.code[f.slug]||'';return f.code}if(!CODE)CODE=fetch('fx/code.json').then(r=>r.json());const all=await CODE;f.code=all[f.slug]||'';return f.code};
-function open(f){cur=f;$('#sheet').classList.toggle('is-prem',!!f.premium&&!UNL.code);$('#sheet').classList.toggle('prem-open',!!f.premium&&!!UNL.code);$('#go-prem').href=PREMIUM_URL||'pricing.html';lastFocus=document.activeElement;paused=true;[...live].forEach(stop);$('#sh-cat').textContent=f.cat;$('#sh-name').textContent=f.name;$('#sh-sum').textContent=f.summary;
+function open(f){cur=f;const unlocked=!!UNL.code||!!PROMO;$('#sheet').classList.toggle('is-prem',!!f.premium&&!unlocked);$('#sheet').classList.toggle('prem-open',!!f.premium&&unlocked&&!PROMO);$('#sh-promo').style.display=f.premium&&PROMO?'block':'none';$('#go-prem').href=PREMIUM_URL||'pricing.html';lastFocus=document.activeElement;paused=true;[...live].forEach(stop);$('#sh-cat').textContent=f.cat;$('#sh-name').textContent=f.name;$('#sh-sum').textContent=f.summary;
  $('#sh-tags').innerHTML=f.tags.map(x=>`<span>${esc(x)}</span>`).join('');
  $('#sh-params').innerHTML=f.params.map(([k,v])=>`<div><b>${esc(k)}</b> ${esc(v)}</div>`).join('');
  $('#sh-code').textContent='Loading code…';getCode(f).then(c=>{if(cur===f)$('#sh-code').textContent=c});$('#sh-link').textContent=mdURL(f);$('#open-full').href=demo(f.slug);
