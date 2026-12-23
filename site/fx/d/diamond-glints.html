@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diamond Glints · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=Jost:wght@400&display=swap" rel="stylesheet">
+
+<div class="w" id="w"><h1 id="h">Brilliance</h1><p>Round cut &middot; Platinum setting</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0d10;color:#f2ede4;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.w{position:relative;text-align:center}
+h1{margin:0;padding:0 .06em;font:500 15vmin/1.1 'Bodoni Moda',serif;background:linear-gradient(110deg,#7d868f 0%,#dfe5ea 25%,#ffffff 32%,#aab3bc 45%,#e8edf1 60%,#ffffff 66%,#8a939c 85%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:s 8s ease-in-out infinite alternate}
+p{margin:1.6vmin 0 0;font:400 1.7vmin 'Jost',sans-serif;letter-spacing:.45em;padding-left:.45em;text-transform:uppercase;color:#8d96a1}
+.g{position:absolute;width:var(--s);aspect-ratio:1;margin:calc(var(--s)/-2);pointer-events:none;animation:gl 1.6s ease-in-out forwards}
+.g::before{content:'';position:absolute;inset:0;background:#fff;clip-path:polygon(50% 0,56% 44%,100% 50%,56% 56%,50% 100%,44% 56%,0 50%,44% 44%)}
+.g::after{content:'';position:absolute;inset:30%;border-radius:50%;background:#fff;filter:blur(4px)}
+@keyframes s{to{background-position:100% 0}}
+@keyframes gl{0%{transform:scale(0) rotate(0);opacity:0}45%{transform:scale(1) rotate(45deg);opacity:1}100%{transform:scale(0) rotate(90deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const w=document.getElementById('w'),h=document.getElementById('h');
+function glint(){const r=h.getBoundingClientRect(),o=w.getBoundingClientRect(),g=document.createElement('i');g.className='g';
+ const x=r.left-o.left+r.width*(.08+Math.random()*.84),y=r.top-o.top+r.height*(.25+Math.random()*.5),s=10+Math.random()*16;
+ g.style.cssText=`left:${x}px;top:${y}px;--s:${s}px`;w.appendChild(g);setTimeout(()=>g.remove(),1700)}
+if(!RM)setInterval(glint,520);
+</script>
+</body></html>

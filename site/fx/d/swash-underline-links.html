@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swash Underline Links · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<nav><a class="sw" href="#">Collections<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12 C 40 4, 90 18, 130 9 S 185 6, 198 13"/></svg></a><a class="sw" href="#">Maison<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12 C 40 4, 90 18, 130 9 S 185 6, 198 13"/></svg></a><a class="sw" href="#">Journal<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12 C 40 4, 90 18, 130 9 S 185 6, 198 13"/></svg></a></nav>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+nav{display:flex;gap:clamp(22px,6vw,52px);flex-wrap:wrap;justify-content:center}.sw{position:relative;padding:6px 0;color:#efe8da;font:400 clamp(20px,4vmin,28px)/1 Georgia,serif;text-decoration:none;transition:color .5s}.sw svg{position:absolute;left:-4%;width:108%;bottom:-12px;height:14px;overflow:visible}.sw path{fill:none;stroke:#c9a96e;stroke-width:1.4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s cubic-bezier(.6,0,.2,1)}.sw:hover,.sw.demo{color:#fff}.sw:hover path,.sw.demo path{stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const Ls=[...document.querySelectorAll('.sw')];let k=0;const it=setInterval(()=>{Ls.forEach((l,i)=>l.classList.toggle('demo',i===k%Ls.length));k++},1300);addEventListener('pointermove',()=>{clearInterval(it);Ls.forEach(l=>l.classList.remove('demo'))},{once:true});
+</script>
+</body></html>

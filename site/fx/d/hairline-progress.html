@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hairline Progress · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="hp"><div class="rw"><small>Loading the collection</small><span id="pc">0</span></div><div class="ln"><b id="f"></b><i style="left:25%" data-v="25"></i><i style="left:50%" data-v="50"></i><i style="left:75%" data-v="75"></i><i style="left:100%" data-v="100"></i></div><div class="rw2"><span>I</span><span>II</span><span>III</span><span>IV</span></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.hp{width:min(72vw,620px);color:#efe6d4}.rw{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}.rw small{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:#8d867a}.rw span{font:300 44px/1 Georgia,serif;font-variant-numeric:tabular-nums}.rw span::after{content:'%';font-size:.4em;color:#c9a96e;margin-left:4px}.ln{position:relative;height:1px;background:#ffffff22}.ln b{position:absolute;inset:0;background:#c9a96e;transform-origin:left;transform:scaleX(0)}.ln i{position:absolute;top:-4px;width:1px;height:9px;background:#ffffff33;transition:background .4s,box-shadow .4s}.ln i.on{background:#f1dca6;box-shadow:0 0 6px #f1dca6}.rw2{display:grid;grid-template-columns:repeat(4,1fr);margin-top:12px;font:italic 13px Georgia,serif;color:#8d867a}.rw2 span{text-align:right}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const f=document.getElementById('f'),pc=document.getElementById('pc'),M=[...document.querySelectorAll('.ln i')],RUN=4200,T=RUN+1500;
+const curve=p=>{const s=p*p*(3-2*p);return Math.min(1,s+.035*Math.sin(p*Math.PI*4)*(1-p))};
+(function l(t){const q=t%T,p=q<RUN?Math.max(0,curve(q/RUN)):q<RUN+900?1:1-(q-RUN-900)/600,v=Math.max(0,p)*100;f.style.transform=`scaleX(${(v/100).toFixed(4)})`;pc.textContent=Math.round(v);M.forEach(m=>m.classList.toggle('on',v>=+m.dataset.v-.5));requestAnimationFrame(l)})(0);
+</script>
+</body></html>

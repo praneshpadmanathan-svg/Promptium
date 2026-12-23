@@ -2,6 +2,10 @@ import json, os, shutil, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import fx1, fx2, fx3, fx4, fx5, fx6, fx7, fx8, fx9, fx10, fx11, fx12, fx13, fx14
 from fx1 import FX
+_N = len(FX)
+import fx16, fx17  # the Luxury collection: Premium
+PREMIUM = {f["slug"] for f in FX[_N:]}
+PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", "site")
 SITE = "Promptium"
@@ -55,12 +59,20 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 ```html
 {f['code'].rstrip()}
 ```
+""" if f["slug"] not in PREMIUM else f"""# {f['name']} ({f['cat']}) · Premium
+
+> {f['summary']}
+
+This effect is part of the Promptium Premium Luxury collection. Its code and AI-ready spec come with Premium: {ORIGIN}/pricing.html
+
+Live demo: {ORIGIN}/library.html#fx/{f['slug']}
+Tags: {', '.join(f['tags'])}
 """
 
 data = []
 for f in FX:
     open(os.path.join(OUT, "fx", f["slug"] + ".md"), "w").write(spec(f))
-    data.append({k: f[k] for k in ("slug","name","cat","summary","tags")} | {"params": f["params"], "code": f["code"]})
+    data.append({k: f[k] for k in ("slug","name","cat","summary","tags")} | {"params": f["params"], "code": "" if f["slug"] in PREMIUM else f["code"]} | ({"premium": True} if f["slug"] in PREMIUM else {}))
 
 # llms.txt (index) and llms-full.txt (everything)
 lines = [f"# {SITE}", "", f"> {SITE} is a library of {len(FX)} copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.", "",
@@ -69,12 +81,12 @@ for c in CATS:
     lines.append(f"## {c}\n")
     for f in FX:
         if f["cat"] == c:
-            lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}")
+            lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}" + (" (Premium)" if f['slug'] in PREMIUM else ""))
     lines.append("")
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
-open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX))
+open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in PREMIUM))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
-urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
 shutil.copytree(os.path.join(os.path.dirname(__file__), "fonts"), os.path.join(OUT, "fonts"))
@@ -92,16 +104,23 @@ open(os.path.join(OUT, "fx", "run.html"), "w").write("""<!DOCTYPE html><html><he
 
 tpl = open(os.path.join(os.path.dirname(__file__), "index.template.html")).read()
 counts = {c: sum(1 for f in FX if f["cat"] == c) for c in CATS}
-json.dump({d["slug"]: d["code"] for d in data}, open(os.path.join(OUT, "fx", "code.json"), "w"), separators=(",",":"))
+json.dump({d["slug"]: d["code"] for d in data if d["code"]}, open(os.path.join(OUT, "fx", "code.json"), "w"), separators=(",",":"))
+_pd = os.path.join(os.path.dirname(os.path.abspath(OUT)), "premium")
+os.makedirs(_pd, exist_ok=True)
+json.dump({f["slug"]: f["code"] for f in FX if f["slug"] in PREMIUM}, open(os.path.join(_pd, "code.json"), "w"), separators=(",",":"))
 lite = [{k: v for k, v in d.items() if k != "code"} for d in data]
 idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
           .replace("__COUNT__", str(len(FX)))
           .replace("__CATS__", json.dumps(CATS))
-          .replace("__ORIGIN__", ORIGIN)
+          .replace("__ORIGIN__", ORIGIN).replace("__PREMIUM_URL__", PREMIUM_URL)
           .replace("__STATIC__", "".join(f'<li><a href="fx/{f["slug"]}.md">{html.escape(f["name"])}</a> ({html.escape(f["cat"])})</li>' for f in FX)))
 open(os.path.join(OUT, "library.html"), "w").write(idx)
 home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read()
 home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
             .replace("__CATCOUNTS__", json.dumps(counts)))
 open(os.path.join(OUT, "index.html"), "w").write(home)
+pr = open(os.path.join(os.path.dirname(__file__), "pricing.template.html")).read()
+pr = (pr.replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX))).replace("__NPREM__", str(len(PREMIUM))).replace("__NFREE__", str(len(FX) - len(PREMIUM)))
+        .replace("__PRICE__", os.environ.get("PRICE", "$19")).replace("__PREMIUM_URL__", PREMIUM_URL or "#"))
+open(os.path.join(OUT, "pricing.html"), "w").write(pr)
 print(len(FX), "effects", counts)

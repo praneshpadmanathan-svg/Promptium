@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arcade Corridor · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="co"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><b class="lt"></b><b class="fl"></b></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0a0a0b;color:#f3eee4;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.co{position:fixed;inset:0;perspective:600px;perspective-origin:50% 42%;overflow:hidden;background:radial-gradient(circle at 50% 42%,#f6dea8 0,#8a6638 4%,#2a1e14 22%,#0b0907 60%)}
+.co i{position:absolute;left:50%;top:42%;width:60vmin;height:84vmin;margin:-44vmin 0 0 -30vmin;border-radius:30vmin 30vmin 0 0;box-shadow:0 0 0 2.4vmin #3b2d20,0 0 0 2.8vmin #c9a96e66,0 0 0 9vmin #1a130d;animation:go 13s linear infinite;animation-delay:calc(var(--i) * -1.3s);will-change:transform,opacity}
+@keyframes go{0%{transform:translateZ(-3200px);opacity:0}14%{opacity:1}88%{opacity:1}100%{transform:translateZ(560px);opacity:0}}
+.lt{position:absolute;left:50%;top:42%;width:24vmin;height:24vmin;margin:-12vmin;border-radius:50%;background:radial-gradient(#fff4d6,#f1cf8a55 40%,#0000 70%);animation:br 6s ease-in-out infinite alternate}@keyframes br{to{transform:scale(1.15);opacity:.8}}
+.fl{position:absolute;left:-50%;right:-50%;top:70%;height:120vh;transform-origin:50% 0;transform:rotateX(78deg);background:repeating-linear-gradient(#0000 0 8vh,#c9a96e1c 8vh 8.3vh),linear-gradient(#2a2016,#0b0907);background-size:100% 8.3vh,100% 100%;animation:fw 1.3s linear infinite}@keyframes fw{to{background-position:0 8.3vh,0 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</body></html>

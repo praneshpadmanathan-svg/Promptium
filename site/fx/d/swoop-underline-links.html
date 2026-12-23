@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swoop Underline Links · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+
+<nav><a class="sw" href="#">Maison<svg viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 30 2, 60 20, 118 6" pathLength="1"/></svg></a><a class="sw" href="#">Collections<svg viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 30 2, 60 20, 118 6" pathLength="1"/></svg></a><a class="sw" href="#">Rendez-vous<svg viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 30 2, 60 20, 118 6" pathLength="1"/></svg></a></nav>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f4efe6;color:#2a241c;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:44px}
+.sw{position:relative;font:italic 400 32px/1 'Cormorant Garamond',serif;color:#2a241c;text-decoration:none;padding:4px 2px 14px;transition:color .5s}
+.sw svg{position:absolute;left:-4%;bottom:0;width:108%;height:14px;overflow:visible}
+.sw path{fill:none;stroke:#9c7a3c;stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s cubic-bezier(.65,0,.35,1)}
+.sw:hover path,.sw.demo path{stroke-dashoffset:0}
+.sw:hover,.sw.demo{color:#7a2e2e}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const L=[...document.querySelectorAll('.sw')];let k=0;
+const it=setInterval(()=>{L.forEach((l,i)=>l.classList.toggle('demo',i===k));k=(k+1)%(L.length+1)},1100);
+addEventListener('pointermove',()=>{clearInterval(it);L.forEach(l=>l.classList.remove('demo'))},{once:true});
+</script>
+</body></html>
