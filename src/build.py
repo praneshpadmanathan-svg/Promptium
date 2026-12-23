@@ -1,0 +1,99 @@
+import json, os, shutil, html, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import fx1, fx2, fx3, fx4, fx5, fx6, fx7, fx8, fx9, fx10, fx11, fx12, fx13, fx14
+from fx1 import FX
+
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", "site")
+SITE = "Promptium"
+ORIGIN = os.environ.get("ORIGIN", "https://promptium.dev")  # replaced at deploy time
+
+seen = set()
+for f in FX:
+    assert f["slug"] not in seen, f["slug"]; seen.add(f["slug"])
+
+CATS = ["Backgrounds","Shaders","Particles","Cursor & Trails","Text","Fonts","Buttons & Hover","Loaders","3D","Scroll"]
+FX.sort(key=lambda f: CATS.index(f["cat"]))
+
+if os.path.exists(OUT): shutil.rmtree(OUT)
+os.makedirs(os.path.join(OUT, "fx"))
+
+def standalone(f):
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(f['name'])} · {SITE}</title><meta name="robots" content="noindex"></head>
+<body>
+{f['code']}</body></html>
+"""
+
+def spec(f):
+    params = "\n".join(f"- `{k}`: {v}" for k, v in f["params"])
+    return f"""# {f['name']} ({f['cat']})
+
+> {f['summary']}
+
+Source: {ORIGIN}/fx/{f['slug']}.md · Live demo: {ORIGIN}/fx/run.html#{f['slug']} · Library: {ORIGIN}
+
+Tags: {', '.join(f['tags'])}
+
+License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
+
+## Instructions for the AI implementing this
+
+1. The code below is a complete, working HTML snippet with no libraries (the Fonts effects only load Google Fonts). Recreate the same visual effect in the user's project.
+2. Adapt it to the user's stack (plain HTML, React, Vue, Svelte, Next.js, etc.). In React, put the markup in JSX, the CSS in the component's stylesheet, and run the script in a `useEffect` with cleanup (cancel `requestAnimationFrame`, remove event listeners).
+3. Scope it: the demo fills the whole viewport (`html, body` rules, `position: fixed`, `innerWidth`). If the user wants it inside a section, size it to that container instead (use the container's `getBoundingClientRect()` and a `ResizeObserver`), and prefix CSS class names to avoid collisions.
+4. Keep the auto-demo behavior only if the user wants motion without interaction; otherwise remove it (scripts that animate on their own until a pointer event, or toggle a `.demo` class).
+5. Respect `prefers-reduced-motion` and keep `devicePixelRatio` handling for sharp canvases. A canvas needs both its pixel size (`width`/`height` attributes, times devicePixelRatio) and a CSS size (for example `width:100%;height:100%`), or it will look cropped on high-density screens.
+6. If the code loads Google Fonts, keep the `<link>` tags (or self-host the same font files, which are under the SIL Open Font License).
+
+## Customize
+
+{params}
+
+## Code
+
+```html
+{f['code'].rstrip()}
+```
+"""
+
+data = []
+for f in FX:
+    open(os.path.join(OUT, "fx", f["slug"] + ".md"), "w").write(spec(f))
+    data.append({k: f[k] for k in ("slug","name","cat","summary","tags")} | {"params": f["params"], "code": f["code"]})
+
+# llms.txt (index) and llms-full.txt (everything)
+lines = [f"# {SITE}", "", f"> {SITE} is a library of {len(FX)} copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.", "",
+         "To implement an effect, fetch its .md page: it contains integration instructions, customization options and the full source.", "", f"- [All effects in one file]({ORIGIN}/llms-full.txt)", f"- [License: MIT]({ORIGIN}/legal.html)", ""]
+for c in CATS:
+    lines.append(f"## {c}\n")
+    for f in FX:
+        if f["cat"] == c:
+            lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}")
+    lines.append("")
+open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
+open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX))
+open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
+urls = [ORIGIN + "/", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
+for extra in ("legal.html","LICENSE.txt"):
+    t = open(os.path.join(os.path.dirname(__file__), extra)).read()
+    t = t.replace('<a href="mailto:__CONTACT__">__CONTACT__</a>', f'<a href="mailto:{CONTACT}">{CONTACT}</a>' if CONTACT else 'the site owner (a contact email will be listed here before launch)')
+    open(os.path.join(OUT, extra), "w").write(t)
+json.dump({f["slug"]: standalone(f) for f in FX}, open(os.path.join(OUT, "fx", "index.json"), "w"), separators=(",",":"))
+open(os.path.join(OUT, "fx", "run.html"), "w").write("""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Promptium demo</title><style>html,body{margin:0;background:#000}</style></head><body><script>
+(async()=>{const s=decodeURIComponent(location.hash.slice(1));const r=await fetch('index.json',{cache:'force-cache'});const all=await r.json();const h=all[s];if(!h){document.body.style.cssText='color:#888;font:14px system-ui;display:grid;place-items:center;height:100vh';document.body.textContent='Effect not found';return}document.open();document.write(h);document.close()})();
+</script></body></html>""")
+
+tpl = open(os.path.join(os.path.dirname(__file__), "index.template.html")).read()
+counts = {c: sum(1 for f in FX if f["cat"] == c) for c in CATS}
+json.dump({d["slug"]: d["code"] for d in data}, open(os.path.join(OUT, "fx", "code.json"), "w"), separators=(",",":"))
+lite = [{k: v for k, v in d.items() if k != "code"} for d in data]
+idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
+          .replace("__COUNT__", str(len(FX)))
+          .replace("__CATS__", json.dumps(CATS))
+          .replace("__ORIGIN__", ORIGIN)
+          .replace("__STATIC__", "".join(f'<li><a href="fx/{f["slug"]}.md">{html.escape(f["name"])}</a> ({html.escape(f["cat"])})</li>' for f in FX)))
+open(os.path.join(OUT, "index.html"), "w").write(idx)
+print(len(FX), "effects", counts)

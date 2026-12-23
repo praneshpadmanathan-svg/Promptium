@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Promptium · __COUNT__ web effects, ready for AI</title>
+<meta name="claude:search" content="A minimal, premium gallery of __COUNT__ live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects. Each card plays live; open one to see it full size, read its code and copy an AI-ready prompt or link. Like a component library or effects gallery for developers and AI coding tools.">
+<meta name="description" content="Promptium is a library of __COUNT__ copy-ready web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects and loaders. Give any AI a link and it builds the effect for you.">
+<meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, loaders, ui animations, ai prompts, vibe coding">
+<link rel="canonical" href="__ORIGIN__/">
+<link rel="alternate" type="text/plain" title="LLM index" href="llms.txt">
+<meta property="og:title" content="Promptium · Web effects, ready for AI">
+<meta property="og:description" content="__COUNT__ live effects. One link, and your AI builds it.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="__ORIGIN__/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff375f'/%3E%3Cstop offset='.5' stop-color='%235e5ce6'/%3E%3Cstop offset='1' stop-color='%2364d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--mute:#6e6e73;--btn:#0071e3;--line:#d2d2d7;--card:#fff;--chip:#e8e8ed;--accent:#0071e3;--nav:rgba(251,251,253,.72);--shadow:0 2px 6px rgba(0,0,0,.04),0 12px 32px rgba(0,0,0,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#f5f5f7;--mute:#86868b;--line:#2c2c2e;--card:#111113;--chip:#1c1c1e;--accent:#2997ff;--btn:#0071e3;--nav:rgba(0,0,0,.72);--shadow:0 0 0 1px #ffffff12}}
+:root[data-theme="dark"]{--bg:#000;--fg:#f5f5f7;--mute:#86868b;--line:#2c2c2e;--card:#111113;--chip:#1c1c1e;--accent:#2997ff;--btn:#0071e3;--nav:rgba(0,0,0,.72);--shadow:0 0 0 1px #ffffff12}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;height:48px;background:var(--nav);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:9px;font-weight:600;font-size:17px;letter-spacing:-.02em}
+.logo i{width:20px;height:20px;border-radius:6px;background:#000;display:grid;place-items:center}
+.logo i::after{content:"";width:10px;height:10px;border-radius:50%;background:conic-gradient(#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);animation:spin 6s linear infinite}
+nav .links{display:flex;gap:26px;font-size:12px;color:color-mix(in srgb,var(--fg) 80%,transparent)}
+nav .links a:hover{color:var(--fg)}
+@keyframes spin{to{transform:rotate(1turn)}}
+
+/* hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:96px 22px 56px}
+.hero>*{margin-left:auto;margin-right:auto}
+.brand{display:inline-flex;align-items:center;gap:12px;font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.04em;margin-bottom:28px}
+.brand i{width:clamp(34px,4.4vw,46px);aspect-ratio:1;border-radius:12px;background:#000;display:grid;place-items:center;box-shadow:0 6px 20px #0003}
+.brand i::after{content:"";width:46%;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);animation:spin 6s linear infinite}
+.eyebrow{font-size:17px;font-weight:600;background:linear-gradient(90deg,#ff375f,#5e5ce6 50%,#0a84ff);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+h1{text-align:center;width:100%;font-size:clamp(36px,8vw,96px);line-height:1.02;letter-spacing:-.045em;font-weight:700;margin:0}
+h1 span{color:var(--mute)}
+.sub{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--mute);max-width:640px;margin:22px auto 0;font-weight:400;letter-spacing:-.015em}
+.search{display:block;width:100%;margin:40px auto 0;max-width:520px;position:relative}
+.search input{width:100%;height:52px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:17px;padding:0 22px 0 50px;outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}
+.search svg{position:absolute;left:19px;top:17px;width:18px;height:18px;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;margin-top:26px;font-size:14px;color:var(--mute)}
+.stats b{color:var(--fg);font-weight:600}
+
+/* filters */
+.bar{position:sticky;top:48px;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:14px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;justify-content:center;flex-wrap:nowrap}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:0;background:var(--chip);border-radius:999px;padding:8px 16px;font-size:14px;cursor:pointer;transition:background .2s,color .2s}
+.chip span{color:var(--mute);margin-left:4px;font-size:12px}
+.chip.on{background:var(--fg);color:var(--bg)}
+.chip.on span{color:color-mix(in srgb,var(--bg) 60%,transparent)}
+@media (max-width:820px){.chips{justify-content:flex-start}}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;padding:18px 0 80px}
+.card{cursor:pointer;border-radius:22px;background:var(--card);box-shadow:var(--shadow);overflow:hidden;transition:translate .45s cubic-bezier(.2,.8,.2,1),scale .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;opacity:0;transform:translateY(16px);animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}
+.card:hover{translate:0 -4px;scale:1.01}
+.card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@keyframes in{to{opacity:1;transform:none}}
+.pv{aspect-ratio:16/10;background:#0b0b0d;position:relative;overflow:hidden}
+.pv iframe{position:absolute;inset:0;width:200%;height:200%;transform:scale(.5);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .6s}
+.pv iframe.ready{opacity:1}
+.pv.big iframe{width:133.4%;height:133.4%;transform:scale(.75)}
+.meta{padding:15px 18px 17px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.meta b{font-weight:600;font-size:16px;letter-spacing:-.02em}
+.meta small{color:var(--mute);font-size:12px;white-space:nowrap}
+.empty{text-align:center;color:var(--mute);padding:80px 0;display:none}
+
+/* how */
+.how{border-top:1px solid var(--line);padding:100px 0;text-align:center}
+.how h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.04em;margin:0;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;text-align:left}
+.step{background:var(--card);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.step em{font-style:normal;font-size:13px;color:var(--accent);font-weight:600}
+.step h3{margin:10px 0 8px;font-size:22px;letter-spacing:-.025em}
+.step p{margin:0;color:var(--mute);line-height:1.5;font-size:15px}
+.step code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:var(--chip);padding:2px 6px;border-radius:6px;color:var(--fg)}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* sheet */
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .35s}
+.scrim.open{opacity:1;pointer-events:auto}
+.sheet{visibility:hidden;overscroll-behavior:contain;position:fixed;z-index:51;left:50%;top:50%;width:min(1040px,94vw);max-height:92vh;overflow:auto;background:var(--card);border-radius:28px;box-shadow:0 40px 120px rgba(0,0,0,.35);transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .35s}
+.sheet.open{visibility:visible;transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+.sheet .stage{aspect-ratio:16/9;background:#000;position:relative}
+.sheet .stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.x{position:absolute;top:14px;right:14px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(120,120,128,.36);backdrop-filter:blur(10px);color:#fff;font-size:18px;cursor:pointer;display:grid;place-items:center}
+.body{padding:30px 34px 34px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+@media (max-width:820px){.body{grid-template-columns:1fr;padding:24px}}
+.body .cat{font-size:13px;color:var(--mute);font-weight:500}
+.body h2{margin:6px 0 10px;font-size:38px;letter-spacing:-.04em;font-weight:700}
+.body p.d{margin:0;color:var(--mute);font-size:17px;line-height:1.45}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.tags span{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--mute)}
+.actions{display:grid;gap:10px;align-content:start}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:999px;border:0;cursor:pointer;font-size:16px;font-weight:500;transition:transform .15s,filter .2s;text-align:center}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--btn);color:#fff}
+.btn.p:hover{filter:brightness(1.08)}
+.btn.s{background:var(--chip)}
+.linkbox{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute);overflow:hidden}
+.linkbox span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.params{margin-top:22px;font-size:14px;color:var(--mute);line-height:1.6}
+.params b{color:var(--fg);font-weight:500;font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+details{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;font-weight:500;font-size:15px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--mute);font-size:20px;line-height:1}
+details[open] summary::after{content:"\2212"}
+pre{margin:14px 0 0;max-height:360px;overflow:auto;background:#0b0b0d;color:#e5e5ea;border-radius:16px;padding:18px;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;word-break:break-word}
+.toast{position:fixed;z-index:60;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:999px;font-size:14px;font-weight:500;opacity:0;transition:.35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---- site micro-interactions ---- */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;left:50%;top:40px;width:min(900px,90vw);height:420px;translate:-50% 0;background:radial-gradient(closest-side,#ff375f22,transparent),radial-gradient(closest-side,#5e5ce622,transparent) 40% 30%/70% 70% no-repeat,radial-gradient(closest-side,#64d2ff22,transparent) 70% 60%/60% 60% no-repeat;filter:blur(40px);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{translate:-46% 20px;scale:1.08}}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms + 120ms)}
+@keyframes up{to{transform:none}}
+.reveal{opacity:0;translate:0 24px;transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;translate:none}
+.btn,.chip{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff55 50%,transparent 70%);translate:-120% 0;transition:translate .7s;z-index:1;pointer-events:none}
+.btn:hover::after{translate:120% 0}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.25;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none;z-index:2}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.btn.done{background:#30d158!important;color:#fff!important}
+.chips{position:relative}
+.chip{background:transparent;z-index:1;transition:color .3s}
+.chips::before{content:"";position:absolute;inset:0;background:var(--chip);border-radius:999px;opacity:0;pointer-events:none}
+.pill{position:absolute;top:0;height:100%;border-radius:999px;background:var(--fg);transition:left .45s cubic-bezier(.3,1.25,.5,1),width .45s cubic-bezier(.3,1.25,.5,1);z-index:0}
+.chip:not(.on):hover{background:var(--chip)}
+.chip.on{background:transparent}
+.card{position:relative}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(240px circle at var(--mx,-200px) var(--my,-200px),color-mix(in srgb,var(--accent) 70%,transparent),transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:3;pointer-events:none;opacity:0;transition:opacity .3s}
+.card:hover::before{opacity:1}
+.card .meta b{transition:color .3s}.card:hover .meta b{color:var(--accent)}
+.card .meta small::after{content:" \2192";display:inline-block;opacity:0;translate:-6px 0;transition:.3s}
+.card:hover .meta small::after{opacity:1;translate:0}
+.search input:focus{box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent),0 10px 40px color-mix(in srgb,var(--accent) 18%,transparent)}
+.search kbd{position:absolute;right:16px;top:15px;font:12px ui-monospace,Menlo,monospace;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 7px;transition:opacity .2s}
+.search input:focus+kbd{opacity:0}
+nav .links a{position:relative}
+nav .links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.6,0,.2,1)}
+nav .links a:hover::after{transform:scaleX(1);transform-origin:left}
+.logo i,.brand i{transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.logo:hover i,.brand:hover i{transform:rotate(-12deg) scale(1.1)}
+.x{transition:transform .3s cubic-bezier(.3,1.5,.5,1),background .2s}.x:hover{transform:rotate(90deg);background:rgba(120,120,128,.6)}
+summary::after{transition:transform .3s}details[open] summary::after{transform:rotate(180deg)}
+.stats b{display:inline-block;font-variant-numeric:tabular-nums}
+.top{position:fixed;right:22px;bottom:22px;z-index:15;width:44px;height:44px;border-radius:50%;border:0;background:var(--fg);color:var(--bg);font-size:18px;cursor:pointer;opacity:0;translate:0 16px;transition:opacity .3s,translate .4s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+.top.on{opacity:1;translate:none;pointer-events:auto}.top:hover{translate:0 -3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.card,.reveal{opacity:1;transform:none;translate:none}.hero h1 .w>span{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#"><i></i>Promptium</a><div class="links"><a href="#library">Library</a><a href="#how">For AI</a><a href="llms.txt">llms.txt</a></div></div></nav>
+
+<header class="hero">
+  <div class="brand"><i></i>Promptium</div>
+  <div class="eyebrow">__COUNT__ live web effects</div>
+  <h1 id="ttl">Effects, ready<br><span>for any AI.</span></h1>
+  <p class="sub">Backgrounds, shaders, particles, cursor trails, text and more. Pick one, hand your AI the link, and it builds it into your site.</p>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" aria-label="Search effects" placeholder="Search effects, like aurora, trail or glitch" autocomplete="off"><kbd>/</kbd></label>
+  <div class="stats"><div><b data-n="__COUNT__">0</b> effects</div><div><b>0</b> dependencies</div><div><b>1</b> link per effect</div></div>
+</header>
+
+<div class="bar" id="library"><div class="wrap"><div class="chips" id="chips"></div></div></div>
+<main class="wrap"><div class="grid" id="grid"></div><noscript><ul>__STATIC__</ul></noscript><p class="empty" id="empty">No effects match that search.</p></main>
+
+<section class="how" id="how"><div class="wrap">
+  <h2 class="reveal">Built for AI, end to end.</h2>
+  <p class="sub">Every effect has a plain-text page an AI can read, with the full code and how to fit it into any project.</p>
+  <div class="steps reveal">
+    <div class="step"><em>Step 1</em><h3>Pick an effect</h3><p>Browse the library, watch it run live, and play with it in full screen.</p></div>
+    <div class="step"><em>Step 2</em><h3>Copy the link</h3><p>Each effect has its own <code>.md</code> link, or copy a ready-made prompt with the code inside.</p></div>
+    <div class="step"><em>Step 3</em><h3>Paste into your AI</h3><p>Any AI assistant or coding agent reads it and builds the effect into your stack. Agents can start from <code>llms.txt</code>.</p></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="legal.html">License &amp; legal</a> · <a href="legal.html#privacy">Privacy</a> · <a href="llms.txt">llms.txt</a></span></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-name">
+  <div class="stage"><iframe id="sh-frame" title="Live preview"></iframe><button class="x" id="close" aria-label="Close">&#10005;</button></div>
+  <div class="body">
+    <div>
+      <div class="cat" id="sh-cat"></div>
+      <h2 id="sh-name"></h2>
+      <p class="d" id="sh-sum"></p>
+      <div class="tags" id="sh-tags"></div>
+      <div class="params" id="sh-params"></div>
+    </div>
+    <div class="actions">
+      <button class="btn p" id="copy-prompt">Copy prompt for AI</button>
+      <button class="btn s" id="copy-link">Copy AI link</button>
+      <div class="linkbox"><span id="sh-link"></span></div>
+      <a class="btn s" id="open-full" target="_blank" rel="noopener">Open full screen</a>
+    </div>
+    <details><summary>View code</summary><pre id="sh-code"></pre></details>
+  </div>
+</article>
+<button class="top" id="top" aria-label="Back to top">&uarr;</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const FX=__DATA__,CATS=__CATS__,ORIGIN="__ORIGIN__";
+const $=s=>document.querySelector(s),grid=$('#grid'),esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));let cat='All',q='';
+const base=/^https?:/.test(location.protocol)&&/(^|\.)vercel\.app$|promptium/.test(location.host)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
+const mdURL=f=>`${base}/fx/${f.slug}.md`;
+
+// chips
+const chips=$('#chips');
+[['All',FX.length],...CATS.map(c=>[c,FX.filter(f=>f.cat===c).length])].forEach(([c,n])=>{const b=document.createElement('button');b.className='chip'+(c==='All'?' on':'');b.setAttribute('aria-pressed',c==='All');b.innerHTML=`${c}<span>${n}</span>`;b.onclick=()=>{cat=c;chips.querySelectorAll('.chip').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});render()};chips.appendChild(b)});
+
+// lazy live previews: only cards in view play, at most MAX at once, paused while the sheet is open
+const MAX=8,live=new Set();let paused=false;
+function stop(pv){const i=pv.querySelector('iframe');if(i)i.remove();live.delete(pv)}
+function play(pv){if(paused||pv.querySelector('iframe'))return;const f=pv.__f;
+ if(live.size>=MAX){let far=null,fd=-1;const mid=innerHeight/2;for(const p of live){const r=p.getBoundingClientRect(),dd=Math.abs(r.top+r.height/2-mid);if(dd>fd){fd=dd;far=p}}if(far)stop(far)}
+ const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>i.classList.add('ready');i.src=`fx/run.html#${f.slug}`;pv.appendChild(i);live.add(pv)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.__in=e.isIntersecting;e.isIntersecting?play(e.target):stop(e.target)}),{rootMargin:'0px'});
+const BIG=new Set(['Buttons & Hover','Loaders','Fonts','Text']);
+function render(){
+ io.disconnect();live.clear();grid.innerHTML='';const s=q.toLowerCase().trim();let k=0;
+ const list=FX.filter(f=>(cat==='All'||f.cat===cat)&&(!s||(f.name+' '+f.summary+' '+f.tags.join(' ')+' '+f.cat).toLowerCase().includes(s)));
+ for(const f of list){const a=document.createElement('a');a.className='card';a.href='#fx/'+f.slug;a.style.animationDelay=Math.min(k++,12)*35+'ms';
+  a.innerHTML=`<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.firstChild;pv.__f=f;io.observe(pv);grid.appendChild(a)}
+ $('#empty').style.display=list.length?'none':'block'}
+render();
+let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{q=e.target.value;render()},120)});
+
+// sheet
+let cur=null,lastFocus=null,CODE=null;
+const getCode=async f=>{if(!CODE)CODE=fetch('fx/code.json').then(r=>r.json());const all=await CODE;f.code=all[f.slug]||'';return f.code};
+function open(f){cur=f;lastFocus=document.activeElement;paused=true;[...live].forEach(stop);$('#sh-cat').textContent=f.cat;$('#sh-name').textContent=f.name;$('#sh-sum').textContent=f.summary;
+ $('#sh-tags').innerHTML=f.tags.map(x=>`<span>${esc(x)}</span>`).join('');
+ $('#sh-params').innerHTML=f.params.map(([k,v])=>`<div><b>${esc(k)}</b> ${esc(v)}</div>`).join('');
+ $('#sh-code').textContent='Loading code…';getCode(f).then(c=>{if(cur===f)$('#sh-code').textContent=c});$('#sh-link').textContent=mdURL(f);$('#open-full').href=`fx/run.html#${f.slug}`;
+ const fr=$('#sh-frame');fr.src='about:blank';setTimeout(()=>fr.src=`fx/run.html#${f.slug}`,30);$('#scrim').classList.add('open');$('#sheet').classList.add('open');document.body.style.overflow='hidden';document.title=`${f.name} · Promptium`;setTimeout(()=>$('#close').focus(),50)}
+function close(){paused=false;setTimeout(()=>document.querySelectorAll('.pv').forEach(pv=>{if(pv.__in)play(pv)}),450);if(lastFocus&&lastFocus.focus)lastFocus.focus();$('#scrim').classList.remove('open');$('#sheet').classList.remove('open');document.body.style.overflow='';setTimeout(()=>{if(!cur)$('#sh-frame').src='about:blank'},400);cur=null;document.title='Promptium · '+FX.length+' web effects, ready for AI';if(location.hash.startsWith('#fx/'))history.replaceState(null,'',location.pathname+location.search)}
+function route(){const m=location.hash.match(/^#fx\/(.+)$/);if(m){const f=FX.find(x=>x.slug===m[1]);if(f)open(f)}else if(cur)close()}
+addEventListener('hashchange',route);route();
+$('#close').onclick=close;$('#scrim').onclick=close;addEventListener('keydown',e=>{if(!cur)return;if(e.key==='Escape')close();if(e.key==='Tab'){const F=[...$('#sheet').querySelectorAll('button,a[href],summary,iframe')].filter(x=>x.offsetParent);const a=F[0],z=F[F.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+
+
+// ---- site micro-interactions ----
+{const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ // headline words rise in
+ const h=$('#ttl');let i=0;h.innerHTML=h.innerHTML.split('<br>').map(line=>line.replace(/(<span>)?([^<]+)(<\/span>)?/,(m,a,t,b)=>(a||'')+t.trim().split(' ').map(w=>`<span class="w"><span style="--i:${i++}">${w}</span></span>`).join(' ')+(b||''))).join('<br>');
+ // count up
+ document.querySelectorAll('[data-n]').forEach(el=>{const to=+el.dataset.n,t0=performance.now();(function s(t){const k=rm?1:Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,4);el.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(s)})(t0)});
+ // scroll reveal
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.2});document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+ // ripple on every button and chip
+ addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.chip,.top');if(!b||rm)return;const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),d=document.createElement('span');d.className='rip';d.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;b.appendChild(d);setTimeout(()=>d.remove(),600)});
+ // sliding pill under the active chip
+ const pill=document.createElement('i');pill.className='pill';chips.prepend(pill);
+ function movePill(){const on=chips.querySelector('.chip.on');if(!on)return;pill.style.left=on.offsetLeft+'px';pill.style.width=on.offsetWidth+'px';pill.style.height=on.offsetHeight+'px';pill.style.top=on.offsetTop+'px'}
+ chips.addEventListener('click',()=>requestAnimationFrame(movePill));addEventListener('resize',movePill);setTimeout(movePill,50);document.fonts&&document.fonts.ready.then(movePill);
+ // card border glow follows the pointer
+ grid.addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+ // "/" focuses search
+ addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&!cur){e.preventDefault();$('#q').focus()}});
+ // back to top
+ const top=$('#top');addEventListener('scroll',()=>top.classList.toggle('on',scrollY>900),{passive:true});top.onclick=()=>scrollTo({top:0,behavior:rm?'auto':'smooth'});
+ // copy buttons confirm with a check
+ const flash=(b,txt)=>{const o=b.textContent;b.classList.add('done');b.textContent=txt;setTimeout(()=>{b.classList.remove('done');b.textContent=o},1500)};
+ $('#copy-link').addEventListener('click',e=>flash(e.currentTarget,'\u2713 Link copied'));$('#copy-prompt').addEventListener('click',e=>flash(e.currentTarget,'\u2713 Prompt copied'));
+}
+
+function toast(m){const el=$('#toast');el.textContent=m;el.classList.add('on');clearTimeout(el.t);el.t=setTimeout(()=>el.classList.remove('on'),1800)}
+async function copy(s,msg){try{await navigator.clipboard.writeText(s)}catch{const ta=document.createElement('textarea');ta.value=s;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}toast(msg)}
+$('#copy-link').onclick=()=>copy(mdURL(cur),'AI link copied');
+$('#copy-prompt').onclick=async()=>{await getCode(cur);copy(`Implement the "${cur.name}" effect from Promptium in my project.\n\n${cur.summary}\n\nSpec and instructions: ${mdURL(cur)}\n\nAdapt it to my stack (framework, file structure, naming), scope it to the element I choose instead of the whole viewport if needed, clean up animation loops and listeners on unmount, and respect prefers-reduced-motion. Remove the auto-demo behavior unless I want it.\n\nWorking reference code:\n\`\`\`html\n${cur.code}\`\`\``,'Prompt copied. Paste it into your AI.')};
+</script>
+</body>
+</html>

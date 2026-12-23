@@ -1,0 +1,37 @@
+# Segmented Control (Buttons & Hover)
+
+> A segmented picker whose highlight slides smoothly to the chosen option.
+
+Source: https://promptium.vercel.app/fx/segmented.md · Live demo: https://promptium.vercel.app/fx/run.html#segmented · Library: https://promptium.vercel.app
+
+Tags: css, hover, ui
+
+License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+
+## Instructions for the AI implementing this
+
+1. The code below is a complete, working HTML snippet with no libraries (the Fonts effects only load Google Fonts). Recreate the same visual effect in the user's project.
+2. Adapt it to the user's stack (plain HTML, React, Vue, Svelte, Next.js, etc.). In React, put the markup in JSX, the CSS in the component's stylesheet, and run the script in a `useEffect` with cleanup (cancel `requestAnimationFrame`, remove event listeners).
+3. Scope it: the demo fills the whole viewport (`html, body` rules, `position: fixed`, `innerWidth`). If the user wants it inside a section, size it to that container instead (use the container's `getBoundingClientRect()` and a `ResizeObserver`), and prefix CSS class names to avoid collisions.
+4. Keep the auto-demo behavior only if the user wants motion without interaction; otherwise remove it (scripts that animate on their own until a pointer event, or toggle a `.demo` class).
+5. Respect `prefers-reduced-motion` and keep `devicePixelRatio` handling for sharp canvases. A canvas needs both its pixel size (`width`/`height` attributes, times devicePixelRatio) and a CSS size (for example `width:100%;height:100%`), or it will look cropped on high-density screens.
+6. If the code loads Google Fonts, keep the `<link>` tags (or self-host the same font files, which are under the SIL Open Font License).
+
+## Customize
+
+- `colors`: edit the hex values in the CSS
+- `:hover,.demo`: the hover state; remove the demo script in production
+- `transition`: timing and easing
+
+## Code
+
+```html
+<div class="fx seg"><i></i><button>Day</button><button>Week</button><button>Month</button></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.seg{padding:4px;background:#e8e8ed;display:flex;border-radius:12px}.seg button{position:relative;z-index:1;flex:1;width:86px;padding:10px 0;border:0;background:none;font:inherit;font-size:15px;color:#1d1d1f;cursor:pointer}.seg i{position:absolute;top:4px;bottom:4px;left:4px;width:86px;border-radius:9px;background:#fff;box-shadow:0 3px 8px #0002;transition:transform .35s cubic-bezier(.3,1.2,.5,1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const bs=[...document.querySelectorAll('.seg button')],ind=document.querySelector('.seg i');let k=0;function sel(i){k=i;ind.style.transform=`translateX(${i*86}px)`}bs.forEach((b,i)=>b.onclick=()=>{clearInterval(it);sel(i)});const it=setInterval(()=>sel((k+1)%3),1300);</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+```

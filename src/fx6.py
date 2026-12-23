@@ -1,0 +1,75 @@
+from fx1 import fx
+from fx5 import css
+
+# Hover effects style both :hover and .demo; a tiny script toggles .demo until a real pointer arrives.
+DEMO = "<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>"
+
+def btn(html, style, bg="#0b0b0d", fg="#f5f5f7", js=""):
+    base = ".fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}"
+    return css(html, base + style, bg, fg) + (("<script>" + js + "</script>\n") if js else "") + DEMO + "\n"
+
+class JS:
+    def __init__(s,v): s.s=v
+
+BP = [("colors","edit the hex values in the CSS"),(":hover,.demo","the hover state; remove the demo script in production"),("transition","timing and easing")]
+
+B = [
+("glow-border","Rotating Glow Border","A pill button with a conic gradient border that spins and glows on hover.",
+ '<button class="fx">Get started</button>',
+ ".fx{color:#fff;background:#111;isolation:isolate}.fx::before{content:'';position:absolute;inset:-2px;border-radius:inherit;background:conic-gradient(from var(--a),#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);z-index:-2;animation:sp 3s linear infinite}.fx::after{content:'';position:absolute;inset:1px;border-radius:inherit;background:#111;z-index:-1}.fx:hover::before,.fx.demo::before{filter:blur(8px)}@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}@keyframes sp{to{--a:360deg}}"),
+("magnetic-button","Magnetic Button","The button leans toward the pointer as it gets close, then snaps back.",
+ '<button class="fx">Hover me</button>',".fx{color:#000;background:#f5f5f7;transition:transform .35s cubic-bezier(.2,.8,.2,1)}",
+ JS("const b=document.querySelector('.fx');let auto=true;addEventListener('pointermove',e=>{auto=false;const r=b.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),dd=Math.hypot(dx,dy);b.style.transform=dd<160?`translate(${dx*.3}px,${dy*.3}px)`:''});(function l(t){if(auto){b.style.transform=`translate(${Math.sin(t/500)*18}px,${Math.cos(t/700)*10}px)`;requestAnimationFrame(l)}})(0);")),
+("ripple-click","Ripple Click","An ink ripple that spreads from exactly where you click.",
+ '<button class="fx">Tap here</button>',".fx{color:#fff;background:#0a84ff;overflow:hidden}.fx span{position:absolute;border-radius:50%;background:#ffffff66;transform:scale(0);animation:rp .7s ease-out forwards;pointer-events:none}@keyframes rp{to{transform:scale(4);opacity:0}}",
+ JS("const b=document.querySelector('.fx');function rip(x,y){const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),e=document.createElement('span');e.style.cssText=`width:${s}px;height:${s}px;left:${x-r.left-s/2}px;top:${y-r.top-s/2}px`;b.appendChild(e);setTimeout(()=>e.remove(),700)}b.addEventListener('pointerdown',e=>rip(e.clientX,e.clientY));const it=setInterval(()=>{const r=b.getBoundingClientRect();rip(r.left+Math.random()*r.width,r.top+Math.random()*r.height)},1100);addEventListener('pointermove',()=>clearInterval(it),{once:true});")),
+("liquid-fill","Liquid Fill","On hover, color rises inside the button like liquid with a wavy surface.",
+ '<button class="fx"><b>Explore</b></button>',".fx{color:#5e5ce6;background:transparent;box-shadow:inset 0 0 0 2px #5e5ce6;overflow:hidden}.fx b{position:relative;z-index:1;transition:color .5s}.fx::before{content:'';position:absolute;left:-50%;width:200%;aspect-ratio:1;top:110%;background:#5e5ce6;border-radius:40%;transition:top .7s cubic-bezier(.3,.7,.3,1);animation:sp 5s linear infinite}.fx:hover::before,.fx.demo::before{top:-60%}.fx:hover b,.fx.demo b{color:#fff}@keyframes sp{to{transform:rotate(1turn)}}"),
+("shine-sweep","Shine Sweep","A glossy reflection glides across the button on hover.",
+ '<button class="fx">Buy now</button>',".fx{color:#fff;background:linear-gradient(#2b8cff,#0a6bff);overflow:hidden}.fx::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffffaa,transparent);transform:skewX(-20deg);transition:left .7s}.fx:hover::after,.fx.demo::after{left:130%}"),
+("underline-slide","Underline Slide","Navigation links whose underline grows from the left and exits to the right.",
+ '<nav><a class="fx" href="#">Overview</a><a class="fx" href="#">Tech specs</a><a class="fx" href="#">Buy</a></nav>',"nav{display:flex;gap:34px}.fx{padding:6px 0;border-radius:0;color:#1d1d1f;text-decoration:none}.fx::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:#1d1d1f;transform:scaleX(0);transform-origin:right;transition:transform .4s cubic-bezier(.6,0,.2,1)}.fx:hover::after,.fx.demo::after{transform:scaleX(1);transform-origin:left}","#fff","#1d1d1f"),
+("press-3d","3D Press","A chunky button with depth that physically presses down when clicked.",
+ '<button class="fx">Press</button>',".fx{color:#fff;background:#ff375f;border-radius:16px;box-shadow:0 8px 0 #b3123a,0 14px 24px #0006;transition:transform .08s,box-shadow .08s}.fx:active,.fx.demo{transform:translateY(6px);box-shadow:0 2px 0 #b3123a,0 4px 10px #0006}"),
+("gradient-shift","Gradient Shift","A wide gradient that slides to reveal new colors on hover.",
+ '<button class="fx">Continue</button>',".fx{color:#fff;background:linear-gradient(90deg,#ff375f,#ff9f0a,#5e5ce6,#ff375f) 0 0/300% 100%;transition:background-position .8s}.fx:hover,.fx.demo{background-position:100% 0}"),
+("neon-button","Neon Tube","An outlined button that lights up like a neon tube on hover.",
+ '<button class="fx">Enter</button>',".fx{color:#2cf;background:transparent;box-shadow:inset 0 0 0 2px #2cf;text-transform:uppercase;letter-spacing:.2em;transition:.3s}.fx:hover,.fx.demo{color:#001;background:#2cf;box-shadow:0 0 12px #2cf,0 0 40px #2cf,0 0 80px #2cf}","#04060b"),
+("arrow-nudge","Arrow Nudge","A link whose arrow slides out and back in on hover, inviting the click.",
+ '<a class="fx" href="#">Learn more <i>&rsaquo;</i></a>',".fx{color:#0066cc;padding:0;font-size:21px;font-weight:400;text-decoration:none;display:inline-flex;gap:4px;overflow:hidden}.fx i{font-style:normal;display:inline-block;transition:transform .35s}.fx:hover i,.fx.demo i{animation:nu .6s cubic-bezier(.6,0,.3,1)}@keyframes nu{50%{transform:translateX(18px);opacity:0}51%{transform:translateX(-18px)}}","#fff","#0066cc"),
+("border-draw","Border Draw","The outline draws itself around the button on hover, corner by corner.",
+ '<button class="fx">Subscribe</button>',".fx{color:#f5f5f7;background:transparent;border-radius:6px;padding:18px 36px}.fx::before,.fx::after{content:'';position:absolute;width:0;height:0;border:2px solid transparent;box-sizing:border-box;transition:width .25s,height .25s .25s,border-color 0s .5s}.fx::before{top:0;left:0}.fx::after{bottom:0;right:0}.fx:hover::before,.fx.demo::before{width:100%;height:100%;border-top-color:#64d2ff;border-right-color:#64d2ff;transition:width .25s,height .25s .25s}.fx:hover::after,.fx.demo::after{width:100%;height:100%;border-bottom-color:#64d2ff;border-left-color:#64d2ff;transition:border-color 0s .5s,width .25s .5s,height .25s .75s}"),
+("jelly","Jelly Wobble","A soft button that squishes and wobbles like jelly when hovered.",
+ '<button class="fx">Boing</button>',".fx{color:#fff;background:#bf5af2}.fx:hover,.fx.demo{animation:j .8s}@keyframes j{25%{transform:scale(1.15,.85)}50%{transform:scale(.9,1.1)}65%{transform:scale(1.05,.95)}80%{transform:scale(.98,1.02)}}"),
+("glass-button","Glass Button","A frosted glass pill floating over color, brightening on hover.",
+ '<div class="bg"></div><button class="fx">Open</button>',".bg{position:fixed;inset:0;background:radial-gradient(circle at 30% 40%,#ff375f,transparent 40%),radial-gradient(circle at 70% 60%,#0a84ff,transparent 45%),#111}.fx{color:#fff;background:#ffffff1f;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);box-shadow:inset 0 0 0 1px #ffffff40,0 10px 30px #0004;transition:.3s}.fx:hover,.fx.demo{background:#ffffff38;transform:translateY(-2px)}"),
+("expand-icon","Expanding Pill","A round icon button that expands into a labeled pill on hover.",
+ '<button class="fx"><i>+</i><span>Add to bag</span></button>',".fx{color:#fff;background:#1d1d1f;padding:0;height:52px;display:flex;align-items:center;overflow:hidden;max-width:52px;transition:max-width .5s cubic-bezier(.2,.8,.2,1)}.fx i{flex:none;width:52px;font-style:normal;font-size:26px;font-weight:300}.fx span{white-space:nowrap;padding-right:24px;opacity:0;transition:opacity .3s}.fx:hover,.fx.demo{max-width:220px}.fx:hover span,.fx.demo span{opacity:1}","#f5f5f7","#1d1d1f"),
+("split-text-button","Text Roll","The label rolls up and is replaced by a copy rolling in from below.",
+ '<button class="fx"><span data-t="Download">Download</span></button>',".fx{color:#fff;background:#30d158;overflow:hidden}.fx span{display:block;transition:transform .45s cubic-bezier(.6,0,.2,1)}.fx span::after{content:attr(data-t);position:absolute;left:0;right:0;top:100%}.fx:hover span,.fx.demo span{transform:translateY(-100%)}.fx span{position:relative}"),
+("spotlight-card-hover","Spotlight Cards","A grid of cards whose borders and surfaces light up where the pointer is.",
+ '<div class="g">'+'<div class="fx card"></div>'*4+'</div>',".g{display:grid;grid-template-columns:repeat(2,min(36vw,180px));gap:12px}.card{height:min(26vh,120px);border-radius:16px;padding:0;background:radial-gradient(260px circle at var(--x,-100px) var(--y,-100px),#ffffff20,transparent 40%),#151518;box-shadow:inset 0 0 0 1px #ffffff14}",
+ JS("const g=document.querySelector('.g');let auto=true;function at(x,y){document.querySelectorAll('.card').forEach(c=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',x-r.left+'px');c.style.setProperty('--y',y-r.top+'px')})}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.cos(t/900)*innerWidth*.3,innerHeight/2+Math.sin(t/700)*innerHeight*.3);requestAnimationFrame(l)}})(0);")),
+("toggle-switch","Toggle Switch","A smooth on/off switch with a springy knob, like a settings screen.",
+ '<label class="fx sw"><input type="checkbox" checked><i></i></label>',".sw{padding:0;background:none}.sw input{display:none}.sw i{display:block;width:64px;height:38px;border-radius:99px;background:#39393d;position:relative;transition:background .3s}.sw i::after{content:'';position:absolute;top:3px;left:3px;width:32px;height:32px;border-radius:50%;background:#fff;box-shadow:0 3px 8px #0004;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}.sw input:checked+i{background:#30d158}.sw input:checked+i::after{transform:translateX(26px)}",
+ JS("const cb=document.querySelector('input');const it=setInterval(()=>cb.checked=!cb.checked,1300);addEventListener('pointerdown',()=>clearInterval(it),{once:true});")),
+("like-burst","Like Burst","A heart button that pops with a ring of particles when liked.",
+ '<button class="fx h">&#10084;</button>',".h{font-size:44px;padding:10px;background:none;color:#555;transition:color .2s}.h.on{color:#ff375f;animation:p .45s}.h.on::before{content:'';position:absolute;inset:-10px;border-radius:50%;background:radial-gradient(circle,#ff375f 2px,transparent 3px) 0 0/16px 16px;animation:b .5s forwards}@keyframes p{40%{transform:scale(1.35)}}@keyframes b{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}",
+ JS("const h=document.querySelector('.h');function tog(){h.classList.toggle('on')}h.onclick=tog;const it=setInterval(tog,1300);addEventListener('pointerdown',()=>clearInterval(it),{once:true});")),
+("tilt-card","3D Tilt Card","A card that tilts toward the pointer in 3D, with a moving glare.",
+ '<div class="fx card"><h2>Pro</h2><p>Hover to tilt</p><i></i></div>',".card{width:min(70vw,300px);height:min(60vh,190px);padding:24px;box-sizing:border-box;border-radius:22px;background:linear-gradient(135deg,#2b2b30,#121215);box-shadow:0 30px 60px #0008,inset 0 0 0 1px #ffffff14;transform-style:preserve-3d;transition:transform .15s;overflow:hidden;cursor:default}.card h2{margin:0;font-size:34px}.card p{opacity:.6;margin:6px 0 0;font-weight:400}.card i{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),#ffffff30,transparent 50%);pointer-events:none}",
+ JS("const c=document.querySelector('.card');let auto=true;function tilt(px,py){c.style.transform=`perspective(700px) rotateY(${(px-.5)*24}deg) rotateX(${(.5-py)*24}deg)`;c.style.setProperty('--gx',px*100+'%');c.style.setProperty('--gy',py*100+'%')}addEventListener('pointermove',e=>{auto=false;const r=c.getBoundingClientRect();tilt((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});(function l(t){if(auto){tilt(.5+Math.cos(t/800)*.5,.5+Math.sin(t/1100)*.5);requestAnimationFrame(l)}})(0);")),
+("flip-card","Flip Card","A card that flips over in 3D to show its back on hover.",
+ '<div class="fx sc"><div class="in"><div class="f">Front</div><div class="f b">Back</div></div></div>',".sc{padding:0;background:none;width:220px;height:140px;perspective:900px}.in{position:absolute;inset:0;transition:transform .8s cubic-bezier(.3,.8,.3,1);transform-style:preserve-3d}.f{position:absolute;inset:0;display:grid;place-items:center;border-radius:18px;backface-visibility:hidden;background:#0a84ff;font-size:24px}.b{background:#ff375f;transform:rotateY(180deg)}.sc:hover .in,.sc.demo .in{transform:rotateY(180deg)}"),
+("cta-pulse","Pulsing CTA","A call-to-action button with a soft halo that keeps pulsing to draw the eye.",
+ '<button class="fx">Join the waitlist</button>',".fx{color:#fff;background:#0a84ff}.fx::before{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 #0a84ffaa;animation:p 2s infinite}@keyframes p{70%{box-shadow:0 0 0 22px #0a84ff00}100%{box-shadow:0 0 0 0 #0a84ff00}}"),
+("segmented","Segmented Control","A segmented picker whose highlight slides smoothly to the chosen option.",
+ '<div class="fx seg"><i></i><button>Day</button><button>Week</button><button>Month</button></div>',".seg{padding:4px;background:#e8e8ed;display:flex;border-radius:12px}.seg button{position:relative;z-index:1;flex:1;width:86px;padding:10px 0;border:0;background:none;font:inherit;font-size:15px;color:#1d1d1f;cursor:pointer}.seg i{position:absolute;top:4px;bottom:4px;left:4px;width:86px;border-radius:9px;background:#fff;box-shadow:0 3px 8px #0002;transition:transform .35s cubic-bezier(.3,1.2,.5,1)}",
+ JS("const bs=[...document.querySelectorAll('.seg button')],ind=document.querySelector('.seg i');let k=0;function sel(i){k=i;ind.style.transform=`translateX(${i*86}px)`}bs.forEach((b,i)=>b.onclick=()=>{clearInterval(it);sel(i)});const it=setInterval(()=>sel((k+1)%3),1300);"),"#f5f5f7","#1d1d1f"),
+]
+for slug,name,summary,html,style,*rest in B:
+    js=""; pos=[]
+    for r in rest:
+        if isinstance(r,JS): js=r.s
+        else: pos.append(r)
+    fx(slug,name,"Buttons & Hover",summary,["css","hover","ui"],BP,btn(html,style,*pos,js=js))
