@@ -94,7 +94,7 @@ for c in CATS:
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
 open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in LOCKED))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
-urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
 shutil.copytree(os.path.join(os.path.dirname(__file__), "fonts"), os.path.join(OUT, "fonts"))
@@ -132,4 +132,40 @@ pr = open(os.path.join(os.path.dirname(__file__), "pricing.template.html")).read
 pr = (pr.replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX))).replace("__NPREM__", str(len(PREMIUM))).replace("__NFREE__", str(len(FX) - len(PREMIUM)))
         .replace("__PRICE__", os.environ.get("PRICE", "$4.99")).replace("__PREMIUM_URL__", PREMIUM_URL or "#").replace("__PROMO__", PROMO_LABEL if PROMO else ""))
 open(os.path.join(OUT, "pricing.html"), "w").write(pr)
+# ---- themes: whole prebuilt sites ----
+_td = os.path.join(os.path.dirname(__file__), "themes")
+THEMES = json.load(open(os.path.join(_td, "themes.json")))
+os.makedirs(os.path.join(OUT, "themes"), exist_ok=True)
+for t in THEMES:
+    code = open(os.path.join(_td, t["slug"] + ".html")).read()
+    open(os.path.join(OUT, "themes", t["slug"] + ".html"), "w").write(code)
+    open(os.path.join(OUT, "themes", t["slug"] + ".md"), "w").write(f"""# {t['name']} · {t['kind']} (Promptium theme)
+
+> {t['summary']}
+
+Source: {ORIGIN}/themes/{t['slug']}.md · Live site: {ORIGIN}/themes/{t['slug']}.html
+
+Built-in animations: {'; '.join(t['animations'])}.
+
+Sections: {', '.join(t['sections'])}.
+
+License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
+
+## Instructions for the AI building this site
+
+1. This is a complete, working one-page website with its animations built in. Rebuild it in the user's stack (plain HTML, React, Next.js, Vue, Svelte, Astro). Keep every animation listed above.
+2. Replace the placeholder brand, copy and section content with the user's own. Keep the structure, spacing, typography scale and motion unless the user asks otherwise.
+3. Split it into components (navigation, hero, each section, footer). Run canvas and WebGL code in an effect with cleanup (cancel requestAnimationFrame, remove listeners, lose the WebGL context on unmount).
+4. Keep the prefers-reduced-motion handling, the devicePixelRatio cap and the fallbacks.
+5. Check contrast and keyboard focus after changing colours or copy.
+
+## Full source
+
+```html
+{code.rstrip()}
+```
+""")
+th = open(os.path.join(os.path.dirname(__file__), "themes.template.html")).read()
+th = th.replace("__THEMES__", json.dumps(THEMES).replace("</", "<\\/")).replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX)))
+open(os.path.join(OUT, "themes.html"), "w").write(th)
 print(len(FX), "effects", counts)

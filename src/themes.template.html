@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Promptium Themes · Prebuilt animated sites your AI can build</title>
+<meta name="description" content="Prebuilt, fully animated website themes with an AI link each. Promptium is a free library of __COUNT__ live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover effects. Each one has a link your AI can read and build.">
+<meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, button animations, loaders, ai prompts, vibe coding, llms.txt">
+<link rel="canonical" href="__ORIGIN__/themes.html">
+<link rel="alternate" type="text/plain" title="LLM index" href="llms.txt">
+<meta property="og:title" content="Promptium · Every effect, one link away">
+<meta property="og:description" content="__COUNT__ live web effects. Hand your AI one link and it builds the effect into your site.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="__ORIGIN__/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a09">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="fonts/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff375f'/%3E%3Cstop offset='.5' stop-color='%235e5ce6'/%3E%3Cstop offset='1' stop-color='%2364d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Geist";src:url(fonts/Geist-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#0a0a09;--fg:#f3efe8;--mute:#8d877d;--line:#f3efe81c;--card:#11110f;--gold:#d9c4a0;--accent:#d9c4a0;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+i.s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em}
+.grad{background:linear-gradient(100deg,#f3efe8 10%,#d9c4a0 35%,#9c8a6b 50%,#d9c4a0 65%,#f3efe8 90%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 8s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:30;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc(50vw - 590px));background:linear-gradient(#000c,#0000);transition:background .4s,backdrop-filter .4s}
+nav.solid{background:#000a;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.02em}
+.logo b{width:22px;height:22px;border-radius:7px;background:#111;border:1px solid #ffffff22;display:grid;place-items:center}
+.logo b::after{content:"";width:10px;height:10px;border-radius:50%;background:conic-gradient(#ff375f,#5e5ce6,#64d2ff,#30d158,#ff375f);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+nav .r{display:flex;align-items:center;gap:26px;font-size:13px;color:#f5f5f7cc}
+nav .r a:not(.btn){position:relative}
+nav .r a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.6,0,.2,1)}
+nav .r a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+@media (max-width:640px){nav .r .hide{display:none}}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;font-size:16px;font-weight:500;overflow:hidden;isolation:isolate;cursor:pointer;transition:translate .5s var(--ease),scale .3s var(--ease),box-shadow .4s}
+.btn.p{background:var(--fg);color:#0a0a09}
+.btn.p:hover{box-shadow:0 14px 50px #d9c4a044,0 0 0 1px #fff3}
+.btn.g{background:#ffffff14;color:var(--fg);box-shadow:inset 0 0 0 1px #ffffff22;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.btn.g:hover{background:#ffffff22}
+.btn.sm{height:34px;padding:0 16px;font-size:13px}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff88 50%,transparent 70%);translate:-120% 0;transition:translate .8s;z-index:1;pointer-events:none;mix-blend-mode:overlay}
+.btn:hover::after{translate:120% 0}
+.btn:active{scale:.97}
+.btn em{font-style:normal;display:inline-block;transition:translate .4s var(--ease)}
+.btn:hover em{translate:4px 0}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.25;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none;z-index:2}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+
+/* scroll scenes */
+.scene{position:relative}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+
+main{padding:130px 0 60px}
+.lbl{display:flex;align-items:center;justify-content:center;gap:14px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:26px}
+.lbl::before,.lbl::after{content:"";width:40px;height:1px;background:var(--line)}
+h1{font-size:clamp(46px,8vw,118px);line-height:.94;letter-spacing:-.06em;font-weight:500;margin:0;text-align:center}
+h1 i.s{font-size:1.08em}
+.lead{font-size:clamp(17px,1.9vw,21px);line-height:1.5;color:#f3efe8a6;max-width:640px;margin:26px auto 0;text-align:center}
+.tg{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:80px}
+.t{position:relative;border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transition:translate .6s var(--ease),box-shadow .6s}
+.t:hover{translate:0 -6px;box-shadow:inset 0 0 0 1px #d9c4a066,0 30px 80px #0009}
+.t .shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(circle at 50% 50%,#1b1a2a,#0a0a09)}
+.t .shot iframe{position:absolute;inset:0;width:250%;height:250%;transform:scale(.4);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .8s}
+.t .shot iframe.ready{opacity:1}
+.t .shot::after{content:"Live preview";position:absolute;left:16px;top:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#000a;backdrop-filter:blur(8px);color:#f3efe8cc}
+.t .b{padding:26px 28px 28px}
+.t .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.t h2{font-size:32px;letter-spacing:-.04em;font-weight:500;margin:8px 0 10px}
+.t p{color:#f3efe899;line-height:1.55;margin:0 0 16px;font-size:15px}
+.t ul{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.t li{font-size:12px;padding:5px 10px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px var(--line);color:#f3efe8cc}
+.t .act{display:flex;gap:10px;flex-wrap:wrap}
+.t .act .btn{height:42px;font-size:14px;padding:0 18px}
+.toast{position:fixed;left:50%;bottom:30px;translate:-50% 20px;z-index:60;padding:12px 20px;border-radius:999px;background:var(--fg);color:#0a0a09;font-size:14px;font-weight:500;opacity:0;transition:.4s var(--ease);pointer-events:none}
+.toast.on{opacity:1;translate:-50% 0}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--mute);margin-top:100px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:860px){.tg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav id="nav" class="solid"><a class="logo" href="./"><b></b>Promptium</a><div class="r"><a class="hide" href="./">Home</a><a class="hide" href="library.html">Library</a><a class="hide" href="pricing.html">Premium</a><a class="btn p sm" href="library.html">Open library</a></div></nav>
+<main><div class="wrap">
+<div class="lbl">Themes</div>
+<h1>Whole sites,<br><i class="s grad">already animated.</i></h1>
+<p class="lead">Each theme is a complete, prebuilt website with its animations built in. Copy its AI link, tell your AI what your site is about, and it builds the whole thing around your content.</p>
+<div class="tg" id="tg"></div>
+</div></main>
+<footer><div class="wrap"><span>Promptium. Free, copy-ready web effects for people and AI.</span><span><a href="library.html">Library</a> · <a href="legal.html">License &amp; legal</a></span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const TH=__THEMES__,ORIGIN="__ORIGIN__";
+const base=/^https?:/.test(location.protocol)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tg=document.getElementById('tg');
+TH.forEach(t=>{const a=document.createElement('article');a.className='t';
+ a.innerHTML=`<div class="shot" data-s="${t.slug}"></div><div class="b"><div class="k">${esc(t.kind)}</div><h2>${esc(t.name)}</h2><p>${esc(t.summary)}</p><ul>${t.animations.slice(0,6).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="act"><button class="btn p" data-copy="${t.slug}">Copy AI link</button><a class="btn g" href="themes/${t.slug}.html" target="_blank" rel="noopener">Open full site &rarr;</a></div></div>`;tg.appendChild(a)});
+const live=new Set(),MAX=3;
+const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting){if(s.querySelector('iframe'))return;if(live.size>=MAX){const o=live.values().next().value;o.querySelector('iframe')?.remove();live.delete(o)}const i=document.createElement('iframe');i.title=s.dataset.s;i.tabIndex=-1;i.setAttribute('aria-hidden','true');i.onload=()=>i.classList.add('ready');i.src=`themes/${s.dataset.s}.html`;s.appendChild(i);live.add(s)}else{s.querySelector('iframe')?.remove();live.delete(s)}}),{rootMargin:'100px 0px'});
+document.querySelectorAll('.shot').forEach(s=>io.observe(s));
+function toast(m){const el=document.getElementById('toast');el.textContent=m;el.classList.add('on');clearTimeout(el.t);el.t=setTimeout(()=>el.classList.remove('on'),2000)}
+tg.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const u=`${base}/themes/${b.dataset.copy}.md`;try{await navigator.clipboard.writeText(u)}catch{}toast('AI link copied. Paste it into your AI with what your site is about.')});
+</script>
+</body></html>
