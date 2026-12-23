@@ -67,7 +67,7 @@ nav .r a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
 #hero{height:220vh}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 30%,#000 85%),linear-gradient(transparent 70%,#000);pointer-events:none}
-.h-in{position:relative;text-align:center;padding:0 22px;will-change:transform,opacity,filter}
+.h-in{position:relative;text-align:center;padding:0 22px;will-change:transform,opacity}
 .kick{opacity:0;display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#f5f5f7cc;padding:7px 14px 7px 8px;border-radius:999px;background:#ffffff0f;box-shadow:inset 0 0 0 1px #ffffff1f;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);margin-bottom:30px}
 .kick span{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:#0a0a09;border-radius:999px;padding:3px 9px}
 h1{font-size:clamp(48px,10.5vw,152px);line-height:.92;letter-spacing:-.06em;font-weight:600;margin:0}
@@ -92,7 +92,7 @@ body.ready .kick{animation:fade 1.2s .1s var(--ease) forwards}
 #count{height:320vh}
 .tun{position:absolute;inset:0;perspective:900px;perspective-origin:50% 50%}
 .tun .w{position:absolute;inset:0;transform-style:preserve-3d}
-.tile{filter:saturate(.55) brightness(.85);position:absolute;left:50%;top:50%;width:200px;height:130px;margin:-65px 0 0 -100px;border-radius:18px;background:var(--g);box-shadow:inset 0 0 0 1px #ffffff26,0 20px 60px #0008;display:flex;align-items:flex-end;padding:12px 14px;font-size:12px;font-weight:500;color:#fff;backface-visibility:hidden}
+.tile{will-change:transform,opacity;contain:layout paint;visibility:hidden;position:absolute;left:50%;top:50%;width:200px;height:130px;margin:-65px 0 0 -100px;border-radius:18px;background:var(--g);box-shadow:inset 0 0 0 1px #ffffff26;display:flex;align-items:flex-end;padding:12px 14px;font-size:12px;font-weight:500;color:#fff;backface-visibility:hidden}
 .tile::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(#0000 40%,#0007)}
 .tile span{position:relative}
 .big{position:relative;text-align:center;z-index:2;pointer-events:none}
@@ -307,7 +307,7 @@ const tw=$('#tw'),tiles=[];const TN=innerWidth<700?26:44;
 for(let i=0;i<TN;i++){const d=document.createElement('div');d.className='tile';const a=i*2.399,rad=280+(i%5)*70;d.style.setProperty('--g',`linear-gradient(135deg,${HUE[i%HUE.length]})`);d.innerHTML=`<span>${NAMES[i%NAMES.length]}</span>`;tw.appendChild(d);tiles.push({d,x:Math.cos(a)*rad*(innerWidth<700?.6:1.2),y:Math.sin(a)*rad*.7,z:-i*260})}
 
 // ---- live deck ----
-const DECK=[['aurora','Aurora'],['liquid-chrome','Liquid Chrome'],['metaballs-neon','Neon Metaballs'],['magnetic-button','Magnetic Button'],['glitch-text','Glitch Text'],['starfield-warp','Starfield Warp'],['plasma','Plasma']];
+const DECK=[['scramble-text','Scramble Text'],['metaballs-neon','Neon Metaballs'],['aurora','Aurora'],['magnetic-button','Magnetic Button'],['glitch-text','Glitch Text']];
 const deck=$('#deck'),cards=DECK.map(([s,n])=>{const c=document.createElement('a');c.className='lc';c.href='library.html#fx/'+s;c.innerHTML=`<b>${n}</b>`;c.__s=s;deck.appendChild(c);return c});
 const loadIn=(el,slug)=>{if(el.__l)return;el.__l=1;const i=document.createElement('iframe');i.loading='lazy';i.title=slug;i.setAttribute('aria-hidden','true');i.tabIndex=-1;i.src=run(slug);el.prepend(i)};
 const unload=el=>{if(!el.__l)return;el.__l=0;const i=el.querySelector('iframe');if(i)i.remove()};
@@ -326,18 +326,19 @@ const prog=el=>{const r=el.offsetTop,h=el.offsetHeight-innerHeight;return clamp(
 let Y=scrollY,TY=scrollY;addEventListener('scroll',()=>TY=scrollY,{passive:true});
 const nav=$('#nav'),hin=$('#hin'),hint=$('#hint'),num=$('#num'),big=$('#big'),bt=$('#bt'),steps=[...document.querySelectorAll('#steps li')];
 const inView=(el,m=1)=>{const r=el.getBoundingClientRect();return r.bottom>-innerHeight*m&&r.top<innerHeight*(1+m)};
-function frame(){Y=rm?TY:lerp(Y,TY,.09);if(Math.abs(Y-TY)<.3)Y=TY;const vh=innerHeight,vw=innerWidth;
+let LY=-1,LW=0;addEventListener('resize',()=>LY=-1);
+function frame(){Y=TY;if(Y===LY&&innerWidth===LW){requestAnimationFrame(frame);return}LY=Y;LW=innerWidth;const vh=innerHeight,vw=innerWidth;
  bt.style.transform=`scaleX(${clamp(Y/(document.documentElement.scrollHeight-vh))})`;nav.classList.toggle('solid',Y>vh*.6);
  // hero
  const p0=prog(S.hero);P0=p0;heroOn=inView(S.hero,0);
- hin.style.transform=`translateY(${-p0*120}px) scale(${1-p0*.18})`;hin.style.opacity=1-ss(.15,.7,p0);hin.style.filter=`blur(${ss(.2,.8,p0)*14}px)`;hint.style.opacity=1-ss(0,.12,p0);
+ hin.style.transform=`translate3d(0,${(-p0*120).toFixed(1)}px,0) scale(${(1-p0*.18).toFixed(4)})`;hin.style.opacity=(1-ss(.15,.7,p0)).toFixed(3);hint.style.opacity=1-ss(0,.12,p0);
  // tunnel
  if(inView(S.count,.2)){const p=prog(S.count),travel=ease(p)*TN*260*.92;
-  for(const t of tiles){const z=t.z+travel;const vis=z>-TN*260+200&&z<700;t.d.style.display=vis?'':'none';if(!vis)continue;t.d.style.transform=`translate3d(${t.x}px,${t.y}px,${z}px)`;t.d.style.opacity=clamp((z+6000)/3000)*clamp((700-z)/350)}
-  num.textContent=Math.round(ease(ss(.05,.6,p))*TOTAL);big.style.transform=`scale(${.85+ss(0,.5,p)*.15})`;big.style.opacity=ss(0,.15,p)*(1-ss(.88,1,p))}
+  for(const t of tiles){const z=t.z+travel;const vis=z>-7000&&z<650;if(vis!==t.v){t.v=vis;t.d.style.visibility=vis?'visible':'hidden'}if(!vis)continue;t.d.style.transform=`translate3d(${t.x}px,${t.y}px,${z.toFixed(1)}px)`;const o=(clamp((z+7000)/3500)*clamp((650-z)/300)).toFixed(2);if(o!==t.o){t.o=o;t.d.style.opacity=o}}
+  num.textContent=Math.round(ease(ss(.05,.6,p))*TOTAL);big.style.transform=`translateZ(0) scale(${(.85+ss(0,.5,p)*.15).toFixed(4)})`;big.style.opacity=ss(0,.15,p)*(1-ss(.88,1,p))}
  // live deck: a stack that fans into an arc
  if(inView(S.stack,.3)){const p=prog(S.stack),f=ease(ss(.1,.75,p)),n=cards.length,mid=(n-1)/2,sp=Math.min(vw*.13,180);
-  cards.forEach((c,i)=>{const k=i-mid;c.style.transform=`translate(${k*sp*f}px,${Math.abs(k)*Math.abs(k)*14*f+(1-f)*k*-6}px) rotate(${k*7*f+(1-f)*(k*2)}deg) scale(${lerp(.86,1,f)-Math.abs(k)*.03*f})`;c.style.zIndex=10-Math.abs(Math.round(k));loadIn(c,c.__s)});
+  cards.forEach((c,i)=>{const k=i-mid;c.style.transform=`translate3d(${(k*sp*f).toFixed(1)}px,${Math.abs(k)*Math.abs(k)*14*f+(1-f)*k*-6}px,0) rotate(${k*7*f+(1-f)*(k*2)}deg) scale(${lerp(.86,1,f)-Math.abs(k)*.03*f})`;c.style.zIndex=10-Math.abs(Math.round(k));loadIn(c,c.__s)});
   deck.style.opacity=ss(0,.12,p)*(1-ss(.92,1,p))}else cards.forEach(unload);
  // ai chat scrubbed by scroll
  if(inView(S.ai,.2)){const p=prog(S.ai);const a=ss(.08,.32,p),b=ss(.4,.75,p);
@@ -346,7 +347,7 @@ function frame(){Y=rm?TY:lerp(Y,TY,.09);if(Math.abs(Y-TY)<.3)Y=TY;const vh=inner
   const pv=$('#pv');pv.classList.toggle('on',p>.78);if(p>.7)loadIn(pv,'aurora');
   const st=p<.1?0:p<.36?1:p<.78?2:3;steps.forEach((li,i)=>li.classList.toggle('on',i<=st))}else unload($('#pv'));
  // horizontal categories
- if(inView(S.cats,.2)){const p=prog(S.cats),max=track.scrollWidth-vw;track.style.transform=`translateX(${-ease(ss(.05,.95,p))*max}px)`;$('#pg').style.transform=`scaleX(${p})`;
+ if(inView(S.cats,.2)){const p=prog(S.cats),max=track.scrollWidth-vw;track.style.transform=`translate3d(${(-ease(ss(.05,.95,p))*max).toFixed(1)}px,0,0)`;$('#pg').style.transform=`scaleX(${p})`;
   ccs.forEach(c=>{const r=c.getBoundingClientRect();(r.right>-200&&r.left<vw+200)?loadIn(c,c.__s):unload(c)})}else ccs.forEach(unload);
  requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
