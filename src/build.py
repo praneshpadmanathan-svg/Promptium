@@ -132,6 +132,19 @@ pr = open(os.path.join(os.path.dirname(__file__), "pricing.template.html")).read
 pr = (pr.replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX))).replace("__NPREM__", str(len(PREMIUM))).replace("__NFREE__", str(len(FX) - len(PREMIUM)))
         .replace("__PRICE__", os.environ.get("PRICE", "$4.99")).replace("__PREMIUM_URL__", PREMIUM_URL or "#").replace("__PROMO__", PROMO_LABEL if PROMO else ""))
 open(os.path.join(OUT, "pricing.html"), "w").write(pr)
+# ---- social preview image on every page ----
+shutil.copy(os.path.join(os.path.dirname(__file__), "og.png"), os.path.join(OUT, "og.png"))
+OG = (f'<meta property="og:image" content="{ORIGIN}/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+      f'<meta property="og:image:alt" content="Promptium: every effect, one link away. A black hole with a glowing ring on a starfield.">\n'
+      f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{ORIGIN}/og.png">\n<meta property="og:site_name" content="Promptium">\n')
+def add_og(name):
+    path = os.path.join(OUT, name); h = open(path).read()
+    h = h.replace('<meta name="twitter:card" content="summary_large_image">\n', '')
+    if 'og:image"' not in h: h = h.replace('</head>', OG + '</head>', 1)
+    if 'og:title' not in h:
+        t = h[h.index('<title>')+7:h.index('</title>')]
+        h = h.replace('</head>', f'<meta property="og:title" content="{t}">\n<meta property="og:type" content="website">\n</head>', 1)
+    open(path, 'w').write(h)
 # ---- themes: whole prebuilt sites ----
 _td = os.path.join(os.path.dirname(__file__), "themes")
 THEMES = json.load(open(os.path.join(_td, "themes.json")))
@@ -168,4 +181,5 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 th = open(os.path.join(os.path.dirname(__file__), "themes.template.html")).read()
 th = th.replace("__THEMES__", json.dumps(THEMES).replace("</", "<\\/")).replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX)))
 open(os.path.join(OUT, "themes.html"), "w").write(th)
+for _p in ("index.html", "library.html", "pricing.html", "themes.html", "legal.html"): add_og(_p)
 print(len(FX), "effects", counts)
