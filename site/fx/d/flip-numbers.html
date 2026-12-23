@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flip Clock · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="clk" id="k"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#1c1c1e;display:grid;place-items:center;font-family:-apple-system,system-ui,sans-serif}.clk{display:flex;gap:8px}.cl{width:12vmin;height:17vmin;border-radius:10px;background:linear-gradient(#2c2c2e 50%,#262628 50%);color:#f5f5f7;font-size:12vmin;font-weight:700;display:grid;place-items:center;position:relative;box-shadow:0 8px 20px #0006;font-variant-numeric:tabular-nums}.cl::after{content:'';position:absolute;left:0;right:0;top:50%;height:2px;background:#1c1c1e}.cl.f{animation:f .45s}.sep{color:#636366;font-size:10vmin;align-self:center}@keyframes f{50%{transform:perspective(400px) rotateX(-90deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const k=document.getElementById('k');let prev='';function tick(){const n=new Date(),s=[n.getHours(),n.getMinutes(),n.getSeconds()].map(v=>String(v).padStart(2,'0')).join(':');k.innerHTML=[...s].map((ch,i)=>ch===':'?'<span class=sep>:</span>':`<div class="cl ${prev[i]!==ch?'f':''}">${ch}</div>`).join('');prev=s}tick();setInterval(tick,1000);
+</script>
+</body></html>

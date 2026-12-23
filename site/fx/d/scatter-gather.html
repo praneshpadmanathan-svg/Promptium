@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scatter &amp; Gather · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<h1 id="h"><span class="l" style="--i:0">A</span><span class="l" style="--i:1">s</span><span class="l" style="--i:2">s</span><span class="l" style="--i:3">e</span><span class="l" style="--i:4">m</span><span class="l" style="--i:5">b</span><span class="l" style="--i:6">l</span><span class="l" style="--i:7">e</span></h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+h1{margin:0;font-size:12vmin;letter-spacing:-.045em;font-weight:700;text-align:center}h1{font-size:15vmin;font-weight:800}.l{display:inline-block;animation:g 6s infinite backwards;animation-delay:calc(var(--i)*.04s)}@keyframes g{0%{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.6);opacity:0;filter:blur(6px);animation-timing-function:cubic-bezier(.22,1,.36,1)}35%,78%{transform:none;opacity:1;filter:blur(0);animation-timing-function:cubic-bezier(.64,0,.78,0)}100%{transform:translate(calc(var(--x)*-.6),calc(var(--y)*-.6)) rotate(calc(var(--r)*-1)) scale(.6);opacity:0;filter:blur(6px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+document.querySelectorAll('.l').forEach(s=>{const r=()=>Math.random()*2-1;s.style.setProperty('--x',(r()*40).toFixed(1)+'vw');s.style.setProperty('--y',(r()*30).toFixed(1)+'vh');s.style.setProperty('--r',(r()*120).toFixed(0)+'deg')});
+</script>
+</body></html>

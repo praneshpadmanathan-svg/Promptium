@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letter Wave Button · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx"><span style="--i:0">S</span><span style="--i:1">u</span><span style="--i:2">b</span><span style="--i:3">s</span><span style="--i:4">c</span><span style="--i:5">r</span><span style="--i:6">i</span><span style="--i:7">b</span><span style="--i:8">e</span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:#bf5af2}.fx span{display:inline-block}.fx:hover span,.fx.demo span{animation:lw .5s ease;animation-delay:calc(var(--i)*35ms)}@keyframes lw{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

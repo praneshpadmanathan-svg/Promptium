@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Card Fan · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="fan" tabindex="0"><i></i><i></i><i></i></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fan{position:relative;width:min(36vw,150px);aspect-ratio:3/4;cursor:pointer;outline:none}
+.fan i{position:absolute;inset:0;border-radius:18px;box-shadow:0 20px 40px #0007,inset 0 0 0 1px #ffffff1f;transform-origin:50% 120%;transition:transform .65s cubic-bezier(.2,.9,.2,1.1)}
+.fan i::before{content:'';position:absolute;left:12%;right:30%;bottom:12%;height:6%;border-radius:4px;background:#ffffff59;box-shadow:0 -170% 0 #ffffff33}
+.fan i:nth-child(1){background:linear-gradient(160deg,#5e5ce6,#2b2a7a);transform:rotate(-4deg)}.fan i:nth-child(2){background:linear-gradient(160deg,#ff9f0a,#c4500a);transform:rotate(3deg)}.fan i:nth-child(3){background:linear-gradient(160deg,#ff375f,#8a1633)}
+.fan:hover i:nth-child(1),.fan:focus i:nth-child(1),.fan.demo i:nth-child(1){transform:rotate(-16deg) translateX(-28%)}
+.fan:hover i:nth-child(2),.fan:focus i:nth-child(2),.fan.demo i:nth-child(2){transform:rotate(16deg) translateX(28%)}
+.fan:hover i:nth-child(3),.fan:focus i:nth-child(3),.fan.demo i:nth-child(3){transform:translateY(-10%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+(()=>{const els=document.querySelectorAll('.fan');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})();
+</script>
+</body></html>

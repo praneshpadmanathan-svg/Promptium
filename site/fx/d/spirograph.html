@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spirograph · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0a0a0d}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;onsize()}addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let px=null,py=null,th=0;onsize=()=>{x.fillStyle='#0a0a0d';x.fillRect(0,0,w,h);px=null};
+function frame(){x.fillStyle='rgba(10,10,13,.03)';x.fillRect(0,0,w,h);const s=Math.min(w,h)*.42,rr=.37+.06*Math.sin(T*.03),pp=.62+.15*Math.sin(T*.021);x.lineWidth=1.1*d;
+ for(let k=0;k<12;k++){th+=.02;const X=((1-rr)*Math.cos(th)+pp*Math.cos((1-rr)/rr*th))*s*.75,Y=((1-rr)*Math.sin(th)-pp*Math.sin((1-rr)/rr*th))*s*.75,nx=w/2+X,ny=h/2+Y;if(px!==null){x.strokeStyle=`hsla(${(th*4)%360},70%,68%,.7)`;x.beginPath();x.moveTo(px,py);x.lineTo(nx,ny);x.stroke()}px=nx;py=ny}}
+size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

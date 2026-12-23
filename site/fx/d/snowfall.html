@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snowfall · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b1220}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=220;
+function spawn(p){p.x=R()*w;p.y=p.init?-10:R()*h;p.z=.3+R()*.7;p.r=(1+p.z*2.5)*d;p.c='#fff';p.a=.4+p.z*.6;p.ph=R()*6;}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.clearRect(0,0,w,h);
+ for(const p of P){p.y+=p.z*1.2*d;p.x+=Math.sin(T+p.ph)*.4*d*p.z;if(p.y>h+5)spawn(p);}
+ for(const p of P){x.fillStyle=p.c;x.globalAlpha=p.a??1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.globalAlpha=1;}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>

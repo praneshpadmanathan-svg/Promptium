@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Center Burst Fill · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx">Explore</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#ff375f;background:transparent;box-shadow:inset 0 0 0 2px #ff375f;overflow:hidden;z-index:0;transition:color .4s}.fx::before{content:'';position:absolute;left:50%;top:50%;width:0;height:0;border-radius:50%;background:#ff375f;transform:translate(-50%,-50%);transition:width .5s,height .5s;z-index:-1}.fx:hover,.fx.demo{color:#fff}.fx:hover::before,.fx.demo::before{width:260px;height:260px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

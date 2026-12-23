@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text on a Wave · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<svg viewBox="0 0 800 320" width="96%" role="img" aria-label="gentle currents carry every word along the line">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#64d2ff"/><stop offset=".5" stop-color="#bf5af2"/><stop offset="1" stop-color="#ff9f0a"/></linearGradient>
+<path id="wv" d="M-160 170 C -60 80 40 80 140 170 S 340 260 440 170 S 640 80 740 170 S 940 260 1040 170"/></defs>
+<use href="#wv" fill="none" stroke="#ffffff14" stroke-width="1.5"/>
+<text font-size="38" font-weight="600" letter-spacing="1" fill="url(#g)"><textPath id="tp" href="#wv">gentle currents carry every word along the line · gentle currents carry every word along the line · gentle currents carry every word along the line · gentle currents carry every word along the line · </textPath></text></svg>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+svg{overflow:visible}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tp=document.getElementById('tp'),L=(tp.parentNode.getComputedTextLength()/4)||1000;let o=0,last=0;
+function f(t){const dt=Math.min(50,t-last);last=t;o=(o+dt*.05)%L;tp.setAttribute('startOffset',-o);requestAnimationFrame(f)}
+if(!RM)requestAnimationFrame(t=>{last=t;f(t)});
+</script>
+</body></html>

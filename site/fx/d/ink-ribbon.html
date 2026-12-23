@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silk Ribbon · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fafafa}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,m={x:0,y:0},auto=true;const SEG=30,SPRING=.45,FRICTION=.5;
+const pts=Array.from({length:SEG},()=>({x:0,y:0,vx:0,vy:0}));
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{auto=false;m.x=e.clientX*d;m.y=e.clientY*d});
+(function loop(t){t/=1000;if(auto){m.x=w/2+Math.sin(t*.9)*w*.33;m.y=h/2+Math.sin(t*1.7)*h*.3}
+ let tx=m.x,ty=m.y;for(const p of pts){p.vx+=(tx-p.x)*SPRING;p.vy+=(ty-p.y)*SPRING;p.vx*=FRICTION;p.vy*=FRICTION;p.x+=p.vx;p.y+=p.vy;tx=p.x;ty=p.y}
+ x.clearRect(0,0,w,h);const g=x.createLinearGradient(pts[0].x,pts[0].y,pts[SEG-1].x,pts[SEG-1].y);g.addColorStop(0,'#111');g.addColorStop(.5,'#6d5dfc');g.addColorStop(1,'#ff6fae00');
+ x.strokeStyle=g;x.lineCap=x.lineJoin='round';
+ for(let i=1;i<SEG-1;i++){x.lineWidth=(1-i/SEG)*14*d;x.beginPath();x.moveTo((pts[i-1].x+pts[i].x)/2,(pts[i-1].y+pts[i].y)/2);x.quadraticCurveTo(pts[i].x,pts[i].y,(pts[i].x+pts[i+1].x)/2,(pts[i].y+pts[i+1].y)/2);x.stroke()}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notification Bell · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx bl" id="b">&#128276;<i>3</i></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.bl{width:64px;height:64px;padding:0;border-radius:50%;background:#1c1c1e;font-size:26px}.bl.r{animation:ring .8s}.bl i{position:absolute;top:8px;right:8px;min-width:20px;height:20px;border-radius:10px;background:#ff3b30;font:700 12px/20px -apple-system,system-ui;font-style:normal;color:#fff;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}.bl.r i,.bl.s i{transform:scale(1)}@keyframes ring{10%,30%,50%{transform:rotate(14deg)}20%,40%,60%{transform:rotate(-14deg)}70%{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const b=document.getElementById('b');function go(){b.className='fx bl';void b.offsetWidth;b.className='fx bl r';setTimeout(()=>b.className='fx bl s',800)}b.onclick=go;go();const it=setInterval(go,2200);addEventListener('pointerdown',()=>clearInterval(it),{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

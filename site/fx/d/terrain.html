@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wireframe Terrain · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#05020d}canvas{display:block;width:100vw;height:100vh}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h;function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();const N=40;(function l(t){t/=1000;x.clearRect(0,0,w,h);x.strokeStyle='#ff4fd8';x.lineWidth=d;for(let j=0;j<N;j++){x.beginPath();for(let i=0;i<=N;i++){const X=(i/N-.5)*4,Zw=j/N*4+.3,ZZ=Zw-(t*.6%(4/N));const Y=Math.sin(X*2+Zw*2+t*.6)*.15+Math.cos(X*3-Zw)*.1-.6;const k=1/Math.max(.2,ZZ);const sx=w/2+X*k*w*.25,sy=h*.35-Y*k*h*.35;i?x.lineTo(sx,sy):x.moveTo(sx,sy)}x.globalAlpha=1-j/N;x.stroke()}x.globalAlpha=1;requestAnimationFrame(l)})(0);
+</script>
+</body></html>

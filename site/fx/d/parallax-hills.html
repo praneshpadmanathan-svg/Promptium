@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parallax Hills · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<header class="hero"><i class="sun" data-k=".5"></i><h1 data-k=".4" id="ht">Above the valley</h1><svg class="ly" data-k=".32" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#8f8fd8" d="M0 250 C 200 150 360 210 520 165 S 860 110 1200 200 V400 H0Z"/></svg><svg class="ly" data-k=".18" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#5b5fb0" d="M0 300 C 180 230 380 300 600 240 S 980 220 1200 290 V400 H0Z"/></svg><svg class="ly" data-k=".05" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#262b5c" d="M0 345 C 220 300 420 360 640 320 S 1000 300 1200 350 V400 H0Z"/></svg></header><section><h2>Depth from motion alone.</h2><p>Each layer drifts at its own pace, so a flat page feels deep.</p></section><section><h2>Keep it subtle.</h2><p>Small speed differences read as distance.</p></section>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}.hero{position:relative;height:100vh;overflow:hidden;background:linear-gradient(#f9c6a8,#d8a9d6 45%,#9aa3e6)}.sun{position:absolute;left:62%;top:20%;width:16vmin;height:16vmin;border-radius:50%;background:#fff3d6;box-shadow:0 0 80px #fff1c9}.hero h1{position:absolute;left:0;right:0;top:28%;margin:0;text-align:center;color:#fff;font-size:9vmin;letter-spacing:-.045em;text-shadow:0 4px 30px #0002}.ly{position:absolute;left:0;bottom:-2px;width:100%;height:58vh}.hero *{will-change:transform}section{min-height:70vh;display:grid;place-content:center;text-align:center;padding:0 8vw;background:#262b5c;color:#eef0ff}h2{margin:0;font-size:6vmin;letter-spacing:-.03em}section p{color:#a9aee0;font-size:2.6vmin}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const P=[...document.querySelectorAll('[data-k]')],ht=document.getElementById('ht');function u(){const y=scrollY;P.forEach(e=>e.style.transform=`translate3d(0,${(y*e.dataset.k).toFixed(1)}px,0)`);ht.style.opacity=cl(1-y/(innerHeight*.6))}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();if(matchMedia('(prefers-reduced-motion: reduce)').matches)au=false;
+</script>
+</body></html>

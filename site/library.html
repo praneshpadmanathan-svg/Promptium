@@ -266,18 +266,20 @@ const FX=[{"slug": "aurora", "name": "Aurora", "cat": "Backgrounds", "summary": 
 const $=s=>document.querySelector(s),grid=$('#grid'),esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));let cat='All',q='';
 const base=/^https?:/.test(location.protocol)&&/(^|\.)vercel\.app$|promptium/.test(location.host)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
 const mdURL=f=>`${base}/fx/${f.slug}.md`;
+const HOSTED=/^https?:/.test(location.protocol)&&/(^|\.)vercel\.app$|promptium/.test(location.host);
+const demo=s=>HOSTED?`fx/d/${s}.html`:`fx/run.html#${s}`;
 
 // chips
 const chips=$('#chips');
 [['All',FX.length],...CATS.map(c=>[c,FX.filter(f=>f.cat===c).length])].forEach(([c,n])=>{const b=document.createElement('button');b.className='chip'+(c==='All'?' on':'');b.setAttribute('aria-pressed',c==='All');b.innerHTML=`${c}<span>${n}</span>`;b.onclick=()=>{cat=c;chips.querySelectorAll('.chip').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});render()};chips.appendChild(b)});
 
 // lazy live previews: only cards in view play, at most MAX at once, paused while the sheet is open
-const MAX=8,live=new Set();let paused=false;
+const MAX=12,live=new Set();let paused=false;
 function stop(pv){const i=pv.querySelector('iframe');if(i)i.remove();live.delete(pv)}
 function play(pv){if(paused||pv.querySelector('iframe'))return;const f=pv.__f;
  if(live.size>=MAX){let far=null,fd=-1;const mid=innerHeight/2;for(const p of live){const r=p.getBoundingClientRect(),dd=Math.abs(r.top+r.height/2-mid);if(dd>fd){fd=dd;far=p}}if(far)stop(far)}
- const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>i.classList.add('ready');i.src=`fx/run.html#${f.slug}`;pv.appendChild(i);live.add(pv)}
-const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.__in=e.isIntersecting;e.isIntersecting?play(e.target):stop(e.target)}),{rootMargin:'0px'});
+ const i=document.createElement('iframe');i.title=f.name;i.setAttribute('aria-hidden','true');i.setAttribute('tabindex','-1');i.onload=()=>i.classList.add('ready');i.src=demo(f.slug);pv.appendChild(i);live.add(pv)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.__in=e.isIntersecting;e.isIntersecting?play(e.target):stop(e.target)}),{rootMargin:'300px 0px'});
 
 // ---- search: every word of the query must match part of a word, with typo tolerance and ranking ----
 const ALIAS={btn:'button',btns:'button',bg:'background',bgs:'background',backdrop:'background',anim:'animation',animated:'animation',txt:'text',type:'font',typeface:'font',typography:'font',fonts:'font',spinner:'loader',loading:'loader',progress:'loader',webgl:'shader',glsl:'shader',gl:'shader',mouse:'cursor',pointer:'cursor',trail:'trail',trails:'trail',hover:'hover',scroll:'scroll',parallax:'scroll',threed:'3d',three:'3d',particle:'particles',dots:'dot',sparkle:'sparkles',color:'colour',grad:'gradient'};
@@ -310,6 +312,7 @@ function render(){
   a.innerHTML=`<div class="pv${BIG.has(f.cat)?' big':''}"></div><div class="meta"><b>${esc(f.name)}</b><small>${esc(f.cat)}</small></div>`;const pv=a.firstChild;pv.__f=f;io.observe(pv);grid.appendChild(a)}
  $('#empty').style.display=list.length?'none':'block';$('#rs').innerHTML=q.trim()?`<b>${list.length}</b> ${list.length===1?'effect':'effects'} for “${esc(q.trim())}”${cat!=='All'?' in '+esc(cat):''}`:''}
 render();
+if(HOSTED){const idle=window.requestIdleCallback||(f=>setTimeout(f,200));let wi=0;const warm=()=>{if(wi>=FX.length)return;const batch=FX.slice(wi,wi+6);wi+=6;Promise.all(batch.map(f=>fetch(demo(f.slug)).catch(()=>{}))).then(()=>idle(warm))};setTimeout(()=>idle(warm),800)}
 
 const qi=$('#q'),sbox=$('#sbox'),sg=$('#sugg');let t,act=-1,sl=[];
 function suggest(){const v=qi.value;sbox.classList.toggle('has',!!v);if(!v.trim()){sg.classList.remove('on');qi.setAttribute('aria-expanded','false');$('#cnt').textContent='';return}

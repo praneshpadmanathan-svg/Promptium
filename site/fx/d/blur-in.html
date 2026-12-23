@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blur In · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<h1 id="t">Focus on what matters</h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+h1{margin:0;font-size:12vmin;letter-spacing:-.045em;font-weight:700;text-align:center}h1{font-size:9vmin;color:#1d1d1f}.wd{display:inline-block;filter:blur(12px);opacity:0;animation:b 1s forwards;animation-delay:calc(var(--i)*.15s)}@keyframes b{to{filter:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const el=document.getElementById('t'),s=el.textContent;function p(){el.innerHTML=s.split(' ').map((w,i)=>`<span class="wd" style="--i:${i}">${w}</span>`).join(' ')}p();setInterval(p,3600)</script>
+</body></html>

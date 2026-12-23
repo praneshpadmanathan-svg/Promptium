@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breadcrumb Trail · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<nav class="bc" aria-label="Breadcrumb"></nav>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.bc{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;font-size:clamp(15px,2.6vw,19px);min-height:30px}
+.bc a{display:flex;align-items:center;color:#86868b;text-decoration:none;animation:in .5s cubic-bezier(.2,.8,.2,1);transition:color .25s,opacity .3s,transform .3s}
+.bc a+a::before{content:'';width:7px;height:7px;border-top:1.5px solid #c7c7cc;border-right:1.5px solid #c7c7cc;transform:rotate(45deg);margin:0 14px 0 10px}
+.bc a:hover{color:#1d1d1f}.bc a.cur{color:#1d1d1f;font-weight:600}.bc a.out{opacity:0;transform:translateX(-8px)}
+@keyframes in{from{opacity:0;transform:translateX(-12px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const P=['Home','Library','Effects','Buttons','Hover'],nav=document.querySelector('.bc');let dir=1;
+const live=()=>nav.querySelectorAll('a:not(.out)');
+function mark(){const a=[...live()];a.forEach((e,i)=>{e.classList.toggle('cur',i===a.length-1);e.toggleAttribute('aria-current',i===a.length-1)})}
+function add(){const a=document.createElement('a');a.href='#';a.textContent=P[live().length];nav.appendChild(a);mark()}
+function drop(){const a=[...live()].pop();a.classList.add('out');setTimeout(()=>a.remove(),320);mark()}
+nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();clearInterval(it);let l=[...live()];while(l[l.length-1]!==a){drop();l=[...live()]}});
+add();const it=setInterval(()=>{const k=live().length;if(k>=P.length)dir=-1;if(k<=1)dir=1;dir>0?add():drop()},1100);
+</script>
+</body></html>

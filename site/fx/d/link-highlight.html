@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highlight Link · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<p>Read the <a class="fx">full story</a> or see the <a class="fx">tech specs</a>.</p>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}p{font-size:22px;color:#1d1d1f;margin:0 8vw}.fx{padding:0 2px;border-radius:3px;font:inherit;font-weight:600;cursor:pointer;background:linear-gradient(#ffd60a,#ffd60a) 0 100%/100% 3px no-repeat;transition:background-size .35s}.fx:hover,.fx.demo{background-size:100% 100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

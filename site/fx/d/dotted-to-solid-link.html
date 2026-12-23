@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dotted to Solid Link · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<nav><a class="lk" href="#">Journal</a><a class="lk" href="#">Projects</a><a class="lk" href="#">Contact</a></nav>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+nav{display:flex;gap:clamp(20px,5vw,44px);font-size:clamp(18px,3vw,24px);font-weight:500}
+.lk{color:#f5f5f7;text-decoration:none;padding-bottom:7px;background:linear-gradient(#f5f5f7,#f5f5f7) 0 100%/0% 1.5px no-repeat,radial-gradient(circle,#ffffff80 .9px,transparent 1.3px) 0 100%/6px 3px repeat-x;transition:background-size .55s cubic-bezier(.7,0,.2,1)}
+.lk:hover,.lk:focus-visible,.lk.demo{background-size:100% 1.5px,6px 3px}.lk:focus-visible{outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const L=[...document.querySelectorAll('.lk')];let k=0;const it=setInterval(()=>{L.forEach((l,i)=>l.classList.toggle('demo',i===k%L.length));k++},1200);
+addEventListener('pointermove',()=>{clearInterval(it);L.forEach(l=>l.classList.remove('demo'))},{once:true});
+</script>
+</body></html>

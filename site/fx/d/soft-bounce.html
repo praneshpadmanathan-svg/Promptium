@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soft Bounce · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#f2f1ee}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;onsize()}addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let B=[];const COL=['#ff8a80','#ffd180','#80d8ff','#b9f6ca','#ea80fc','#ffab91','#82b1ff','#ccff90','#f8bbd0'];
+onsize=()=>{const s=Math.min(w,h);B=COL.map(c=>({x:R()*w,y:R()*h*.5,vx:(R()-.5)*8*d,vy:0,r:s*(.04+R()*.05),c}))};
+function frame(){x.clearRect(0,0,w,h);
+ for(const b of B){b.vy+=.35*d;b.x+=b.vx;b.y+=b.vy;if(b.y>h-b.r){b.y=h-b.r;b.vy*=-.86;if(Math.abs(b.vy)<4*d)b.vy=-(10+R()*6)*d;b.vx*=.995}if(b.x<b.r){b.x=b.r;b.vx=Math.abs(b.vx)}if(b.x>w-b.r){b.x=w-b.r;b.vx=-Math.abs(b.vx)}if(m.down&&m.x>0){const dx=b.x-m.x,dy=b.y-m.y,dd=Math.hypot(dx,dy)+1;if(dd<200*d){b.vx+=dx/dd*2*d;b.vy+=dy/dd*2*d}}}
+ for(let i=0;i<B.length;i++)for(let j=i+1;j<B.length;j++){const a=B[i],b=B[j],dx=b.x-a.x,dy=b.y-a.y,dd=Math.hypot(dx,dy),mn=a.r+b.r;if(dd<mn&&dd>0){const nx=dx/dd,ny=dy/dd,ov=(mn-dd)/2;a.x-=nx*ov;a.y-=ny*ov;b.x+=nx*ov;b.y+=ny*ov;const ma=a.r*a.r,mb=b.r*b.r,rv=(b.vx-a.vx)*nx+(b.vy-a.vy)*ny;if(rv<0){const imp=2*rv/(ma+mb)*.9;a.vx+=imp*mb*nx;a.vy+=imp*mb*ny;b.vx-=imp*ma*nx;b.vy-=imp*ma*ny}}}
+ for(const b of B){x.fillStyle='rgba(0,0,0,.07)';x.beginPath();x.ellipse(b.x,h-2*d,b.r*(.6+.4*b.y/h),b.r*.15,0,0,7);x.fill();const g=x.createRadialGradient(b.x-b.r*.35,b.y-b.r*.4,b.r*.1,b.x,b.y,b.r);g.addColorStop(0,'#fff');g.addColorStop(.25,b.c);g.addColorStop(1,b.c);x.fillStyle=g;x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.fill()}}
+size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

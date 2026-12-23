@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dust in Light · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:linear-gradient(115deg,#0e0a06 0%,#1a130b 36%,#3b2b18 50%,#1a130b 64%,#0e0a06 100%)}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=320;
+function spawn(p){p.x=R()*w;p.y=R()*h;p.z=R();p.r=(.5+p.z*1.6)*d;p.ph=R()*6;p.s=.2+R()*.5;p.c='#ffe7c2';}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.clearRect(0,0,w,h);
+ for(const p of P){p.x+=Math.sin(T*p.s+p.ph)*.15*d+.08*d;p.y+=Math.cos(T*p.s*.7+p.ph)*.12*d-.03*d;if(p.x>w)p.x=0;if(p.y<0)p.y=h;const L=w*.906+h*.423,pr=((p.x-w/2)*.906+(p.y-h/2)*.423)/(L*.13);p.a=(.06+.94*Math.exp(-pr*pr))*(.5+.5*p.z)*(.7+.3*Math.sin(T*2*p.s+p.ph));}
+ for(const p of P){x.fillStyle=p.c;x.globalAlpha=p.a??1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.globalAlpha=1;}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>

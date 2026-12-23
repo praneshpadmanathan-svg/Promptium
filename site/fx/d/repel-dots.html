@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repel Field · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#f5f5f7}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+let size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d};size();addEventListener('resize',()=>size());
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+const G=24;size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=[];for(let gx=G/2*d;gx<w;gx+=G*d)for(let gy=G/2*d;gy<h;gy+=G*d)P.push({x:gx,y:gy,ox:gx,oy:gy,vx:0,vy:0})};size();
+const upd=p=>{const ax=m.x<0?w/2+Math.cos(T)*w*.25:m.x,ay=m.x<0?h/2+Math.sin(T*1.3)*h*.25:m.y;const dx=p.x-ax,dy=p.y-ay,dd=Math.hypot(dx,dy);if(dd<100*d){const f=(1-dd/(100*d))*4*d;p.vx+=dx/dd*f;p.vy+=dy/dd*f}p.vx+=(p.ox-p.x)*.08;p.vy+=(p.oy-p.y)*.08;p.vx*=.82;p.vy*=.82;p.x+=p.vx;p.y+=p.vy;x.fillStyle='#1d1d1f';x.beginPath();x.arc(p.x,p.y,1.6*d,0,7);x.fill()};
+(function l2(){x.clearRect(0,0,w,h);P.forEach(upd);requestAnimationFrame(l2)})();
+</script>
+</body></html>

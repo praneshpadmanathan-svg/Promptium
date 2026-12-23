@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stretch Toggle · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="ls"><label class="rw"><span>Notifications</span><input type="checkbox" checked><i class="sw"><b></b></i></label><label class="rw"><span>Auto-save</span><input type="checkbox"><i class="sw"><b></b></i></label><label class="rw"><span>Sync across devices</span><input type="checkbox" checked><i class="sw"><b></b></i></label></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.ls{width:min(86vw,360px);background:#fff;border-radius:16px;box-shadow:0 1px 2px #0000000d,0 8px 24px #0000000f;padding:0 16px}
+.rw{position:relative;display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-size:16px;cursor:pointer;-webkit-tap-highlight-color:transparent}.rw+.rw{border-top:1px solid #e8e8ed}
+.rw input{position:absolute;opacity:0;pointer-events:none}
+.sw{position:relative;flex:none;width:52px;height:32px;border-radius:16px;background:#e9e9ea;transition:background .35s}
+.sw b{position:absolute;top:2px;bottom:2px;left:2px;right:22px;border-radius:14px;background:#fff;box-shadow:0 2px 6px #0003,0 0 1px #0003;transition:left .3s cubic-bezier(.4,0,.2,1),right .3s cubic-bezier(.4,0,.2,1) .08s}
+input:checked+.sw{background:#34c759}input:checked+.sw b{left:22px;right:2px;transition:right .3s cubic-bezier(.4,0,.2,1),left .3s cubic-bezier(.4,0,.2,1) .08s}
+.rw:active input:not(:checked)+.sw b{right:14px}.rw:active input:checked+.sw b{left:14px}
+input:focus-visible+.sw{box-shadow:0 0 0 3px #0071e366}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const cb=[...document.querySelectorAll('.rw input')];let k=0;const it=setInterval(()=>{cb[k++%cb.length].click()},1100);addEventListener('pointerdown',()=>clearInterval(it),{once:true});
+</script>
+</body></html>

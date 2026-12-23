@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atom · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="a"><b></b><i class="o" style="--r:0deg"></i><i class="o" style="--r:60deg"></i><i class="o" style="--r:120deg"></i><i class="e"></i><i class="e"></i><i class="e"></i></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.a{--s:110px;--c:#64d2ff;position:relative;width:var(--s);height:var(--s)}.a b{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--c);box-shadow:0 0 18px var(--c);animation:n 2s cubic-bezier(.45,0,.55,1) infinite}.o{position:absolute;left:0;top:50%;width:100%;height:36%;margin-top:-18%;box-sizing:border-box;border:1.5px solid #ffffff2e;border-radius:50%;transform:rotate(var(--r))}.e{position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#fff;box-shadow:0 0 10px var(--c)}@keyframes n{50%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const A=document.querySelector('.a'),E=[...A.querySelectorAll('.e')];
+function f(t){const R=A.offsetWidth/2-1,r=A.offsetWidth*.18-1;E.forEach((e,i)=>{const a=t/650*(1+i*.12)+i*2.1,th=i*Math.PI/3,x=Math.cos(a)*R,y=Math.sin(a)*r;
+ e.style.transform=`translate(${(x*Math.cos(th)-y*Math.sin(th)).toFixed(2)}px,${(x*Math.sin(th)+y*Math.cos(th)).toFixed(2)}px)`});if(!RM)requestAnimationFrame(f)}
+requestAnimationFrame(f);
+</script>
+</body></html>

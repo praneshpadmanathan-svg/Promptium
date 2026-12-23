@@ -83,6 +83,9 @@ for extra in ("legal.html","LICENSE.txt"):
     t = t.replace('<a href="mailto:__CONTACT__">__CONTACT__</a>', f'<a href="mailto:{CONTACT}">{CONTACT}</a>' if CONTACT else 'the site owner (a contact email will be listed here before launch)')
     open(os.path.join(OUT, extra), "w").write(t)
 json.dump({f["slug"]: standalone(f) for f in FX}, open(os.path.join(OUT, "fx", "index.json"), "w"), separators=(",",":"))
+os.makedirs(os.path.join(OUT, "fx", "d"))
+for f in FX: open(os.path.join(OUT, "fx", "d", f["slug"] + ".html"), "w").write(standalone(f))
+json.dump([f["slug"] for f in FX], open(os.path.join(OUT, "fx", "slugs.json"), "w"), separators=(",",":"))
 open(os.path.join(OUT, "fx", "run.html"), "w").write("""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Promptium demo</title><style>html,body{margin:0;background:#000}</style></head><body><script>
 (async()=>{const s=decodeURIComponent(location.hash.slice(1));const r=await fetch('index.json',{cache:'force-cache'});const all=await r.json();const h=all[s];if(!h){document.body.style.cssText='color:#888;font:14px system-ui;display:grid;place-items:center;height:100vh';document.body.textContent='Effect not found';return}document.open();document.write(h);document.close()})();
 </script></body></html>""")

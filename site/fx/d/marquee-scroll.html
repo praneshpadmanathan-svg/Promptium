@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scroll Marquee · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<section class="pad"><p>Scroll</p></section><div class="rows"><div class="row" data-d="-1">Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · </div><div class="row o" data-d="1">Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · </div><div class="row" data-d="-1">Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · </div><div class="row o" data-d="1">Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · Craft · Design · Motion · Detail · </div></div><section class="pad"><p>Rows move only when the page moves.</p></section>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}body{background:#f5f5f7;color:#1d1d1f}.pad{min-height:70vh;display:grid;place-items:center;color:#86868b}.rows{overflow:hidden;padding:6vh 0}.row{white-space:nowrap;font-size:12vmin;font-weight:800;letter-spacing:-.04em;line-height:1.08;will-change:transform}.row.o{color:transparent;-webkit-text-stroke:1.5px #1d1d1f}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const R=[...document.querySelectorAll('.row')];function u(){R.forEach(r=>{const x=-r.scrollWidth*.3+r.dataset.d*scrollY*.4;r.style.transform=`translate3d(${x.toFixed(1)}px,0,0)`})}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();if(matchMedia('(prefers-reduced-motion: reduce)').matches)au=false;
+</script>
+</body></html>

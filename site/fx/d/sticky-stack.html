@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stacking Cards · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="cd" style="--i:0;--h:200">Card 1</div><div class="cd" style="--i:1;--h:235">Card 2</div><div class="cd" style="--i:2;--h:270">Card 3</div><div class="cd" style="--i:3;--h:305">Card 4</div><div class="cd" style="--i:4;--h:340">Card 5</div><div style="height:60vh"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;padding:6vh 8vw;background:#111;font-family:-apple-system,system-ui,sans-serif}.cd{position:sticky;top:calc(6vh + var(--i)*14px);height:55vh;margin-bottom:12vh;border-radius:26px;display:grid;place-items:center;color:#fff;font-size:8vmin;font-weight:700;background:linear-gradient(135deg,hsl(var(--h),70%,55%),hsl(calc(var(--h) + 30),70%,40%));box-shadow:0 -10px 40px #0008}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();
+</script>
+</body></html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Falling Sand · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#111}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+let size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d};size();addEventListener('resize',()=>size());
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+const S=4;let gw,gh,G;size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;gw=Math.ceil(w/(S*d));gh=Math.ceil(h/(S*d));G=new Uint16Array(gw*gh)};size();let hue=30;
+(function l2(t){T=t/1000;hue=(hue+.3)%360;const px=m.x<0?(gw/2+Math.sin(T)*gw*.3)|0:(m.x/(S*d))|0,py=m.x<0?4:(m.y/(S*d))|0;for(let k=0;k<3;k++){const ix=px+((R()*5|0)-2);if(ix>=0&&ix<gw&&py<gh&&!G[py*gw+ix])G[py*gw+ix]=1+hue|0}
+for(let yy=gh-2;yy>=0;yy--)for(let xx=0;xx<gw;xx++){const i=yy*gw+xx,v=G[i];if(!v)continue;const b=i+gw;if(!G[b]){G[b]=v;G[i]=0}else{const dir=R()<.5?-1:1,nx=xx+dir;if(nx>=0&&nx<gw&&!G[b+dir]){G[b+dir]=v;G[i]=0}}}
+x.fillStyle='#111';x.fillRect(0,0,w,h);for(let i=0;i<G.length;i++)if(G[i]){x.fillStyle=`hsl(${G[i]-1},70%,60%)`;x.fillRect((i%gw)*S*d,((i/gw)|0)*S*d,S*d,S*d)}if(G.filter(Boolean).length>gw*gh*.5)G.fill(0);requestAnimationFrame(l2)})(0);
+</script>
+</body></html>

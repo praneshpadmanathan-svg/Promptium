@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0a09">
 <meta name="color-scheme" content="dark">
+<link rel="prefetch" href="library.html">
 <link rel="preload" href="fonts/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff375f'/%3E%3Cstop offset='.5' stop-color='%235e5ce6'/%3E%3Cstop offset='1' stop-color='%2364d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
@@ -306,7 +307,8 @@ const $=s=>document.querySelector(s),ORIGIN="https://promptium-jet.vercel.app",T
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover)').matches;
 const base=/^https?:/.test(location.protocol)?new URL('.',location.href).href.replace(/\/$/,''):ORIGIN;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=t=>1-Math.pow(1-t,3),ss=(a,b,v)=>clamp((v-a)/(b-a));
-const run=slug=>`fx/run.html#${slug}`;
+const HOSTED=/^https?:/.test(location.protocol)&&/(^|\.)vercel\.app$|promptium/.test(location.host);
+const run=slug=>HOSTED?`fx/d/${slug}.html`:`fx/run.html#${slug}`;
 
 // ---- hero shader: a slow aurora that reacts to scroll ----
 const cv=$('#gl'),gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:false});let heroOn=true,P0=0;
@@ -382,6 +384,8 @@ function frame(){Y=TY;if(Y===LY&&innerWidth===LW){requestAnimationFrame(frame);r
   ccs.forEach(c=>{const r=c.getBoundingClientRect();(r.right>-200&&r.left<vw+200)?loadIn(c.firstChild,c.__s):unload(c.firstChild)})}else ccs.forEach(c=>unload(c.firstChild));
  requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
+// start loading the library's previews in the background right away
+{const idle=window.requestIdleCallback||(f=>setTimeout(f,150));setTimeout(()=>{fetch('fx/code.json').catch(()=>{});if(!HOSTED){fetch('fx/index.json').catch(()=>{});return}fetch('fx/slugs.json').then(r=>r.json()).then(all=>{let i=0;const go=()=>{if(i>=all.length)return;const b=all.slice(i,i+8);i+=8;Promise.all(b.map(s=>fetch(run(s)).catch(()=>{}))).then(()=>idle(go))};idle(go)}).catch(()=>{})},1900)}
 
 
 // ---- preloader: a floating bar fills, then the screen splits open into the hero ----

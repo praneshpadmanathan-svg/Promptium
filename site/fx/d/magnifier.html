@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magnifier Lens · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<main id="m"><h1>Look at the details</h1><p>Every pixel, on purpose.</p></main><div id="lens"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff;font-family:-apple-system,system-ui,sans-serif}main{position:fixed;inset:0;display:grid;place-content:center;text-align:center;color:#1d1d1f}h1{font-size:8vmin;margin:0;letter-spacing:-.04em}p{color:#86868b;font-size:3vmin}#lens{position:fixed;width:150px;height:150px;margin:-75px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 10px 30px #0004;overflow:hidden;pointer-events:none;background:#fff}#lens>main{transform-origin:0 0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const lens=document.getElementById('lens'),cl=document.getElementById('m').cloneNode(true);cl.removeAttribute('id');lens.appendChild(cl);let auto=true;const Z=2;function at(px,py){lens.style.left=px+'px';lens.style.top=py+'px';cl.style.width=innerWidth+'px';cl.style.height=innerHeight+'px';cl.style.transform=`translate(${75-px*Z}px,${75-py*Z}px) scale(${Z})`}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.cos(t/1000)*innerWidth*.3,innerHeight/2+Math.sin(t/800)*innerHeight*.12);requestAnimationFrame(l)}})(0);
+</script>
+</body></html>

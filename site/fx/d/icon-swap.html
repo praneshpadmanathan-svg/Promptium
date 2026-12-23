@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Icon Swap · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx"><span class="a">Send</span><span class="b">&#10148;</span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:#0a84ff;overflow:hidden;width:130px;height:52px;padding:0}.fx span{position:absolute;inset:0;display:grid;place-items:center;transition:transform .4s cubic-bezier(.7,0,.2,1)}.fx .b{transform:translateX(-100%);font-size:20px}.fx:hover .a,.fx.demo .a{transform:translateX(100%)}.fx:hover .b,.fx.demo .b{transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

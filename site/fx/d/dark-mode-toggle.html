@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sun Moon Toggle · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx sm" id="b"><i></i></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.sm{width:64px;height:64px;padding:0;border-radius:50%;background:#1c1c1e}.sm i{position:absolute;inset:18px;border-radius:50%;background:#ffd60a;box-shadow:0 0 0 4px #ffd60a33;transition:.5s cubic-bezier(.7,0,.2,1)}.sm i::after{content:'';position:absolute;width:100%;height:100%;border-radius:50%;background:#1c1c1e;top:-30%;right:-60%;transition:.5s cubic-bezier(.7,0,.2,1)}.sm.n i{background:#e5e5ea;box-shadow:none}.sm.n i::after{top:-15%;right:-25%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const b=document.getElementById('b');b.onclick=()=>b.classList.toggle('n');const it=setInterval(()=>b.classList.toggle('n'),1500);addEventListener('pointerdown',()=>clearInterval(it),{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

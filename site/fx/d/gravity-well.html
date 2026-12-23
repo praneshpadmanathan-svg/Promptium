@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gravity Well · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=700;
+function spawn(p){p.x=R()*w;p.y=R()*h;p.vx=(R()-.5)*d;p.vy=(R()-.5)*d;p.c='#fff';p.r=d;}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,w,h);
+ for(const p of P){const auto=m.x<0;const cx=auto?w/2:m.x,cy=auto?h/2:m.y,pull=(m.down||(auto&&Math.sin(T)>0))?1:-.15;const dx=cx-p.x,dy=cy-p.y,dd=Math.hypot(dx,dy)+20;p.vx+=dx/dd/dd*900*pull*d;p.vy+=dy/dd/dd*900*pull*d;p.vx*=.98;p.vy*=.98;p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;p.a=Math.min(1,Math.hypot(p.vx,p.vy)/(3*d)+.2);}
+ for(const p of P){x.fillStyle=p.c;x.globalAlpha=p.a??1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.globalAlpha=1;}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>

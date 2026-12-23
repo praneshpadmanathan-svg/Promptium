@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tile Wave · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div id="g"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0b0b0e}#g{position:fixed;inset:0;display:grid;justify-content:center;align-content:center}#g i{border-radius:22%;background:#16161b;animation:sh 5s ease-in-out infinite;animation-delay:calc(var(--k) * -.09s)}@keyframes sh{0%,100%{background:#16161b;transform:scale(.9)}50%{background:#2c3352;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const g=document.getElementById('g');function build(){g.innerHTML='';const t=Math.min(innerWidth,innerHeight)*.085,cs=Math.ceil(innerWidth/t)+1,rs=Math.ceil(innerHeight/t)+1;g.style.gridTemplateColumns=`repeat(${cs},${t*.84}px)`;g.style.gridAutoRows=t*.84+'px';g.style.gap=t*.16+'px';for(let r=0;r<rs;r++)for(let c=0;c<cs;c++){const i=document.createElement('i');i.style.setProperty('--k',r+c);g.appendChild(i)}}build();addEventListener('resize',build);
+</script>
+</body></html>

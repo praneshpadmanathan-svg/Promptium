@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Like Burst · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<button class="fx h">&#10084;</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.h{font-size:44px;padding:10px;background:none;color:#555;transition:color .2s}.h.on{color:#ff375f;animation:p .45s}.h.on::before{content:'';position:absolute;inset:-10px;border-radius:50%;background:radial-gradient(circle,#ff375f 2px,transparent 3px) 0 0/16px 16px;animation:b .5s forwards}@keyframes p{40%{transform:scale(1.35)}}@keyframes b{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const h=document.querySelector('.h');function tog(){h.classList.toggle('on')}h.onclick=tog;const it=setInterval(tog,1300);addEventListener('pointerdown',()=>clearInterval(it),{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

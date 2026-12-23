@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stat Counters · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<section class="pad"><h1>By the numbers</h1><p>Keep scrolling.</p></section><section class="stats" id="st"><div class="s"><b data-to="98" data-dec="0" data-suf="%">0</b><span>on-time deliveries</span></div><div class="s"><b data-to="12400" data-dec="0" data-suf="">0</b><span>orders packed</span></div><div class="s"><b data-to="4.9" data-dec="1" data-suf="">0</b><span>average rating</span></div></section><section class="pad"><p>Counts run again whenever the row returns.</p></section>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}body{background:#fff;color:#1d1d1f}.pad{min-height:80vh;display:grid;place-content:center;text-align:center}h1{margin:0;font-size:9vmin;letter-spacing:-.045em}.pad p{color:#86868b}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;padding:10vh 8vw}.s{text-align:center;opacity:0;transform:translateY(24px);transition:opacity .8s,transform .9s cubic-bezier(.22,1,.36,1)}.s:nth-child(2){transition-delay:.1s}.s:nth-child(3){transition-delay:.2s}.in .s{opacity:1;transform:none}.s b{display:block;font-size:10vmin;letter-spacing:-.05em;font-variant-numeric:tabular-nums;background:linear-gradient(#1d1d1f,#6e6e73);-webkit-background-clip:text;background-clip:text;color:transparent}.s span{color:#86868b;font-size:2.6vmin}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const st=document.getElementById('st'),B=[...st.querySelectorAll('b')];
+const fmt=(v,d)=>v.toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
+function run(b,delay){const to=+b.dataset.to,d=+b.dataset.dec,suf=b.dataset.suf;cancelAnimationFrame(b._r);const t0=performance.now()+delay;
+ (function s(t){const k=Math.max(0,Math.min(1,(t-t0)/1600)),e=k===1?1:1-Math.pow(2,-10*k);b.textContent=fmt(to*e,d)+suf;if(k<1)b._r=requestAnimationFrame(s)})(performance.now())}
+new IntersectionObserver(([e])=>{st.classList.toggle('in',e.isIntersecting);B.forEach((b,i)=>{if(RM)b.textContent=fmt(+b.dataset.to,+b.dataset.dec)+b.dataset.suf;else if(e.isIntersecting)run(b,i*100);else{cancelAnimationFrame(b._r);b.textContent='0'}})},{threshold:.5}).observe(st);let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();if(matchMedia('(prefers-reduced-motion: reduce)').matches)au=false;
+</script>
+</body></html>

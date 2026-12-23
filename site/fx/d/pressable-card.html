@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pressable Card · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<a class="cd" href="#"><div class="im"></div><div class="bd"><h4>Weekend sketchbook</h4><p>12 min read</p></div></a>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.cd{display:block;width:min(78vw,280px);border-radius:20px;background:#fff;color:#1d1d1f;text-decoration:none;overflow:hidden;box-shadow:0 1px 2px #0000000f,0 6px 20px #00000012;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s cubic-bezier(.2,.8,.2,1)}
+.cd .im{height:min(150px,34vh);background:linear-gradient(135deg,#64d2ff,#5e5ce6);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.cd .bd{position:relative;background:#fff;padding:16px 18px 18px}.cd h4{margin:0;font-size:17px}.cd p{margin:4px 0 0;color:#86868b;font-size:14px}
+.cd:hover,.cd.hv{transform:translateY(-4px);box-shadow:0 2px 4px #0000000f,0 18px 40px #0000001f}.cd:hover .im,.cd.hv .im{transform:scale(1.05)}
+.cd:active,.cd.pr{transform:scale(.97);box-shadow:0 1px 2px #0000000f,0 4px 12px #00000012;transition-duration:.15s}
+.cd:focus-visible{outline:2px solid #0071e3;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const c=document.querySelector('.cd');let auto=true;addEventListener('pointermove',()=>{auto=false;c.classList.remove('hv','pr')},{once:true});c.addEventListener('click',e=>e.preventDefault());
+const seq=[['hv',900],['hv pr',220],['hv',700],['',900]];let k=0;(function step(){if(!auto)return;const [s,ms]=seq[k++%seq.length];c.className='cd '+s;setTimeout(step,ms)})();
+</script>
+</body></html>

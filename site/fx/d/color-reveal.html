@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ink Reveal · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="sc g"></div><div class="sc c" id="c"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#000}.sc{position:fixed;inset:0;background:radial-gradient(circle at 30% 35%,#ff9f0a,transparent 30%),radial-gradient(circle at 70% 60%,#5e5ce6,transparent 35%),radial-gradient(circle at 50% 85%,#30d158,transparent 30%),linear-gradient(135deg,#ff375f,#0a84ff)}.g{filter:grayscale(1) brightness(.6)}.c{-webkit-mask:radial-gradient(circle 18vmin at var(--x,50%) var(--y,50%),#000 60%,transparent 100%);mask:radial-gradient(circle 18vmin at var(--x,50%) var(--y,50%),#000 60%,transparent 100%)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c');let auto=true;function at(px,py){c.style.setProperty('--x',px+'px');c.style.setProperty('--y',py+'px')}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.sin(t/900)*innerWidth*.3,innerHeight/2+Math.cos(t/1300)*innerHeight*.3);requestAnimationFrame(l)}})(0);
+</script>
+</body></html>

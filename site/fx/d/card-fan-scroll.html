@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scroll Card Fan · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="w" id="w"><div class="pin"><h2 id="cap">Spread the deck</h2><div class="deck" id="dk"><div class="card" style="--i:-2;--h:200"><span>01</span></div><div class="card" style="--i:-1;--h:232"><span>02</span></div><div class="card" style="--i:0;--h:264"><span>03</span></div><div class="card" style="--i:1;--h:296"><span>04</span></div><div class="card" style="--i:2;--h:328"><span>05</span></div></div></div></div><section class="end"><p>Five cards, one gesture.</p></section>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}.w{height:300vh}.pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;align-content:center;gap:6vh;background:#101014;color:#f5f5f7;overflow:hidden}.pin h2{margin:0;font-size:6vmin;letter-spacing:-.04em}.deck{position:relative;width:min(22vw,34vh);aspect-ratio:3/4}.card{position:absolute;inset:0;border-radius:18px;background:linear-gradient(160deg,hsl(var(--h),80%,64%),hsl(calc(var(--h) + 40),70%,40%));box-shadow:0 20px 50px #0009,inset 0 0 0 1px #ffffff26;transform-origin:50% 130%;display:flex;align-items:flex-end;padding:14px;box-sizing:border-box;color:#fff;font-weight:700}.end{min-height:60vh;display:grid;place-items:center;background:#101014;color:#86868b}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const w=document.getElementById('w'),C=[...document.querySelectorAll('.card')],cap=document.getElementById('cap');function u(){const k=cl((scrollY-w.offsetTop)/(w.offsetHeight-innerHeight)),e=1-Math.pow(1-k,3);C.forEach(c=>{const i=+c.style.getPropertyValue('--i');c.style.transform=`translateX(${(i*e*innerWidth*.05).toFixed(1)}px) rotate(${(i*e*14).toFixed(2)}deg)`});cap.style.opacity=1-cl(k*3)*.6}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();if(matchMedia('(prefers-reduced-motion: reduce)').matches)au=false;
+</script>
+</body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parallax Depth · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="sc"><svg class="ly" style="--k:0" viewBox="0 0 1000 400" preserveAspectRatio="none"><path fill="#3b2a5c" d="M0 300 L120 170 L300 260 L480 120 L650 240 L820 150 L1000 260 V400 H0Z"/></svg><svg class="ly" style="--k:1" viewBox="0 0 1000 400" preserveAspectRatio="none"><path fill="#5b3c7a" d="M0 260 L160 145 L300 230 L500 100 L650 210 L790 125 L1000 225 V400 H0Z"/></svg><svg class="ly" style="--k:2" viewBox="0 0 1000 400" preserveAspectRatio="none"><path fill="#8a4f8a" d="M0 220 L200 120 L300 200 L520 80 L650 180 L760 100 L1000 190 V400 H0Z"/></svg><svg class="ly" style="--k:3" viewBox="0 0 1000 400" preserveAspectRatio="none"><path fill="#c46a8a" d="M0 180 L240 95 L300 170 L540 60 L650 150 L730 75 L1000 155 V400 H0Z"/></svg></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:linear-gradient(#ffb38a,#ff7a8a)}.ly{position:fixed;left:-10%;width:120%;bottom:-5%;height:70%;transition:transform .2s}.ly[style*='--k:1']{height:55%}.ly[style*='--k:2']{height:40%}.ly[style*='--k:3']{height:28%}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const L=[...document.querySelectorAll('.ly')].reverse();let auto=true;function mv(px,py){L.forEach((l,i)=>{const k=(i+1)*14;l.style.transform=`translate(${-px*k}px,${-py*k*.4}px)`})}addEventListener('pointermove',e=>{auto=false;mv(e.clientX/innerWidth-.5,e.clientY/innerHeight-.5)});(function l(t){if(auto){mv(Math.sin(t/1500)*.5,Math.cos(t/2000)*.5);requestAnimationFrame(l)}})(0);
+</script>
+</body></html>

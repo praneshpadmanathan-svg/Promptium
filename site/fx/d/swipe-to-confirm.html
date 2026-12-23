@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swipe to Confirm · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="fx sl" id="t"><span>swipe to confirm</span><i id="k">&rarr;</i></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.sl{width:min(80vw,300px);height:60px;padding:0;background:#1c1c1e;overflow:hidden}.sl span{position:absolute;inset:0;display:grid;place-items:center;font-weight:500;color:transparent;background:linear-gradient(90deg,#555 40%,#fff 50%,#555 60%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;animation:sh 2.5s linear infinite}.sl i{position:absolute;left:4px;top:4px;width:52px;height:52px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-style:normal;font-size:20px;cursor:grab;touch-action:none}@keyframes sh{from{background-position:100% 0}to{background-position:-100% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const t=document.getElementById('t'),k=document.getElementById('k');let dr=false,sx=0,x=0,auto=true;const max=()=>t.offsetWidth-60;function set(v){x=Math.max(0,Math.min(max(),v));k.style.transform=`translateX(${x}px)`}k.onpointerdown=e=>{auto=false;dr=true;sx=e.clientX-x;k.setPointerCapture(e.pointerId)};k.onpointermove=e=>{if(dr)set(e.clientX-sx)};k.onpointerup=()=>{dr=false;k.style.transition='transform .3s';set(x>max()*.9?max():0);setTimeout(()=>k.style.transition='',300)};(function l(t0){if(auto){set((Math.sin(t0/700)*.5+.5)*max());requestAnimationFrame(l)}})(0);</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

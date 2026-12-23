@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Falling Leaves · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#f6efe6}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=40;
+function spawn(p){p.x=R()*w;p.y=p.init?-30:R()*h;p.s=(8+R()*10)*d;p.rot=R()*6;p.ph=R()*6;p.c=['#d9480f','#f08c00','#c92a2a','#e67700'][R()*4|0];}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.clearRect(0,0,w,h);
+ for(const p of P){p.y+=(1+Math.sin(T+p.ph)*.5)*d;p.x+=Math.sin(T*1.2+p.ph)*1.2*d;p.rot+=.02;if(p.y>h+30)spawn(p);}
+ for(const p of P){x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.scale(1,Math.sin(T*2+p.ph));x.fillStyle=p.c;x.beginPath();x.ellipse(0,0,p.s,p.s*.45,0,0,7);x.fill();x.restore();}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>

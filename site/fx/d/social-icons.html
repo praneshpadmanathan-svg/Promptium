@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Icon Hover Row · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="si"><a class="fx" style="--c:#0a84ff">&#9993;</a><a class="fx" style="--c:#ff375f">&#9829;</a><a class="fx" style="--c:#30d158">&#9742;</a><a class="fx" style="--c:#ff9f0a">&#9733;</a><a class="fx" style="--c:#bf5af2">&#9835;</a></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.si{display:flex;gap:14px}.si .fx{width:52px;height:52px;padding:0;display:grid;place-items:center;font-size:15px;color:#f5f5f7;background:#2c2c2e;transition:transform .3s cubic-bezier(.3,1.4,.5,1),background .3s;cursor:pointer}.si .fx:hover,.si .fx.demo{background:var(--c);transform:translateY(-6px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const as=[...document.querySelectorAll('.si .fx')];let k=0;const it=setInterval(()=>{as.forEach(a=>a.classList.remove('demo'));as[k=(k+1)%5].classList.add('demo')},500);addEventListener('pointermove',()=>{clearInterval(it);as.forEach(a=>a.classList.remove('demo'))},{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

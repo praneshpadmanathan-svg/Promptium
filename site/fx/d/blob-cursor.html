@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blob Follower · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<i class="blob"></i><h1>Follow</h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0b0b10;display:grid;place-items:center;color:#fff;font:700 14vmin -apple-system,system-ui,sans-serif;letter-spacing:-.05em}.blob{position:fixed;left:0;top:0;width:40vmin;height:40vmin;margin:-20vmin;border-radius:50%;background:linear-gradient(#ff375f,#5e5ce6);filter:blur(50px);opacity:.75;animation:sp 6s linear infinite;pointer-events:none}h1{margin:0;position:relative;mix-blend-mode:difference}@keyframes sp{to{rotate:1turn}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const b=document.querySelector('.blob');let tx=innerWidth/2,ty=innerHeight/2,cx=tx,cy=ty,auto=true;addEventListener('pointermove',e=>{auto=false;tx=e.clientX;ty=e.clientY});(function l(t){if(auto){tx=innerWidth/2+Math.cos(t/1200)*innerWidth*.3;ty=innerHeight/2+Math.sin(t/900)*innerHeight*.3}cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;b.style.translate=`${cx}px ${cy}px`;requestAnimationFrame(l)})(0);
+</script>
+</body></html>

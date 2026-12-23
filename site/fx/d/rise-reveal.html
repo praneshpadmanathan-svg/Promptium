@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rise Reveal · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<h1 id="t">Light. Years ahead.</h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,sans-serif}
+body{background:#fff;color:#1d1d1f}h1{font-size:11vmin;letter-spacing:-.05em;margin:0;font-weight:700;text-align:center}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>span{display:inline-block;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes up{to{transform:none}}
+</style>
+<script>
+const el=document.getElementById('t'),txt=el.textContent;
+function play(){el.innerHTML=txt.split(' ').map((w,i)=>`<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ')}
+play();setInterval(play,3500);
+</script>
+</body></html>

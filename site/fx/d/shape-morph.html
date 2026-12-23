@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shape Morph · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#07070a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;onsize()}addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let P=[];const N=700;onsize=()=>{P=Array.from({length:N},(_,i)=>({x:R()*w,y:R()*h,vx:0,vy:0,u:i/N}))};
+function poly(v,u){const q=u*v.length,e=Math.floor(q)%v.length,f=q-Math.floor(q),a=v[e],b=v[(e+1)%v.length];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}
+const STAR=Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,r=i%2?.45:1;return[Math.cos(a)*r,Math.sin(a)*r]});
+const TRI=[[0,-1],[.95,.7],[-.95,.7]],SQ=[[-.85,-.85],[.85,-.85],[.85,.85],[-.85,.85]];
+function target(k,u){const a=u*6.283;if(k===0)return[Math.cos(a),Math.sin(a)];if(k===1)return poly(TRI,u);if(k===2)return poly(SQ,u);if(k===3)return poly(STAR,u);const dn=1+Math.sin(a)**2;return[Math.cos(a)*1.3/dn,Math.sin(a)*Math.cos(a)*1.3/dn]}
+function frame(){x.fillStyle='rgba(7,7,10,.3)';x.fillRect(0,0,w,h);const k=Math.floor(T/3.5)%5,s=Math.min(w,h)*.32;x.fillStyle='#e8ecff';
+ for(const p of P){const t=target(k,p.u),tx=w/2+t[0]*s,ty=h/2+t[1]*s;p.vx+=(tx-p.x)*.02;p.vy+=(ty-p.y)*.02;p.vx*=.86;p.vy*=.86;p.x+=p.vx;p.y+=p.vy;x.fillRect(p.x,p.y,1.6*d,1.6*d)}}
+size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

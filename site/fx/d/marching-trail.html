@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marching Dots Trail · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0b0d}canvas{display:block;width:100vw;height:100vh;touch-action:none}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=innerWidth,H=innerHeight,mx=W/2,my=H/2,auto=true,down=false;
+function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);if(typeof onSize==='function')onSize()}
+addEventListener('pointermove',e=>{auto=false;mx=e.clientX;my=e.clientY});addEventListener('pointerdown',e=>{down=true;mx=e.clientX;my=e.clientY});addEventListener('pointerup',()=>down=false);
+function pt(t){if(!auto)return;const s=RM?.25:1;mx=W/2+Math.sin(t*.0011*s)*W*.32+Math.sin(t*.0029*s)*W*.05;my=H/2+Math.sin(t*.0017*s+1)*H*.28}
+const MAX=160,SP=12;let P=[];
+function frame(t){const l=P[P.length-1];if(!l||Math.hypot(mx-l.x,my-l.y)>2)P.push({x:mx,y:my});if(P.length>MAX)P.shift();
+ x.clearRect(0,0,W,H);let tot=0;for(let i=P.length-1;i>0;i--)tot+=Math.hypot(P[i].x-P[i-1].x,P[i].y-P[i-1].y);
+ let off=(t*.04)%SP,dist=0,next=off;for(let i=P.length-1;i>0;i--){const a=P[i],b=P[i-1],seg=Math.hypot(a.x-b.x,a.y-b.y);
+  while(next<=dist+seg){const k=(next-dist)/(seg||1),px=a.x+(b.x-a.x)*k,py=a.y+(b.y-a.y)*k,f=1-next/(tot||1);x.fillStyle=`rgba(100,210,255,${f})`;x.beginPath();x.arc(px,py,1+f*2,0,7);x.fill();next+=SP}dist+=seg}
+ x.strokeStyle='#64d2ff';x.lineWidth=1.5;x.beginPath();x.arc(mx,my,8,0,7);x.stroke()}
+addEventListener('resize',size);size();(function L(t){pt(t);frame(t);requestAnimationFrame(L)})(0);
+</script>
+</body></html>

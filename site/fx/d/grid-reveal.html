@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grid Reveal · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="g"></div><div class="g hi"></div><div class="glow"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0a0a0c}.g{position:fixed;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:44px 44px}.hi{background-image:linear-gradient(#8fb4ffcc 1px,transparent 1px),linear-gradient(90deg,#8fb4ffcc 1px,transparent 1px);-webkit-mask:radial-gradient(circle 22vmin at var(--x,50%) var(--y,50%),#000,transparent);mask:radial-gradient(circle 22vmin at var(--x,50%) var(--y,50%),#000,transparent)}.glow{position:fixed;inset:0;background:radial-gradient(circle 30vmin at var(--x,50%) var(--y,50%),#5a7dff22,transparent)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+let auto=true;function at(px,py){document.body.style.setProperty('--x',px+'px');document.body.style.setProperty('--y',py+'px')}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.sin(t/1500)*innerWidth*.32,innerHeight/2+Math.sin(t/1100)*innerHeight*.28);requestAnimationFrame(l)}})(0);
+</script>
+</body></html>

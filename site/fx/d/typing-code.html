@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Typing Code · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<pre id="c"></pre>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0d1117;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+pre{font:2.6vmin/1.6 ui-monospace,Menlo,monospace;margin:0 6vw;color:#c9d1d9;white-space:pre}.k{color:#ff7b72}.s{color:#a5d6ff}.f{color:#d2a8ff}.cur{display:inline-block;width:.55em;height:1.1em;vertical-align:-.15em;background:#58a6ff;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const C=[['k','const '],['','fx = '],['f','animate'],['','({\n  '],['','duration: '],['s','600'],['',',\n  '],['','easing: '],['s',"'ease-out'"],['','\n});']],el=document.getElementById('c');async function run(){el.innerHTML='';for(const[c,s]of C){const sp=document.createElement('span');if(c)sp.className=c;el.appendChild(sp);for(const ch of s){sp.textContent+=ch;await new Promise(r=>setTimeout(r,45))}}el.insertAdjacentHTML('beforeend','<i class=cur></i>');await new Promise(r=>setTimeout(r,2000));run()}run()</script>
+</body></html>

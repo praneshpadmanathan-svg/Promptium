@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spotlight Cards · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="g"><div class="fx card"></div><div class="fx card"></div><div class="fx card"></div><div class="fx card"></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.g{display:grid;grid-template-columns:repeat(2,min(36vw,180px));gap:12px}.card{height:min(26vh,120px);border-radius:16px;padding:0;background:radial-gradient(260px circle at var(--x,-100px) var(--y,-100px),#ffffff20,transparent 40%),#151518;box-shadow:inset 0 0 0 1px #ffffff14}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const g=document.querySelector('.g');let auto=true;function at(x,y){document.querySelectorAll('.card').forEach(c=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',x-r.left+'px');c.style.setProperty('--y',y-r.top+'px')})}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.cos(t/900)*innerWidth*.3,innerHeight/2+Math.sin(t/700)*innerHeight*.3);requestAnimationFrame(l)}})(0);</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
+</body></html>

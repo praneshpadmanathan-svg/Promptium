@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flow Field · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0d0d10}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=900;
+function spawn(p){p.x=R()*w;p.y=R()*h;p.px=p.x;p.py=p.y;p.life=R()*200;p.c=`hsla(${200+R()*60},80%,65%,.35)`;}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.fillStyle='rgba(13,13,16,.04)';x.fillRect(0,0,w,h);
+ for(const p of P){p.px=p.x;p.py=p.y;const a=(Math.sin(p.x*.003/d+T*.2)+Math.cos(p.y*.004/d-T*.15))*Math.PI;p.x+=Math.cos(a)*1.4*d;p.y+=Math.sin(a)*1.4*d;if(--p.life<0||p.x<0||p.x>w||p.y<0||p.y>h){spawn(p);p.life=200;p.px=p.x;p.py=p.y}}
+ for(const p of P){x.strokeStyle=p.c;x.lineWidth=d;x.beginPath();x.moveTo(p.px,p.py);x.lineTo(p.x,p.y);x.stroke();}
+ requestAnimationFrame(loop)})(0);
+</script>
+</body></html>
