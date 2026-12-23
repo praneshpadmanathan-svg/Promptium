@@ -5,7 +5,7 @@ from fx1 import FX
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", "site")
 SITE = "Promptium"
-ORIGIN = os.environ.get("ORIGIN", "https://promptium.dev")  # replaced at deploy time
+ORIGIN = os.environ.get("ORIGIN", "https://promptium-jet.vercel.app")  # replaced at deploy time
 
 seen = set()
 for f in FX:
