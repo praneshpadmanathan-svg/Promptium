@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waterfall Bridge Chart · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<div class="cc"><header><h2>Recurring revenue bridge</h2><span>$k, sample data</span></header><div class="wf"><svg id="sv" viewBox="0 0 640 280" role="img" aria-labelledby="wsum"><title id="wsum"></title><g id="g"></g></svg></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+*,*::before,*::after{box-sizing:border-box}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--ring,#8ab4ff);outline-offset:3px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}body{background:#0b0d14;color:#eef0f6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased;margin:0}body{display:grid;place-items:center}.cc{width:min(94vw,680px);padding:22px;border-radius:22px;background:#11141d;box-shadow:inset 0 0 0 1px #ffffff0f,0 40px 80px -40px #000}.cc header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}.cc h2{margin:0;font-size:17px}.cc header span{font-size:12px;color:#8d95ad}.wf svg{width:100%;height:auto;overflow:visible}.wf text{font:11px -apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;fill:#8d95ad;text-anchor:middle}.wf .vl{font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#eef0f6}.wf .cn{stroke:#ffffff40;stroke-dasharray:3 3}.wf .ax{stroke:#ffffff14}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let LIVE=true;const _stop=[];
+function stopDemo(){if(!LIVE)return;LIVE=false;_stop.forEach(f=>f())}
+['pointerdown','pointermove','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,stopDemo,{once:true,passive:true,capture:true}));
+function demo(fn,ms){const id=setInterval(()=>{if(LIVE)fn()},ms);_stop.push(()=>clearInterval(id));return id}
+function later(fn,ms){const id=setTimeout(()=>{if(LIVE)fn()},ms);_stop.push(()=>clearTimeout(id));return id}
+const clamp=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,k)=>a+(b-a)*k,$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const ease=k=>1-Math.pow(1-k,3);function tween(dur,f){return new Promise(r=>{if(RM){f(1);r();return}const t0=performance.now();(function st(n){const k=Math.min(1,(n-t0)/dur);f(ease(k));k<1?requestAnimationFrame(st):r()})(t0);setTimeout(()=>{f(1);r()},dur+150)})}
+const WAT=[["Opening", 120, "t"], ["New sales", 64, "d"], ["Upgrades", 28, "d"], ["Refunds", -18, "d"], ["Churn", -36, "d"], ["Expansion", 22, "d"], ["Closing", 0, "t"]],g=$('#g');const W=640,H=280,PAD=30,BW=(W-PAD)/WAT.length;let D=WAT.map(w=>w.slice());
+async function run(){g.innerHTML=`<line class="ax" x1="${PAD}" x2="${W}" y1="${H-40}" y2="${H-40}"/>`;let acc=0;const steps=D.map(([n,v,t])=>{let a,b;if(t==='t'){if(n==='Closing')v=acc;a=0;b=v;acc=v}else{a=acc;b=acc+v;acc=b}return{n,v,t,a,b}});
+ const mx=Math.max(...steps.map(s=>Math.max(s.a,s.b)))*1.12,Y=v=>H-40-v/mx*(H-70);$('#wsum').textContent=steps.map(s=>s.n+' '+(s.t==='t'?s.b:(s.v>0?'+':'')+s.v)).join(', ');
+ for(let i=0;i<steps.length;i++){const s=steps[i],x=PAD+i*BW+BW*.18,w=BW*.64,col=s.t==='t'?'#7c9cff':s.v>=0?'#62e3b5':'#ff6b81';const top=Y(Math.max(s.a,s.b)),bot=Y(Math.min(s.a,s.b));
+  g.insertAdjacentHTML('beforeend',`<text x="${x+w/2}" y="${H-22}">${s.n}</text>`);const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',x);r.setAttribute('width',w);r.setAttribute('rx',4);r.setAttribute('fill',col);g.appendChild(r);
+  const lab=document.createElementNS('http://www.w3.org/2000/svg','text');lab.setAttribute('class','vl');lab.setAttribute('x',x+w/2);lab.setAttribute('y',top-8);lab.textContent=s.t==='t'?s.b:(s.v>0?'+':'')+s.v;lab.style.opacity=0;g.appendChild(lab);
+  const start=s.t==='t'?Y(0):Y(s.a);await tween(RM?0:340,k=>{const y0=lerp(start,top,k),y1=lerp(start,bot,k);r.setAttribute('y',Math.min(y0,y1));r.setAttribute('height',Math.max(.5,Math.abs(y1-y0)));lab.style.opacity=k});
+  if(i<steps.length-1)g.insertAdjacentHTML('beforeend',`<line class="cn" x1="${x+w}" x2="${x+BW}" y1="${Y(s.b)}" y2="${Y(s.b)}"/>`)}}
+run();demo(()=>{D=WAT.map(([n,v,t])=>[n,t==='t'?Math.round(v*(.85+Math.random()*.3)):Math.round(v*(.5+Math.random()))||5,t]);run()},4800);
+</script>
+</body></html>

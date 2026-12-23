@@ -364,7 +364,7 @@ function search1(raw){const qn=norm(raw);if(!qn)return FX;const ts=qn.split(' ')
  for(const f of FX){let sc=0,ok=true;for(const t of ts){const alts=[t];if(ALIAS[t])alts.push(ALIAS[t]);if(t.length>3&&t.endsWith('s'))alts.push(t.slice(0,-1));const v=Math.max(...alts.map(a=>tok(a,f)));if(!v){ok=false;break}sc+=v}
   if(ok){if(f._n===qn)sc+=40;else if(f._n.startsWith(qn))sc+=15;out.push([sc,f])}}
  return out.sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
-const HUE={'Backgrounds':'#5e5ce6,#64d2ff','Shaders':'#ff375f,#5e5ce6','Particles':'#64d2ff,#30d158','Cursor & Trails':'#ff9f0a,#ff375f','Text':'#1d1d1f,#86868b','Fonts':'#bf5af2,#ff375f','Buttons & Hover':'#0a84ff,#64d2ff','Loaders':'#30d158,#64d2ff','3D':'#ff9f0a,#bf5af2','Scroll':'#5e5ce6,#ff9f0a'};
+const HUE={'Backgrounds':'#5e5ce6,#64d2ff','Shaders':'#ff375f,#5e5ce6','Particles':'#64d2ff,#30d158','Cursor & Trails':'#ff9f0a,#ff375f','Text':'#1d1d1f,#86868b','Fonts':'#bf5af2,#ff375f','Buttons & Hover':'#0a84ff,#64d2ff','Loaders':'#30d158,#64d2ff','3D':'#ff9f0a,#bf5af2','Scroll':'#5e5ce6,#ff9f0a','Cards':'#d9b46a,#5e5ce6','Navigation & Menus':'#64d2ff,#bf5af2','Page Transitions':'#ff375f,#ff9f0a','Forms & Inputs':'#30d158,#0a84ff','Image & Media':'#ff9f0a,#64d2ff','Charts & Data':'#5e5ce6,#30d158'};
 function hl(name,raw){const ts=norm(raw).split(' ').filter(t=>t.length>0).sort((a,b)=>b.length-a.length);let out=esc(name);for(const t of ts){const re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i');if(re.test(name)){out=esc(name).replace(new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>');break}}return out}
 const BIG=new Set(['Buttons & Hover','Loaders','Fonts','Text']);
 function render(){

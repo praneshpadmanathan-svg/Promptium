@@ -348,7 +348,7 @@ const loadIn=(el,slug)=>{if(el.__l)return;el.__l=1;const i=document.createElemen
 const unload=el=>{if(!el.__l)return;el.__l=0;const i=el.querySelector('iframe');if(i)i.remove()};
 
 // ---- categories track ----
-const PICK={'Backgrounds':'mesh-gradient','Shaders':'liquid-shader','Particles':'galaxy','Cursor & Trails':'spotlight','Text':'scramble-text','Fonts':'shimmer-text','Buttons & Hover':'neon-button','Loaders':'orbits','3D':'tilting-tiles','Scroll':'dot-wave'};
+const PICK={'Backgrounds':'mesh-gradient','Shaders':'liquid-shader','Particles':'galaxy','Cursor & Trails':'spotlight','Text':'scramble-text','Fonts':'shimmer-text','Buttons & Hover':'neon-button','Loaders':'orbits','3D':'tilting-tiles','Scroll':'dot-wave','Cards':'card-holo-profile','Navigation & Menus':'nav-morph-mega-menu','Page Transitions':'pt-zoom-portal','Forms & Inputs':'form-password-strength','Image & Media':'media-ken-burns','Charts & Data':'chart-donut-draw'};
 const track=$('#track'),ccs=CATS.map((c,i)=>{const a=document.createElement('a');a.className='cc';a.href='library.html';a.style.setProperty('--g',`linear-gradient(135deg,${HUE[i%HUE.length]})`);a.innerHTML=`<div class="pvw"></div><div class="lab"><small>${CC[c]} effects</small><h3>${c.replace('&','&amp;')}</h3></div>`;a.__s=PICK[c]||'aurora';track.appendChild(a);return a});
 
 // ---- ai demo ----

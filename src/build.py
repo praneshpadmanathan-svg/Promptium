@@ -7,7 +7,7 @@ import fx16, fx17  # the Luxury collection: Premium
 _N2 = len(FX)
 PREMIUM = {f["slug"] for f in FX[_N:_N2]}
 import fx15  # lighting batch (free)
-import fx18, fx19  # tech and nature batches (free)
+import fx18, fx19, fx20  # tech, nature and new-category batches (free)
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
 import datetime
 PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "2027-01-23")  # Premium is free for everyone until this date (inclusive)
@@ -23,7 +23,7 @@ seen = set()
 for f in FX:
     assert f["slug"] not in seen, f["slug"]; seen.add(f["slug"])
 
-CATS = ["Backgrounds","Shaders","Particles","Cursor & Trails","Text","Fonts","Buttons & Hover","Loaders","3D","Scroll"]
+CATS = ["Backgrounds","Shaders","Particles","Cursor & Trails","Text","Fonts","Buttons & Hover","Cards","Navigation & Menus","Page Transitions","Forms & Inputs","Image & Media","Charts & Data","Loaders","3D","Scroll"]
 FX.sort(key=lambda f: CATS.index(f["cat"]))
 
 if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -91,7 +91,7 @@ for c in CATS:
         if f["cat"] == c:
             lines.append(f"- [{f['name']}]({ORIGIN}/fx/{f['slug']}.md): {f['summary']}" + (((" (Premium, free until " + PROMO_LABEL + ")") if PROMO else " (Premium)") if f['slug'] in PREMIUM else ""))
     lines.append("")
-open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines))
+open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n## Themes (whole prebuilt sites)\n\n" + "".join(f"- [{t['name']}]({ORIGIN}/themes/{t['slug']}.md): {t['summary']}\n" for t in json.load(open(os.path.join(os.path.dirname(__file__), "themes", "themes.json")))))
 open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in LOCKED))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
 urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
