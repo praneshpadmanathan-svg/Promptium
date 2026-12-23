@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glint Field · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0a10}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let P=[];function sp(p){p.x=R()*w;p.y=R()*h;p.t0=T+R()*4;p.dur=3+R()*3;p.s=(8+R()*22)*d;p.warm=R()<.7;p.a=R()*.8}
+onsize=()=>{P=Array.from({length:40},()=>{const p={};sp(p);p.t0-=R()*6;return p})};
+function frame(){const v=x.createRadialGradient(w/2,h/2,0,w/2,h/2,Math.max(w,h)*.7);v.addColorStop(0,'#16131d');v.addColorStop(1,'#060509');x.fillStyle=v;x.fillRect(0,0,w,h);
+ x.globalCompositeOperation='lighter';
+ for(const p of P){const u=(T-p.t0)/p.dur;if(u>1){sp(p);continue}if(u<0)continue;const k=Math.pow(Math.sin(u*Math.PI),2),s=p.s*k,col=p.warm?'255,236,200':'210,225,255',ca=Math.cos(p.a+u*.3),sa=Math.sin(p.a+u*.3);
+  for(const [dx,dy,f] of [[ca,sa,1],[-sa,ca,.7]]){const g=x.createLinearGradient(p.x-dx*s*f,p.y-dy*s*f,p.x+dx*s*f,p.y+dy*s*f);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(.5,`rgba(${col},${.9*k})`);g.addColorStop(1,`rgba(${col},0)`);
+   x.strokeStyle=g;x.lineWidth=1.2*d;x.beginPath();x.moveTo(p.x-dx*s*f,p.y-dy*s*f);x.lineTo(p.x+dx*s*f,p.y+dy*s*f);x.stroke()}
+  const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,s*.45+1);g.addColorStop(0,`rgba(${col},${.8*k})`);g.addColorStop(1,`rgba(${col},0)`);x.fillStyle=g;x.fillRect(p.x-s*.45-1,p.y-s*.45-1,s*.9+2,s*.9+2)}
+ x.globalCompositeOperation='source-over'}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

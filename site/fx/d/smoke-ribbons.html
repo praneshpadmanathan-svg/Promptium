@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smoke Ribbons · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#08080a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+onsize=()=>{x.fillStyle='#08080a';x.fillRect(0,0,w,h)};
+function frame(){x.globalCompositeOperation='source-over';x.fillStyle='rgba(8,8,10,.08)';x.fillRect(0,0,w,h);x.globalCompositeOperation='lighter';
+ for(let k=0;k<3;k++)for(let j=0;j<10;j++){const o=j/10;x.beginPath();
+  for(let i=0;i<=60;i++){const u=i/60,X=u*w,Y=h*(.5+(k-1)*.18)+Math.sin(u*3+T*.15+k*2+o*.6)*h*.12+Math.sin(u*7-T*.22+k+o*1.4)*h*.04+(o-.5)*h*.05*Math.sin(u*4+T*.3+k);i?x.lineTo(X,Y):x.moveTo(X,Y)}
+  x.strokeStyle=k==1?'rgba(225,205,170,.025)':'rgba(190,200,220,.025)';x.lineWidth=(6+o*20)*d;x.stroke()}
+ x.globalCompositeOperation='source-over'}
+function still(){for(let i=0;i<90;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

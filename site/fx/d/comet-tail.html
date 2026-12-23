@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comet Tail · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#03040a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let P=[],bgc;const sun=[-.25,.2];
+onsize=()=>{bgc=document.createElement('canvas');bgc.width=w;bgc.height=h;const b=bgc.getContext('2d');b.fillStyle='#03040a';b.fillRect(0,0,w,h);for(let i=0;i<w*h/(1800*d*d);i++){b.fillStyle=`rgba(255,255,255,${R()*.6})`;b.fillRect(R()*w,R()*h,R()<.9?d:2*d,d)}P=[]};
+function frame(){x.drawImage(bgc,0,0);const u=(T*.012)%1.3-.15,cx=w*(.15+u*.8),cy=h*(.75-Math.sin(u*2.4)*.35),sx=sun[0]*w,sy=sun[1]*h;let ax=cx-sx,ay=cy-sy;const al=Math.hypot(ax,ay);ax/=al;ay/=al;
+ for(let i=0;i<12;i++){const sp=(.6+R()*1.6)*d,j=(R()-.5)*.5;P.push({x:cx,y:cy,vx:(ax+j*-ay)*sp,vy:(ay+j*ax)*sp,l:1,ion:R()<.25})}
+ x.globalCompositeOperation='lighter';
+ for(const p of P){if(p.ion){p.x+=ax*3*d;p.y+=ay*3*d;p.l-=.02}else{p.x+=p.vx;p.y+=p.vy;p.vx+=-ay*.01*d;p.vy+=ax*.01*d;p.l-=.008}
+  x.fillStyle=p.ion?`rgba(120,170,255,${.35*p.l})`:`rgba(255,215,160,${.3*p.l})`;x.beginPath();x.arc(p.x,p.y,(p.ion?1:1.4+(1-p.l)*2.5)*d,0,7);x.fill()}
+ P=P.filter(p=>p.l>0);
+ const g=x.createRadialGradient(cx,cy,0,cx,cy,22*d);g.addColorStop(0,'rgba(255,255,245,1)');g.addColorStop(.25,'rgba(255,230,190,.5)');g.addColorStop(1,'rgba(255,200,150,0)');x.fillStyle=g;x.fillRect(cx-22*d,cy-22*d,44*d,44*d);
+ x.globalCompositeOperation='source-over'}
+function still(){for(let i=0;i<150;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

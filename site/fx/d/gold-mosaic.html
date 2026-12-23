@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Mosaic · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#1a140c}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let G=[],cs=0,cols=0,rows=0;onsize=()=>{cs=Math.max(14,Math.min(w,h)/40)|0;cols=Math.ceil(w/cs)+1;rows=Math.ceil(h/cs)+1;G=Array.from({length:cols*rows},()=>({nx:(R()-.5)*.6,ny:(R()-.5)*.6,t:R()}))};
+function frame(){x.fillStyle='#1a140c';x.fillRect(0,0,w,h);const lx=w*(.5+.4*Math.sin(T*.13)),ly=h*(.45+.35*Math.sin(T*.09+1)),R2=Math.max(w,h)*.5,gap=Math.max(1,d);
+ for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const q=G[j*cols+i],px=i*cs,py=j*cs,dx=(lx-px)/R2,dy=(ly-py)/R2,dd=dx*dx+dy*dy;
+  const sp=Math.max(0,1-((dx*.6-q.nx)**2+(dy*.6-q.ny)**2)*6),b=.25+.55*Math.exp(-dd*1.5)+sp*sp*.6;
+  x.fillStyle=`hsl(${40+q.t*8},${60+q.t*15}%,${Math.min(18+b*55,92)}%)`;x.fillRect(px+gap,py+gap,cs-2*gap,cs-2*gap)}}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

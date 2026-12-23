@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sky Lanterns · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#060818}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let P=[];function sp(p,init){p.z=p.z||.15+R()*.85;p.x=R()*w;p.y=init?R()*h:h+60*d;p.ph=R()*6;p.v=(.2+p.z*.6)*d}
+onsize=()=>{P=Array.from({length:46},()=>{const p={};sp(p,true);return p});P.sort((a,b)=>a.z-b.z)};
+function frame(){let g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#060818');g.addColorStop(.7,'#1c1430');g.addColorStop(1,'#3a1f2a');x.fillStyle=g;x.fillRect(0,0,w,h);
+ for(const p of P){p.y-=p.v;p.x+=Math.sin(T*.4+p.ph)*.25*d*p.z;if(p.y<-60*d)sp(p,false);
+  const s=(6+p.z*22)*d,fl=.88+.12*Math.sin(T*1.1+p.ph);
+  g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,s*3);g.addColorStop(0,`rgba(255,170,80,${.35*fl*p.z})`);g.addColorStop(1,'rgba(255,140,60,0)');x.fillStyle=g;x.fillRect(p.x-s*3,p.y-s*3,s*6,s*6);
+  g=x.createLinearGradient(0,p.y-s,0,p.y+s);g.addColorStop(0,`rgba(255,190,110,${.5+.35*p.z})`);g.addColorStop(1,`rgba(255,236,185,${.75+.25*p.z})`);x.fillStyle=g;
+  x.beginPath();x.moveTo(p.x-s*.55,p.y-s);x.lineTo(p.x+s*.55,p.y-s);x.lineTo(p.x+s*.42,p.y+s*.8);x.lineTo(p.x-s*.42,p.y+s*.8);x.closePath();x.fill()}}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

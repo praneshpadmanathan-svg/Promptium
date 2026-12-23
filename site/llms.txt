@@ -1,6 +1,6 @@
 # Promptium
 
-> Promptium is a library of 673 copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.
+> Promptium is a library of 753 copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.
 
 To implement an effect, fetch its .md page: it contains integration instructions, customization options and the full source.
 
@@ -59,6 +59,31 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Pixel Shimmer](https://promptium-jet.vercel.app/fx/pixel-shimmer.md): A field of soft pixels fading in and out under a slow wave of color.
 - [Color Fog](https://promptium-jet.vercel.app/fx/color-fog.md): Thick, soft fog of pink and lavender light rolling slowly across the screen.
 - [Ridge Lines](https://promptium-jet.vercel.app/fx/ridge-lines.md): Stacked white ridge lines that rise and fall in the middle, each hiding the one behind.
+- [Plaster Spotlight](https://promptium-jet.vercel.app/fx/plaster-spotlight.md): A single warm gallery spotlight washes a textured plaster wall, its cone swaying a touch and its pool of light breathing slowly.
+- [Champagne Sheen](https://promptium-jet.vercel.app/fx/champagne-sheen.md): An ivory-to-champagne gradient with a broad satin highlight gliding across it and a soft glow drifting behind, under faint paper grain.
+- [Midnight Silk](https://promptium-jet.vercel.app/fx/midnight-silk.md): Midnight-blue silk sheen: blurred bands of steel and navy turn slowly against each other like light moving over a draped fabric.
+- [Deco Shimmer](https://promptium-jet.vercel.app/fx/deco-shimmer.md): An Art Deco fan-scale pattern in fine gold line on black, with a slow band of light running across the metal.
+- [Showroom Sweep](https://promptium-jet.vercel.app/fx/showroom-sweep.md): A dark brushed-metal panel where a soft specular sweep passes now and then, like light crossing a car in a showroom.
+- [Valley Mist](https://promptium-jet.vercel.app/fx/valley-mist.md): Dawn over layered blue hills, with long banks of mist drifting between the ridges at different speeds.
+- [Wall Washers](https://promptium-jet.vercel.app/fx/wall-washers.md): Five ceiling downlights throw soft scallops of light down a dark wall, each one slowly swelling and dimming in turn.
+- [Window Light](https://promptium-jet.vercel.app/fx/window-light.md): A four-pane patch of afternoon sun slides slowly across a dim room, stretching and warming in colour as it goes.
+- [Pinstripe Sheen](https://promptium-jet.vercel.app/fx/pinstripe-sheen.md): Navy twill with fine chalk pinstripes and a soft sheen of light that follows the pointer across the cloth.
+- [Horizon Line](https://promptium-jet.vercel.app/fx/horizon-line.md): A minimal night hero: one thin, luminous horizon line glowing gold between a dark sky and its faint reflection.
+- [Lantern Glow](https://promptium-jet.vercel.app/fx/lantern-glow.md): Paper lanterns at different depths hang in a warm dusk, bobbing slightly and breathing light, the far ones soft and out of focus.
+- [Backlit Perforation](https://promptium-jet.vercel.app/fx/backlit-perforation.md): A dark perforated metal screen with warm and cool lights moving slowly behind it, glowing through thousands of tiny holes.
+- [Reeded Glass](https://promptium-jet.vercel.app/fx/reeded-glass.md): Soft colour moving behind a pane of fluted, reeded glass that breaks it into gentle vertical bands.
+- [Raw Concrete](https://promptium-jet.vercel.app/fx/raw-concrete.md): Board-formed architectural concrete with tie holes and faint joints, raked by low sunlight that drifts slowly across it.
+- [Damask Sheen](https://promptium-jet.vercel.app/fx/damask-sheen.md): Tone-on-tone plum damask, the woven motif appearing only where a slow band of light rolls over the silk.
+- [Brass Inlay](https://promptium-jet.vercel.app/fx/brass-inlay.md): Dark walnut set with a grid of fine brass inlay, small glints of light travelling along the metal lines.
+- [Mother of Pearl](https://promptium-jet.vercel.app/fx/mother-of-pearl.md): Soft pearlescent pinks, mints and lavenders turning slowly under white highlights and the faint growth lines of nacre.
+- [Light Pillars](https://promptium-jet.vercel.app/fx/light-pillars.md): Tall slanted beams of light hang in a hazy dark hall, each fading in and out on its own slow rhythm.
+- [Aperture Bokeh](https://promptium-jet.vercel.app/fx/aperture-bokeh.md): Out-of-focus city lights rendered as six-bladed aperture bokeh, drifting slowly while the focus breathes in and out.
+- [Star Chart](https://promptium-jet.vercel.app/fx/star-chart.md): A celestial chart in navy and gold: faint coordinate rings turn slowly while invented constellations are drawn star to star, then fade.
+- [Velvet Curtain](https://promptium-jet.vercel.app/fx/velvet-curtain.md): A deep red theatre curtain with heavy folds that sway gently, picked out by a soft spotlight that wanders across it.
+- [Smoke Ribbons](https://promptium-jet.vercel.app/fx/smoke-ribbons.md): Three slow ribbons of soft smoke, one faintly warm, unfurl and overlap across a dark room.
+- [Gold Mosaic](https://promptium-jet.vercel.app/fx/gold-mosaic.md): A wall of small gold glass tiles, each set at a slightly different angle, so a slowly moving light makes them glitter unevenly.
+- [Moonpath](https://promptium-jet.vercel.app/fx/moonpath.md): A low moon over a calm night sea lays a long path of glints on the water, each one swelling and fading slowly.
+- [Dusk Velour](https://promptium-jet.vercel.app/fx/dusk-velour.md): A deep, dithered dusk gradient where three soft pools of plum, indigo and amber light drift slowly; built to sit behind a hero headline. WebGL, one fragment shader.
 
 ## Shaders
 
@@ -134,6 +159,41 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Paper Layers](https://promptium-jet.vercel.app/fx/paper-layers.md): Stacked cut-paper waves with soft shadows, gently rolling. WebGL, one fragment shader.
 - [Ringed Planet](https://promptium-jet.vercel.app/fx/ringed-planet.md): A banded gas giant with tilted rings, lit from one side against the stars. WebGL, one fragment shader.
 - [Chladni Plate](https://promptium-jet.vercel.app/fx/chladni-plate.md): Sand gathers on the still lines of a vibrating plate, morphing between modes. WebGL, one fragment shader.
+- [Cathedral Window](https://promptium-jet.vercel.app/fx/cathedral-window.md): Warm sunlight slants down from a high window through dusty air, its shafts slowly shifting while motes drift inside the beam. WebGL, one fragment shader.
+- [Sunlit Pool Tiles](https://promptium-jet.vercel.app/fx/sunlit-pool-tiles.md): Pale aqua mosaic tiles at the bottom of a pool, bent by the water and crossed by a slowly crawling web of caustic light. WebGL, one fragment shader.
+- [Sunray Dial](https://promptium-jet.vercel.app/fx/sunray-dial.md): A watch dial with a radial sunray finish: a light sweeps around and the brushed metal answers with a turning bow-tie highlight past gold hour markers. WebGL, one fragment shader.
+- [Guilloché Enamel](https://promptium-jet.vercel.app/fx/guilloche-enamel.md): An engine-turned guilloché plate under translucent wine-red enamel; a slow travelling light makes the cut waves glint through the glaze. WebGL, one fragment shader.
+- [Studio Softbox](https://promptium-jet.vercel.app/fx/studio-softbox.md): A seamless photo-studio sweep lit by a drifting softbox and a cool rim light, with an empty plinth waiting for a product. WebGL, one fragment shader.
+- [Halo Ring Light](https://promptium-jet.vercel.app/fx/halo-ring-light.md): A floating ring light glows over a glossy black floor that holds its soft, slightly rippled reflection. WebGL, one fragment shader.
+- [Film Light Leak](https://promptium-jet.vercel.app/fx/film-light-leak.md): Warm orange and rose light leaks bloom in from the edges of a dark film frame, drifting under fine moving grain. WebGL, one fragment shader.
+- [Chromatic Halo](https://promptium-jet.vercel.app/fx/chromatic-halo.md): A softly glowing rounded frame of light whose red, green and blue edges slip apart and rejoin as they slowly circle. WebGL, one fragment shader.
+- [Candle Glow](https://promptium-jet.vercel.app/fx/candle-glow.md): A single candle flame sways gently and warms a plaster wall, its light breathing slowly with no harsh flicker. WebGL, one fragment shader.
+- [Moonlit Mist](https://promptium-jet.vercel.app/fx/moonlit-mist.md): A full moon over layered tree lines while bands of mist slide between them at different speeds. WebGL, one fragment shader.
+- [Crushed Velvet](https://promptium-jet.vercel.app/fx/crushed-velvet.md): Deep garnet velvet whose crushed folds glow at their grazing edges, the true velvet sheen, as the pile slowly shifts. WebGL, one fragment shader.
+- [Molten Gold](https://promptium-jet.vercel.app/fx/molten-gold.md): A pool of liquid gold rolls in slow waves, mirroring long studio light bars across its surface. WebGL, one fragment shader.
+- [Flowing Marble](https://promptium-jet.vercel.app/fx/flowing-marble.md): Polished white marble with grey and gold veins that creep and twist slowly, while a soft reflection glides across the slab. WebGL, one fragment shader.
+- [Nacre Pearl](https://promptium-jet.vercel.app/fx/nacre-pearl.md): A single pearl rests on ivory, its nacre shimmering with faint rainbow orient as the key light slowly circles it. WebGL, one fragment shader.
+- [Diffraction Mosaic](https://promptium-jet.vercel.app/fx/diffraction-mosaic.md): A holographic sticker of tiny embossed tiles, each with its own grating angle, so rainbow light scatters across them as the foil tilts. WebGL, one fragment shader.
+- [Crystal Dispersion](https://promptium-jet.vercel.app/fx/crystal-dispersion.md): Light passing through a cut crystal throws curved rainbow caustics across a pale stone table, fanning and drifting slowly. WebGL, one fragment shader.
+- [Afternoon Blinds](https://promptium-jet.vercel.app/fx/afternoon-blinds.md): Late sun falls through window blinds onto a warm wall: soft slatted light, a plant's swaying shadow and a slow drift as the sun moves. WebGL, one fragment shader.
+- [Dappled Shade](https://promptium-jet.vercel.app/fx/dappled-shade.md): Round sun flecks through a tree canopy dance softly over pale linen as leaves stir overhead. WebGL, one fragment shader.
+- [Aurora Mirror](https://promptium-jet.vercel.app/fx/aurora-mirror.md): Green and violet aurora curtains hang over a still mountain lake that mirrors them with a faint ripple. WebGL, one fragment shader.
+- [Eclipse Corona](https://promptium-jet.vercel.app/fx/eclipse-corona.md): A total eclipse: pearly coronal streamers flare slowly around the black disc of the moon, with tiny rose prominences at its rim. WebGL, one fragment shader.
+- [Underwater Shafts](https://promptium-jet.vercel.app/fx/underwater-shafts.md): Sunlight pours down through deep blue water in wavering shafts beneath a rippling bright surface, with plankton drifting through it. WebGL, one fragment shader.
+- [Neon on Wet Asphalt](https://promptium-jet.vercel.app/fx/neon-on-wet-asphalt.md): Rain-soaked asphalt holds long rippling reflections of pink, cyan and amber signs, bright in the puddles and dull on the dry stone. WebGL, one fragment shader.
+- [Orbiting Light](https://promptium-jet.vercel.app/fx/orbiting-light.md): A small warm light circles an ivory sphere in 3D, sliding the shadow line around it and slipping out of sight behind it. WebGL, one fragment shader.
+- [Obsidian Glass](https://promptium-jet.vercel.app/fx/obsidian-glass.md): A gently undulating sheet of black volcanic glass with long bars of studio light gliding over its curves. WebGL, one fragment shader.
+- [Diamond Facets](https://promptium-jet.vercel.app/fx/diamond-facets.md): The top of a brilliant-cut stone: facets catch and release light in slow waves, a few flashing soft spectral fire. WebGL, one fragment shader.
+- [Incense Trail](https://promptium-jet.vercel.app/fx/incense-trail.md): A single thread of incense smoke rises from a glowing tip, curling and widening as it climbs into the dark. WebGL, one fragment shader.
+- [Cup Caustic](https://promptium-jet.vercel.app/fx/cup-caustic.md): Light reflecting inside a round ring gathers into a glowing heart-shaped caustic, the one you see in a coffee cup, as the light slowly turns. WebGL, one fragment shader.
+- [Brushed Rose Gold](https://promptium-jet.vercel.app/fx/brushed-rose-gold.md): A sheet of finely brushed rose gold where wide, soft highlight bands slide along the grain. WebGL, one fragment shader.
+- [Milky Way](https://promptium-jet.vercel.app/fx/milky-way-band.md): The band of the galaxy across a clear night sky: glowing star clouds, dark dust lanes and thousands of softly twinkling stars. WebGL, one fragment shader.
+- [Silver Lining](https://promptium-jet.vercel.app/fx/silver-lining.md): Heavy storm clouds roll past a hidden sun, their thin edges lit bright silver against a pale sky. WebGL, one fragment shader.
+- [Light Painting](https://promptium-jet.vercel.app/fx/light-painting.md): Three ribbons of light are drawn through the dark like a long-exposure photograph, each trail fading behind its bright head. WebGL, one fragment shader.
+- [Snell's Window](https://promptium-jet.vercel.app/fx/snells-window.md): Looking up from under water: a rippling circle of bright sky ringed with a faint rainbow, surrounded by deep reflected blue. WebGL, one fragment shader.
+- [Liquid Amber](https://promptium-jet.vercel.app/fx/liquid-amber.md): Honey-coloured amber swirls slowly with light glowing through it, holding a few tiny suspended bubbles. WebGL, one fragment shader.
+- [Anamorphic City](https://promptium-jet.vercel.app/fx/anamorphic-city.md): Out-of-focus city lights drift past a cinema lens, each one throwing a long thin blue streak across the frame. WebGL, one fragment shader.
+- [Black Opal](https://promptium-jet.vercel.app/fx/black-opal.md): Patches of fiery spectral colour float in a dark opal and shift hue as the stone seems to turn; the pointer tilts it. WebGL, one fragment shader.
 
 ## Particles
 
@@ -181,6 +241,26 @@ To implement an effect, fetch its .md page: it contains integration instructions
 - [Iron Filings](https://promptium-jet.vercel.app/fx/iron-filings.md): Iron filings on paper turn to line up with the field of two magnets; the pointer moves one.
 - [Pendulum Wave](https://promptium-jet.vercel.app/fx/pendulum-wave.md): A row of pendulums with slightly different lengths drift in and out of beautiful waves.
 - [Soft Bounce](https://promptium-jet.vercel.app/fx/soft-bounce.md): Glossy pastel balls bouncing and colliding with real physics; hold the pointer to push them away.
+- [Gold Leaf Fall](https://promptium-jet.vercel.app/fx/gold-leaf-fall.md): Flakes of beaten gold leaf tumble slowly through a dark room, flaring bright whenever a face turns to the light.
+- [Stardust Flow](https://promptium-jet.vercel.app/fx/stardust-flow.md): Fine violet, rose and gold dust streams through slow cosmic currents, leaving soft luminous trails like a nebula forming.
+- [Sky Lanterns](https://promptium-jet.vercel.app/fx/sky-lanterns.md): Paper sky lanterns rise slowly into a dusk sky at many depths, swaying a little, their warm glow softening with distance.
+- [Lamplight Snow](https://promptium-jet.vercel.app/fx/lamplight-snow.md): Snow falls through the night, almost invisible until it drifts into the warm cone of an old street lamp.
+- [Glint Field](https://promptium-jet.vercel.app/fx/glint-field.md): Scattered four-point glints bloom and fade slowly across dark velvet, like light catching facets in a jeweller's tray.
+- [Hanging Pearls](https://promptium-jet.vercel.app/fx/hanging-pearls.md): Two strands of pearls hang from gold pins and sway gently on a real rope simulation, each pearl softly lit with a rosy overtone.
+- [Light Orbit](https://promptium-jet.vercel.app/fx/light-orbit.md): Points of light circle a dark sphere on tilted 3D orbits, drawing long-exposure trails and vanishing as they pass behind it.
+- [Atomiser Puff](https://promptium-jet.vercel.app/fx/atomiser-puff.md): A glass atomiser releases a soft puff of fine mist every few seconds; the droplets slow, spread and fade into the air.
+- [Rose Petals](https://promptium-jet.vercel.app/fx/rose-petals.md): Blush rose petals drift down through warm light, turning over in three dimensions as they fall.
+- [Particle Halo](https://promptium-jet.vercel.app/fx/particle-halo.md): Nine hundred golden points orbit in a breathing ring of light, its edge rippling softly like a corona.
+- [Floating Ash](https://promptium-jet.vercel.app/fx/floating-ash.md): Flakes of ash lift slowly from a hidden fire, a few still glowing at their edges before they cool to grey and drift away.
+- [Plankton Light](https://promptium-jet.vercel.app/fx/plankton-light.md): Tiny drifting plankton sparkle only where slanted sunbeams reach down through the dark water.
+- [Comet Tail](https://promptium-jet.vercel.app/fx/comet-tail.md): A bright comet crosses the stars, shedding a curved golden dust tail and a straight blue ion tail that always points away from the sun.
+- [Parallax Starlight](https://promptium-jet.vercel.app/fx/parallax-starlight.md): Three depths of stars twinkle slowly and shift with parallax as the pointer moves; the brightest carry soft diffraction spikes.
+- [Brass Hourglass](https://promptium-jet.vercel.app/fx/hourglass-sand.md): Fine sand runs through the neck of a brass-framed hourglass, the lower mound slowly growing; when it empties the glass turns itself over.
+- [Jellyfish Drift](https://promptium-jet.vercel.app/fx/jellyfish-drift.md): Translucent jellyfish pulse slowly upward through dark water, trailing fine glowing tentacles past falling marine snow.
+- [Down Feathers](https://promptium-jet.vercel.app/fx/down-feathers.md): Soft white feathers drift down through pale light, rocking side to side the way real feathers fall.
+- [Sparkler](https://promptium-jet.vercel.app/fx/sparkler.md): A sparkler throws off branching golden sparks as it traces slow loops through the dark; move the pointer to write with it.
+- [Diamond Dust](https://promptium-jet.vercel.app/fx/diamond-dust.md): Ice crystals hang in frozen sunlit air, glinting one by one, beneath a faint 22-degree halo ringing the sun.
+- [Starfall Veil](https://promptium-jet.vercel.app/fx/starfall-veil.md): A curtain of fine glittering dust falls slowly in soft folds, shading from champagne gold to rose across the dark.
 
 ## Cursor & Trails
 

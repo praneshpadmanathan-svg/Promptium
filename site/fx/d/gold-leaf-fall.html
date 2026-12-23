@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Leaf Fall · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0a0806}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let P=[];function sp(p,init){p.x=R()*w;p.y=init?R()*h:-30*d;p.s=(6+R()*14)*d;p.vy=(.25+R()*.5)*d;p.ph=R()*6;p.rs=.3+R()*.8;p.rot=R()*6;p.k=Array.from({length:6},()=>.6+R()*.5)}
+onsize=()=>{P=Array.from({length:70},()=>{const p={};sp(p,true);return p})};
+function frame(){const g=x.createRadialGradient(w*.5,-h*.1,0,w*.5,-h*.1,h*1.2);g.addColorStop(0,'#2a2116');g.addColorStop(1,'#0a0806');x.fillStyle=g;x.fillRect(0,0,w,h);
+ for(const p of P){p.y+=p.vy;p.x+=Math.sin(T*.6+p.ph)*.35*d;p.rot+=.004*p.rs;if(p.y>h+30*d)sp(p,false);
+  const fl=Math.cos(T*p.rs+p.ph),lit=Math.pow(Math.abs(fl),3)*(.5+.5*Math.sin(T*p.rs*.7+p.ph*2));
+  x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.scale(1,Math.max(.08,Math.abs(fl)));x.fillStyle=`hsl(${40+lit*6},${72-lit*15}%,${28+lit*52}%)`;
+  x.beginPath();for(let i=0;i<6;i++){const a=i/6*6.283;x.lineTo(Math.cos(a)*p.s*p.k[i],Math.sin(a)*p.s*p.k[i]*.8)}x.closePath();x.fill();x.restore()}}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

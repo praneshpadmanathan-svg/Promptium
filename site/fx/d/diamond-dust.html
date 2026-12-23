@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diamond Dust · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#9fb8d4}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let Q=[];onsize=()=>{Q=Array.from({length:600},()=>({x:R()*w,y:R()*h,z:.3+R()*.7,ph:R()*6,s:.4+R()*1.1}))};
+function frame(){const sx=w*.5,sy=h*.2,Rh=Math.min(w,h)*.33;let g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#7f9fc4');g.addColorStop(1,'#dfe8f1');x.fillStyle=g;x.fillRect(0,0,w,h);
+ g=x.createRadialGradient(sx,sy,0,sx,sy,Rh*.9);g.addColorStop(0,'rgba(255,255,250,1)');g.addColorStop(.08,'rgba(255,252,240,.85)');g.addColorStop(1,'rgba(255,250,240,0)');x.fillStyle=g;x.fillRect(0,0,w,h);
+ x.lineWidth=Rh*.05;for(const [rr,c] of [[.97,'rgba(255,170,140,.13)'],[1,'rgba(255,255,255,.18)'],[1.04,'rgba(160,200,255,.12)']]){x.strokeStyle=c;x.beginPath();x.arc(sx,sy,Rh*rr,0,7);x.stroke()}
+ for(const q of Q){q.y+=.08*d*q.z;q.x+=(Math.sin(T*.3+q.ph)*.1+.05)*d;if(q.y>h)q.y-=h;if(q.x>w)q.x-=w;
+  const gl=Math.pow(Math.max(0,Math.sin(T*q.s+q.ph)),6),dd=Math.hypot(q.x-sx,q.y-sy)/Rh,hue=dd>.85&&dd<1.15?(1.15-dd)/.3*300:0,a=.15+gl*.85,r=(.5+q.z*.8+gl*1.6)*d;
+  x.fillStyle=hue?`hsla(${hue|0},90%,85%,${a})`:`rgba(255,255,255,${a})`;x.fillRect(q.x-r/2,q.y-r/2,r,r);
+  if(gl>.5){x.fillStyle=`rgba(255,255,255,${(gl-.5)*.8})`;x.fillRect(q.x-r*2.5,q.y-.3*d,r*5,.6*d);x.fillRect(q.x-.3*d,q.y-r*2.5,.6*d,r*5)}}}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>

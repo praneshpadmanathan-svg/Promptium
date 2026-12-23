@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aperture Bokeh · Promptium</title><meta name="robots" content="noindex"></head>
+<body>
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#07070a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w=0,h=0,T=0,m={x:-1e4,y:-1e4,down:false},onsize=()=>{};
+function size(){w=c.width=Math.round(innerWidth*d);h=c.height=Math.round(innerHeight*d);onsize();if(RM)still()}
+addEventListener('resize',size);
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let B=[];onsize=()=>{B=Array.from({length:42},()=>({x:R()*w,y:R()*h,z:R(),hue:[38,32,210,350,45][R()*5|0],ph:R()*6,s:.2+R()*.5}))};
+function hex(px,py,r,a0){x.beginPath();for(let i=0;i<6;i++){const a=a0+i*Math.PI/3;x.lineTo(px+Math.cos(a)*r,py+Math.sin(a)*r)}x.closePath()}
+function frame(){x.globalCompositeOperation='source-over';x.fillStyle='#07070a';x.fillRect(0,0,w,h);x.globalCompositeOperation='lighter';const focus=.5+.5*Math.sin(T*.15);
+ for(const b of B){b.x+=(.06+b.z*.22)*d;b.y+=Math.sin(T*.2+b.ph)*.04*d;if(b.x>w+90*d)b.x=-90*d;
+  const df=Math.abs(b.z-focus),r=(14+b.z*46)*d*(.8+.5*df),al=(.1+.25*(1-df))*(.85+.15*Math.sin(T*b.s+b.ph));
+  const g=x.createRadialGradient(b.x,b.y,0,b.x,b.y,r);g.addColorStop(0,`hsla(${b.hue},80%,70%,${al*.55})`);g.addColorStop(.84,`hsla(${b.hue},85%,72%,${al})`);g.addColorStop(1,`hsla(${b.hue},85%,75%,0)`);
+  x.fillStyle=g;hex(b.x,b.y,r,.3);x.fill()}
+ x.globalCompositeOperation='source-over'}
+function still(){for(let i=0;i<1;i++){T=6+i/60;frame()}}
+size();if(!RM)(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
+</script>
+</body></html>
