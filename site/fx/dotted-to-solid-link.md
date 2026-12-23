@@ -2,11 +2,11 @@
 
 > Navigation links with a dotted underline that a solid line sweeps over on hover.
 
-Source: https://promptium.vercel.app/fx/dotted-to-solid-link.md · Live demo: https://promptium.vercel.app/fx/run.html#dotted-to-solid-link · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dotted-to-solid-link.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dotted-to-solid-link · Library: https://promptium-jet.vercel.app
 
 Tags: css, link, hover, navigation
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

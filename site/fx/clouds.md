@@ -2,11 +2,11 @@
 
 > Soft fractal clouds rolling across a blue sky. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/clouds.md · Live demo: https://promptium.vercel.app/fx/run.html#clouds · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/clouds.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#clouds · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, sky, calm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

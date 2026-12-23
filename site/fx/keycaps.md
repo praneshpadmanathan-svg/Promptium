@@ -2,11 +2,11 @@
 
 > Soft keyboard keys that press down in sequence to type a word, with real key presses supported.
 
-Source: https://promptium.vercel.app/fx/keycaps.md · Live demo: https://promptium.vercel.app/fx/run.html#keycaps · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/keycaps.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#keycaps · Library: https://promptium-jet.vercel.app
 
 Tags: css, keyboard, press, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A loose hand-drawn loop draws itself around one word in a sentence, like a note in the margin.
 
-Source: https://promptium.vercel.app/fx/circle-annotate.md · Live demo: https://promptium.vercel.app/fx/run.html#circle-annotate · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/circle-annotate.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#circle-annotate · Library: https://promptium-jet.vercel.app
 
 Tags: text, svg, annotation, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

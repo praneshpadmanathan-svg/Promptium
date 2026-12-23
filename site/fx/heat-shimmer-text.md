@@ -2,11 +2,11 @@
 
 > A warm gradient headline shimmers gently as if seen through rising heat, using an animated SVG turbulence filter.
 
-Source: https://promptium.vercel.app/fx/heat-shimmer-text.md · Live demo: https://promptium.vercel.app/fx/run.html#heat-shimmer-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/heat-shimmer-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#heat-shimmer-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, svg-filter, distortion
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A row of dots drifts steadily to the right, a new one growing in on the left as the last one shrinks away.
 
-Source: https://promptium.vercel.app/fx/conveyor-dots.md · Live demo: https://promptium.vercel.app/fx/run.html#conveyor-dots · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/conveyor-dots.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#conveyor-dots · Library: https://promptium-jet.vercel.app
 
 Tags: loader, dots, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

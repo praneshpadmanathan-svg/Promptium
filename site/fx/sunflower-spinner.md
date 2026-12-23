@@ -2,11 +2,11 @@
 
 > Dots arranged in a golden-angle spiral slowly turn while a pulse ripples outward from the center.
 
-Source: https://promptium.vercel.app/fx/sunflower-spinner.md · Live demo: https://promptium.vercel.app/fx/run.html#sunflower-spinner · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sunflower-spinner.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sunflower-spinner · Library: https://promptium-jet.vercel.app
 
 Tags: loader, css, spiral
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

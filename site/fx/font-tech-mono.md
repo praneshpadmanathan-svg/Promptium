@@ -2,11 +2,11 @@
 
 > A developer-tool look: monospace headlines with a friendly sans for paragraphs.
 
-Source: https://promptium.vercel.app/fx/font-tech-mono.md · Live demo: https://promptium.vercel.app/fx/run.html#font-tech-mono · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-tech-mono.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-tech-mono · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

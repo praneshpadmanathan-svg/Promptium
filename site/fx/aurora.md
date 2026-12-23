@@ -2,11 +2,11 @@
 
 > Soft, slow-moving blurred color fields, like northern lights behind glass.
 
-Source: https://promptium.vercel.app/fx/aurora.md · Live demo: https://promptium.vercel.app/fx/run.html#aurora · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/aurora.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#aurora · Library: https://promptium-jet.vercel.app
 
 Tags: gradient, ambient, css-only, hero
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

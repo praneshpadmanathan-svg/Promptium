@@ -2,11 +2,11 @@
 
 > A line endlessly tracing the outline of a triangle.
 
-Source: https://promptium.vercel.app/fx/triangle-trace.md · Live demo: https://promptium.vercel.app/fx/run.html#triangle-trace · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/triangle-trace.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#triangle-trace · Library: https://promptium-jet.vercel.app
 
 Tags: css, loader, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

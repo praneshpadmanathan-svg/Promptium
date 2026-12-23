@@ -2,11 +2,11 @@
 
 > On hover a flat card tilts and its layers (shapes, title and tag) lift apart in depth like a pop-up diorama.
 
-Source: https://promptium.vercel.app/fx/depth-layers-card.md · Live demo: https://promptium.vercel.app/fx/run.html#depth-layers-card · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/depth-layers-card.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#depth-layers-card · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, card, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

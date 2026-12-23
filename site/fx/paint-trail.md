@@ -2,11 +2,11 @@
 
 > Leaves a fading brushstroke of shifting color wherever the pointer goes.
 
-Source: https://promptium.vercel.app/fx/paint-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#paint-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/paint-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#paint-trail · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

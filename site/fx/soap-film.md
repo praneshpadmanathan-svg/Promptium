@@ -2,11 +2,11 @@
 
 > An iridescent soap bubble with thin-film colors swirling across its surface. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/soap-film.md · Live demo: https://promptium.vercel.app/fx/run.html#soap-film · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/soap-film.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#soap-film · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, iridescent, glass
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

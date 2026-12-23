@@ -2,11 +2,11 @@
 
 > Tiny dust motes floating through a warm beam of sunlight, bright only inside the beam.
 
-Source: https://promptium.vercel.app/fx/dust-motes.md · Live demo: https://promptium.vercel.app/fx/run.html#dust-motes · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dust-motes.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dust-motes · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, calm, warm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

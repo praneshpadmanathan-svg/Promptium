@@ -2,11 +2,11 @@
 
 > Each word slides up from behind a mask in a soft stagger. The classic premium product-page entrance.
 
-Source: https://promptium.vercel.app/fx/rise-reveal.md · Live demo: https://promptium.vercel.app/fx/run.html#rise-reveal · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/rise-reveal.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#rise-reveal · Library: https://promptium-jet.vercel.app
 
 Tags: text, css, stagger, entrance
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

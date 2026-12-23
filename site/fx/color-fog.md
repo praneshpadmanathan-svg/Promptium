@@ -2,11 +2,11 @@
 
 > Thick, soft fog of pink and lavender light rolling slowly across the screen.
 
-Source: https://promptium.vercel.app/fx/color-fog.md · Live demo: https://promptium.vercel.app/fx/run.html#color-fog · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/color-fog.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#color-fog · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, background, soft, gradient
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

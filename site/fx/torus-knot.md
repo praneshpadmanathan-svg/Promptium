@@ -2,11 +2,11 @@
 
 > A glowing ribbon looping through itself in 3D, drawn on canvas.
 
-Source: https://promptium.vercel.app/fx/torus-knot.md · Live demo: https://promptium.vercel.app/fx/run.html#torus-knot · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/torus-knot.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#torus-knot · Library: https://promptium-jet.vercel.app
 
 Tags: 3d, css, canvas
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

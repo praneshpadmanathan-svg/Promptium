@@ -2,11 +2,11 @@
 
 > The pointer drags through a dark pool, leaving rippling wakes from a real wave simulation, with occasional drops.
 
-Source: https://promptium.vercel.app/fx/water-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#water-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/water-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#water-trail · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, water, simulation
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

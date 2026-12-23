@@ -2,11 +2,11 @@
 
 > Letters swing down into place one after another like falling tiles, then tip away backward.
 
-Source: https://promptium.vercel.app/fx/domino-letters.md · Live demo: https://promptium.vercel.app/fx/run.html#domino-letters · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/domino-letters.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#domino-letters · Library: https://promptium-jet.vercel.app
 
 Tags: text, 3d, letters, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

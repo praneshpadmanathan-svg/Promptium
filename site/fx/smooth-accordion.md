@@ -2,11 +2,11 @@
 
 > An accordion whose panels open with a fluid height animation, a rotating chevron and softly rising text.
 
-Source: https://promptium.vercel.app/fx/smooth-accordion.md · Live demo: https://promptium.vercel.app/fx/run.html#smooth-accordion · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/smooth-accordion.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#smooth-accordion · Library: https://promptium-jet.vercel.app
 
 Tags: css, accordion, ui, faq
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

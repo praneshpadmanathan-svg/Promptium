@@ -2,11 +2,11 @@
 
 > Color swatches that spring up with an offset ring when chosen while a preview card melts into the new color.
 
-Source: https://promptium.vercel.app/fx/swatch-picker.md · Live demo: https://promptium.vercel.app/fx/run.html#swatch-picker · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/swatch-picker.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#swatch-picker · Library: https://promptium-jet.vercel.app
 
 Tags: css, color, picker, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

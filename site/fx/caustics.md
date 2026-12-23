@@ -2,11 +2,11 @@
 
 > The shimmering light patterns on the floor of a swimming pool. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/caustics.md · Live demo: https://promptium.vercel.app/fx/run.html#caustics · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/caustics.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#caustics · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, water, light
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

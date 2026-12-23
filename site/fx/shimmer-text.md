@@ -2,11 +2,11 @@
 
 > A band of light sweeps across a headline, like the shine on brushed metal. CSS only.
 
-Source: https://promptium.vercel.app/fx/shimmer-text.md · Live demo: https://promptium.vercel.app/fx/run.html#shimmer-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/shimmer-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#shimmer-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, css-only, gradient, headline
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

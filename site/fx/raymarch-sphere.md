@@ -2,11 +2,11 @@
 
 > A raymarched 3D sphere with soft lighting that orbits the pointer. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/raymarch-sphere.md · Live demo: https://promptium.vercel.app/fx/run.html#raymarch-sphere · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/raymarch-sphere.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#raymarch-sphere · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, 3d, raymarching
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

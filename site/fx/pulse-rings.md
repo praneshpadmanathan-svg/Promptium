@@ -2,11 +2,11 @@
 
 > Rings radiating outward from a center point, like a live signal.
 
-Source: https://promptium.vercel.app/fx/pulse-rings.md · Live demo: https://promptium.vercel.app/fx/run.html#pulse-rings · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/pulse-rings.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#pulse-rings · Library: https://promptium-jet.vercel.app
 
 Tags: css, loader, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

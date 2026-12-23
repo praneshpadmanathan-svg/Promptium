@@ -2,11 +2,11 @@
 
 > Thousands of points flow between a sphere, a cube, a torus and a spiral galaxy, rotating in 3D with depth-shaded size.
 
-Source: https://promptium.vercel.app/fx/morph-point-cloud.md · Live demo: https://promptium.vercel.app/fx/run.html#morph-point-cloud · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/morph-point-cloud.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#morph-point-cloud · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, 3d, particles, morph
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

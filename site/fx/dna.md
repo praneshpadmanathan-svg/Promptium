@@ -2,11 +2,11 @@
 
 > Two strands of points twisting around each other in a rotating double helix.
 
-Source: https://promptium.vercel.app/fx/dna.md · Live demo: https://promptium.vercel.app/fx/run.html#dna · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dna.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dna · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, science, 3d
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

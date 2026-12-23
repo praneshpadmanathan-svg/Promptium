@@ -2,11 +2,11 @@
 
 > Three rounded squares glide around a two-by-two grid together, always leaving one slot empty.
 
-Source: https://promptium.vercel.app/fx/shuffle-squares.md · Live demo: https://promptium.vercel.app/fx/run.html#shuffle-squares · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/shuffle-squares.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#shuffle-squares · Library: https://promptium-jet.vercel.app
 
 Tags: loader, css, spinner
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

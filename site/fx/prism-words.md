@@ -2,11 +2,11 @@
 
 > The last word of a sentence sits on a four-sided 3D prism that turns to show the next word every two seconds.
 
-Source: https://promptium.vercel.app/fx/prism-words.md · Live demo: https://promptium.vercel.app/fx/run.html#prism-words · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/prism-words.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#prism-words · Library: https://promptium-jet.vercel.app
 
 Tags: text, 3d, rotating, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

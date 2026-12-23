@@ -2,11 +2,11 @@
 
 > An indeterminate track where two colored segments race across, stretching and shrinking as they go.
 
-Source: https://promptium.vercel.app/fx/sliding-segment.md · Live demo: https://promptium.vercel.app/fx/run.html#sliding-segment · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sliding-segment.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sliding-segment · Library: https://promptium-jet.vercel.app
 
 Tags: loader, progress, indeterminate, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A glowing wireframe icosahedron turns with a smaller twin spinning the other way inside it.
 
-Source: https://promptium.vercel.app/fx/icosahedron.md · Live demo: https://promptium.vercel.app/fx/run.html#icosahedron · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/icosahedron.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#icosahedron · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, 3d, wireframe, geometry
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

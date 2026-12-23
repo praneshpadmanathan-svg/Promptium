@@ -2,11 +2,11 @@
 
 > A dotted globe turns slowly while glowing arcs launch between random points on its surface and fade away.
 
-Source: https://promptium.vercel.app/fx/arc-globe.md · Live demo: https://promptium.vercel.app/fx/run.html#arc-globe · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/arc-globe.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#arc-globe · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, 3d, globe, data
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Outlined copies of a solid word fan out diagonally behind it in a soft breathing rhythm.
 
-Source: https://promptium.vercel.app/fx/echo-outline.md · Live demo: https://promptium.vercel.app/fx/run.html#echo-outline · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/echo-outline.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#echo-outline · Library: https://promptium-jet.vercel.app
 
 Tags: text, outline, css-only, poster
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

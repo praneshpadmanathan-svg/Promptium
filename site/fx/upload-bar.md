@@ -2,11 +2,11 @@
 
 > A determinate progress bar with a label and live percentage that eases forward and turns green when complete.
 
-Source: https://promptium.vercel.app/fx/upload-bar.md · Live demo: https://promptium.vercel.app/fx/run.html#upload-bar · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/upload-bar.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#upload-bar · Library: https://promptium-jet.vercel.app
 
 Tags: loader, progress, js, determinate
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

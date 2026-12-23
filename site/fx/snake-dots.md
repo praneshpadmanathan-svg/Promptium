@@ -2,11 +2,11 @@
 
 > A chain of shrinking dots that slithers after the pointer.
 
-Source: https://promptium.vercel.app/fx/snake-dots.md · Live demo: https://promptium.vercel.app/fx/run.html#snake-dots · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/snake-dots.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#snake-dots · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

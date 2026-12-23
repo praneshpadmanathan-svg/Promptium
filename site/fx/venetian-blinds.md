@@ -2,11 +2,11 @@
 
 > Window blinds that tilt open in a ripple to show a sunset gradient behind.
 
-Source: https://promptium.vercel.app/fx/venetian-blinds.md · Live demo: https://promptium.vercel.app/fx/run.html#venetian-blinds · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/venetian-blinds.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#venetian-blinds · Library: https://promptium-jet.vercel.app
 
 Tags: css, background
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

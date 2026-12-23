@@ -2,11 +2,11 @@
 
 > A vertical timeline line draws itself as you scroll, lighting each milestone dot and card as the line reaches it.
 
-Source: https://promptium.vercel.app/fx/timeline-draw.md · Live demo: https://promptium.vercel.app/fx/run.html#timeline-draw · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/timeline-draw.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#timeline-draw · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, timeline, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

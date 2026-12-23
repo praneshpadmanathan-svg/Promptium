@@ -2,11 +2,11 @@
 
 > A heavy word is cut along its middle; the halves slide apart sideways along a hairline and rejoin.
 
-Source: https://promptium.vercel.app/fx/sliced-text.md · Live demo: https://promptium.vercel.app/fx/run.html#sliced-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sliced-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sliced-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, clip-path, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

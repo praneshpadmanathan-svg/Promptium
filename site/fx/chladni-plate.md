@@ -2,11 +2,11 @@
 
 > Sand gathers on the still lines of a vibrating plate, morphing between modes. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/chladni-plate.md · Live demo: https://promptium.vercel.app/fx/run.html#chladni-plate · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/chladni-plate.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#chladni-plate · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, physics, pattern
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

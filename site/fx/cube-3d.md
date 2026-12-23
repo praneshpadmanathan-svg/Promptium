@@ -2,11 +2,11 @@
 
 > A large translucent cube slowly rotating, built with CSS 3D transforms.
 
-Source: https://promptium.vercel.app/fx/cube-3d.md · Live demo: https://promptium.vercel.app/fx/run.html#cube-3d · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/cube-3d.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#cube-3d · Library: https://promptium-jet.vercel.app
 
 Tags: 3d, css, canvas
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

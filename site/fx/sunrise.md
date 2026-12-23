@@ -2,11 +2,11 @@
 
 > A sun rising over a calm horizon, colors warming as it climbs. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/sunrise.md · Live demo: https://promptium.vercel.app/fx/run.html#sunrise · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sunrise.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sunrise · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, sky, warm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

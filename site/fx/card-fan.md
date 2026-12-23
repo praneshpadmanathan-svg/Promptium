@@ -2,11 +2,11 @@
 
 > A neat stack of cards that fans out on hover, the top card lifting while the others swing aside.
 
-Source: https://promptium.vercel.app/fx/card-fan.md · Live demo: https://promptium.vercel.app/fx/run.html#card-fan · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/card-fan.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#card-fan · Library: https://promptium-jet.vercel.app
 
 Tags: css, card, hover, stack
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A slowly winding two-color spiral that pulls the eye inward. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/spiral.md · Live demo: https://promptium.vercel.app/fx/run.html#spiral · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/spiral.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#spiral · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, hypnotic, op-art
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Hundreds of particles flow between a circle, triangle, square, star and infinity sign.
 
-Source: https://promptium.vercel.app/fx/shape-morph.md · Live demo: https://promptium.vercel.app/fx/run.html#shape-morph · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/shape-morph.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#shape-morph · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, morph, geometry
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

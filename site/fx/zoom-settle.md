@@ -2,11 +2,11 @@
 
 > A word rushes in from huge and blurred, settles crisply into place, and a subline fades up beneath it.
 
-Source: https://promptium.vercel.app/fx/zoom-settle.md · Live demo: https://promptium.vercel.app/fx/run.html#zoom-settle · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/zoom-settle.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#zoom-settle · Library: https://promptium-jet.vercel.app
 
 Tags: text, entrance, css-only, hero
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

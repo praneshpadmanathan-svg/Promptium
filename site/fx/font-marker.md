@@ -2,11 +2,11 @@
 
 > A felt-tip style handwritten headline paired with a highly readable sans for notes and workshops.
 
-Source: https://promptium.vercel.app/fx/font-marker.md · Live demo: https://promptium.vercel.app/fx/run.html#font-marker · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-marker.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-marker · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

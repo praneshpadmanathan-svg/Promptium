@@ -2,11 +2,11 @@
 
 > Four soft radial color pools slowly shifting position, the modern hero backdrop.
 
-Source: https://promptium.vercel.app/fx/mesh-gradient.md · Live demo: https://promptium.vercel.app/fx/run.html#mesh-gradient · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/mesh-gradient.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#mesh-gradient · Library: https://promptium-jet.vercel.app
 
 Tags: css, pattern, background
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

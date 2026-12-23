@@ -2,11 +2,11 @@
 
 > Black bars slide off key words in a sentence one by one, then slide back to cover them again.
 
-Source: https://promptium.vercel.app/fx/redacted-reveal.md · Live demo: https://promptium.vercel.app/fx/run.html#redacted-reveal · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/redacted-reveal.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#redacted-reveal · Library: https://promptium-jet.vercel.app
 
 Tags: text, reveal, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

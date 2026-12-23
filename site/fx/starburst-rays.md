@@ -2,11 +2,11 @@
 
 > Warm rays of light fanning out from a bright center, slowly turning. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/starburst-rays.md · Live demo: https://promptium.vercel.app/fx/run.html#starburst-rays · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/starburst-rays.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#starburst-rays · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, light, warm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

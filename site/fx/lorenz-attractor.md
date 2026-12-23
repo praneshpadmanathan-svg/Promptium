@@ -2,11 +2,11 @@
 
 > Hundreds of points follow the Lorenz equations, tracing the famous butterfly as it turns.
 
-Source: https://promptium.vercel.app/fx/lorenz-attractor.md · Live demo: https://promptium.vercel.app/fx/run.html#lorenz-attractor · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/lorenz-attractor.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#lorenz-attractor · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, math, chaos
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

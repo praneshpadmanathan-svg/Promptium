@@ -2,11 +2,11 @@
 
 > A custom cursor: a crisp dot plus a lagging ring that grows over links and buttons.
 
-Source: https://promptium.vercel.app/fx/ring-cursor.md · Live demo: https://promptium.vercel.app/fx/run.html#ring-cursor · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/ring-cursor.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#ring-cursor · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, custom-cursor, hover, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

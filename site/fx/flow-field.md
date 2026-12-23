@@ -2,11 +2,11 @@
 
 > Thin lines tracing invisible currents, building up silky trails.
 
-Source: https://promptium.vercel.app/fx/flow-field.md · Live demo: https://promptium.vercel.app/fx/run.html#flow-field · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/flow-field.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#flow-field · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, generative, art
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

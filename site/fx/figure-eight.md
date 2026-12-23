@@ -2,11 +2,11 @@
 
 > Three equal masses chase each other around a figure-eight orbit, a real three-body solution.
 
-Source: https://promptium.vercel.app/fx/figure-eight.md · Live demo: https://promptium.vercel.app/fx/run.html#figure-eight · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/figure-eight.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#figure-eight · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, physics, space, minimal
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

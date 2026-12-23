@@ -2,11 +2,11 @@
 
 > A dark backdrop with a single soft beam of light from above, very product-launch.
 
-Source: https://promptium.vercel.app/fx/noise-gradient-css.md · Live demo: https://promptium.vercel.app/fx/run.html#noise-gradient-css · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/noise-gradient-css.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#noise-gradient-css · Library: https://promptium-jet.vercel.app
 
 Tags: css, pattern, background
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

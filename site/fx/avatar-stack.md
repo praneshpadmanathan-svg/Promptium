@@ -2,11 +2,11 @@
 
 > Overlapping profile circles that spread apart when hovered.
 
-Source: https://promptium.vercel.app/fx/avatar-stack.md · Live demo: https://promptium.vercel.app/fx/run.html#avatar-stack · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/avatar-stack.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#avatar-stack · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

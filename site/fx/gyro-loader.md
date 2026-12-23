@@ -2,11 +2,11 @@
 
 > Three open rings spin on different 3D axes around a bright core, like a tiny gyroscope.
 
-Source: https://promptium.vercel.app/fx/gyro-loader.md · Live demo: https://promptium.vercel.app/fx/run.html#gyro-loader · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/gyro-loader.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#gyro-loader · Library: https://promptium-jet.vercel.app
 
 Tags: loader, 3d, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

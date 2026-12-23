@@ -2,11 +2,11 @@
 
 > A file dropzone whose dashed border starts marching when a file hovers, then shows a file card with a progress bar and a drawn checkmark.
 
-Source: https://promptium.vercel.app/fx/upload-dropzone.md · Live demo: https://promptium.vercel.app/fx/run.html#upload-dropzone · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/upload-dropzone.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#upload-dropzone · Library: https://promptium-jet.vercel.app
 
 Tags: css, upload, dropzone, form
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A tag field where new tags pop in with a spring and removed ones shrink away, closing the gap smoothly.
 
-Source: https://promptium.vercel.app/fx/tag-input.md · Live demo: https://promptium.vercel.app/fx/run.html#tag-input · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/tag-input.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#tag-input · Library: https://promptium-jet.vercel.app
 
 Tags: css, tags, input, form
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

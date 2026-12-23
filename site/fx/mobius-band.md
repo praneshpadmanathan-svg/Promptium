@@ -2,11 +2,11 @@
 
 > A ribbon with a single twist rotates in 3D, drawn as fine ribs in shifting color with a highlight that runs along its only edge.
 
-Source: https://promptium.vercel.app/fx/mobius-band.md · Live demo: https://promptium.vercel.app/fx/run.html#mobius-band · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/mobius-band.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#mobius-band · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, 3d, math, ribbon
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

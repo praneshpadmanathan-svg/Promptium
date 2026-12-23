@@ -2,11 +2,11 @@
 
 > Plus and minus buttons where the number rolls up or down as it changes.
 
-Source: https://promptium.vercel.app/fx/stepper.md · Live demo: https://promptium.vercel.app/fx/run.html#stepper · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/stepper.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#stepper · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

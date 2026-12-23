@@ -2,11 +2,11 @@
 
 > A secret field whose four-segment meter fills and shifts from red to green as the entry gets stronger.
 
-Source: https://promptium.vercel.app/fx/strength-meter.md · Live demo: https://promptium.vercel.app/fx/run.html#strength-meter · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/strength-meter.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#strength-meter · Library: https://promptium-jet.vercel.app
 
 Tags: css, form, meter, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

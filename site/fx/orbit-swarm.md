@@ -2,11 +2,11 @@
 
 > A swarm of glowing motes circles the pointer at different radii and lags behind it as it moves; press to pull them in.
 
-Source: https://promptium.vercel.app/fx/orbit-swarm.md · Live demo: https://promptium.vercel.app/fx/run.html#orbit-swarm · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/orbit-swarm.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#orbit-swarm · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, particles, swarm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

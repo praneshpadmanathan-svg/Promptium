@@ -2,11 +2,11 @@
 
 > Option cards that gain a blue ring and a springy check badge when chosen while the others step back.
 
-Source: https://promptium.vercel.app/fx/selectable-cards.md · Live demo: https://promptium.vercel.app/fx/run.html#selectable-cards · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/selectable-cards.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#selectable-cards · Library: https://promptium-jet.vercel.app
 
 Tags: css, card, select, form
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

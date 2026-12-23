@@ -2,11 +2,11 @@
 
 > An invitation card folds its top half down over the bottom in 3D, with soft shading as the paper bends, then opens again.
 
-Source: https://promptium.vercel.app/fx/paper-fold.md · Live demo: https://promptium.vercel.app/fx/run.html#paper-fold · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/paper-fold.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#paper-fold · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, fold, card
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

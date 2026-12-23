@@ -2,11 +2,11 @@
 
 > A pair of soft eyes whose pupils follow the pointer around the screen and blink every few seconds.
 
-Source: https://promptium.vercel.app/fx/watching-eyes.md · Live demo: https://promptium.vercel.app/fx/run.html#watching-eyes · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/watching-eyes.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#watching-eyes · Library: https://promptium-jet.vercel.app
 
 Tags: css, cursor, playful, follow
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

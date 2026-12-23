@@ -2,11 +2,11 @@
 
 > A calm field of dots that ripples like water, with a bulge that follows the pointer.
 
-Source: https://promptium.vercel.app/fx/dot-wave.md · Live demo: https://promptium.vercel.app/fx/run.html#dot-wave · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dot-wave.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dot-wave · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, grid, interactive, minimal
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

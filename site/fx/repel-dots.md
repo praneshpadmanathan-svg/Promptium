@@ -2,11 +2,11 @@
 
 > A calm grid of dots that scatters away from the pointer and springs back.
 
-Source: https://promptium.vercel.app/fx/repel-dots.md · Live demo: https://promptium.vercel.app/fx/run.html#repel-dots · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/repel-dots.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#repel-dots · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, interactive, grid
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

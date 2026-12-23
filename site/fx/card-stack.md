@@ -2,11 +2,11 @@
 
 > A fanned stack of cards that spreads apart on hover.
 
-Source: https://promptium.vercel.app/fx/card-stack.md · Live demo: https://promptium.vercel.app/fx/run.html#card-stack · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/card-stack.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#card-stack · Library: https://promptium-jet.vercel.app
 
 Tags: 3d, css, canvas
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

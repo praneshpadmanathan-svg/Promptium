@@ -2,11 +2,11 @@
 
 > A single word scales up past the edges of the screen as you scroll, carrying you into the next scene.
 
-Source: https://promptium.vercel.app/fx/word-zoom-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#word-zoom-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/word-zoom-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#word-zoom-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, zoom, sticky, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

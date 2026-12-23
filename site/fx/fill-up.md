@@ -2,11 +2,11 @@
 
 > Color rises from the bottom to fill the button.
 
-Source: https://promptium.vercel.app/fx/fill-up.md · Live demo: https://promptium.vercel.app/fx/run.html#fill-up · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/fill-up.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#fill-up · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

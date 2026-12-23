@@ -2,11 +2,11 @@
 
 > Crackling bands of electric blue energy. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/electric.md · Live demo: https://promptium.vercel.app/fx/run.html#electric · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/electric.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#electric · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, energy, noise
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

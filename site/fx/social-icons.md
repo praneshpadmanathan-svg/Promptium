@@ -2,11 +2,11 @@
 
 > A row of round icons that fill with color and rise on hover.
 
-Source: https://promptium.vercel.app/fx/social-icons.md · Live demo: https://promptium.vercel.app/fx/run.html#social-icons · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/social-icons.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#social-icons · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

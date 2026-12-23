@@ -2,11 +2,11 @@
 
 > A circular play button that morphs smoothly into pause.
 
-Source: https://promptium.vercel.app/fx/play-pause.md · Live demo: https://promptium.vercel.app/fx/run.html#play-pause · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/play-pause.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#play-pause · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

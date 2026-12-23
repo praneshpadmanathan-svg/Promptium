@@ -2,11 +2,11 @@
 
 > List rows that slide aside to reveal Archive and Delete actions, which glide in with a slight parallax.
 
-Source: https://promptium.vercel.app/fx/swipe-row-actions.md · Live demo: https://promptium.vercel.app/fx/run.html#swipe-row-actions · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/swipe-row-actions.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#swipe-row-actions · Library: https://promptium-jet.vercel.app
 
 Tags: css, list, swipe, mobile
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

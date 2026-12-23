@@ -2,11 +2,11 @@
 
 > A bookmark icon that fills from the top with a bounce and a small burst of sparks when saved.
 
-Source: https://promptium.vercel.app/fx/bookmark-fill.md · Live demo: https://promptium.vercel.app/fx/run.html#bookmark-fill · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bookmark-fill.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bookmark-fill · Library: https://promptium-jet.vercel.app
 
 Tags: css, icon, save, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

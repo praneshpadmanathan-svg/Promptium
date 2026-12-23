@@ -2,11 +2,11 @@
 
 > Glowing sparks rising from a fire, cooling from yellow to red as they climb.
 
-Source: https://promptium.vercel.app/fx/embers.md · Live demo: https://promptium.vercel.app/fx/run.html#embers · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/embers.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#embers · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, warm, fire
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

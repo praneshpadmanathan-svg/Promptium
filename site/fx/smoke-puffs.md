@@ -2,11 +2,11 @@
 
 > Soft gray puffs rising from below, widening and fading as they drift.
 
-Source: https://promptium.vercel.app/fx/smoke-puffs.md · Live demo: https://promptium.vercel.app/fx/run.html#smoke-puffs · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/smoke-puffs.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#smoke-puffs · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, atmosphere, soft
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

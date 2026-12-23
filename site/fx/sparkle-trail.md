@@ -2,11 +2,11 @@
 
 > Tiny stars burst from the pointer and fall away with gravity, twinkling as they fade.
 
-Source: https://promptium.vercel.app/fx/sparkle-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#sparkle-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sparkle-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sparkle-trail · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, particles, playful, canvas
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

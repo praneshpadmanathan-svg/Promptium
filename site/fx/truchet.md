@@ -2,11 +2,11 @@
 
 > An endless tiled maze of quarter arcs that slowly flips and flows. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/truchet.md · Live demo: https://promptium.vercel.app/fx/run.html#truchet · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/truchet.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#truchet · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, pattern, maze
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

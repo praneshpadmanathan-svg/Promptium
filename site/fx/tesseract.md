@@ -2,11 +2,11 @@
 
 > A four-dimensional hypercube rotates through 4D space and is projected to the screen, its inner and outer cubes folding through each other.
 
-Source: https://promptium.vercel.app/fx/tesseract.md · Live demo: https://promptium.vercel.app/fx/run.html#tesseract · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/tesseract.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#tesseract · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, 3d, math, 4d
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

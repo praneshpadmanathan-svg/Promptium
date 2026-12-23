@@ -2,11 +2,11 @@
 
 > A large blurred color blob trailing lazily behind the pointer, lighting the page.
 
-Source: https://promptium.vercel.app/fx/blob-cursor.md · Live demo: https://promptium.vercel.app/fx/run.html#blob-cursor · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/blob-cursor.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#blob-cursor · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

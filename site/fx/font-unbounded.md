@@ -2,11 +2,11 @@
 
 > An extra-wide rounded display face with a compact sans for a confident, airy layout.
 
-Source: https://promptium.vercel.app/fx/font-unbounded.md · Live demo: https://promptium.vercel.app/fx/run.html#font-unbounded · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-unbounded.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-unbounded · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

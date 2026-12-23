@@ -2,11 +2,11 @@
 
 > A frosted ring in the corner fills with the reading progress of the page and shows the percentage inside.
 
-Source: https://promptium.vercel.app/fx/progress-ring-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#progress-ring-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/progress-ring-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#progress-ring-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, progress, svg, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

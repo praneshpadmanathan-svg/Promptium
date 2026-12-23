@@ -2,11 +2,11 @@
 
 > A natural handwriting script for personal notes, invitations and friendly accents.
 
-Source: https://promptium.vercel.app/fx/font-handwritten.md · Live demo: https://promptium.vercel.app/fx/run.html#font-handwritten · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-handwritten.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-handwritten · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

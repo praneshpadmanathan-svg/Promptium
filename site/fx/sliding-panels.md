@@ -2,11 +2,11 @@
 
 > Tabs whose content panels slide in from the side you are moving toward while an underline glides to the active tab.
 
-Source: https://promptium.vercel.app/fx/sliding-panels.md · Live demo: https://promptium.vercel.app/fx/run.html#sliding-panels · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sliding-panels.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sliding-panels · Library: https://promptium-jet.vercel.app
 
 Tags: css, tabs, navigation, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

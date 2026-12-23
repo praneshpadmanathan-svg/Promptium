@@ -2,11 +2,11 @@
 
 > A glowing tail that follows the pointer and fades out smoothly behind it.
 
-Source: https://promptium.vercel.app/fx/comet-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#comet-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/comet-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#comet-trail · Library: https://promptium-jet.vercel.app
 
 Tags: cursor, trail, canvas, glow
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

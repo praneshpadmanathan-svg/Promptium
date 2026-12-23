@@ -2,11 +2,11 @@
 
 > A round arrow badge stretches into a full pill behind the label on hover, nudging the arrow forward.
 
-Source: https://promptium.vercel.app/fx/circle-to-pill.md · Live demo: https://promptium.vercel.app/fx/run.html#circle-to-pill · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/circle-to-pill.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#circle-to-pill · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

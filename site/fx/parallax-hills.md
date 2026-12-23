@@ -2,11 +2,11 @@
 
 > A hero of layered hills, sun and title that drift at different speeds as the page scrolls, creating depth.
 
-Source: https://promptium.vercel.app/fx/parallax-hills.md · Live demo: https://promptium.vercel.app/fx/run.html#parallax-hills · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/parallax-hills.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#parallax-hills · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, parallax, hero, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

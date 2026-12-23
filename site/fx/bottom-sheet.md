@@ -2,11 +2,11 @@
 
 > A sheet that slides up from the bottom of a phone screen while the page behind recedes and dims.
 
-Source: https://promptium.vercel.app/fx/bottom-sheet.md · Live demo: https://promptium.vercel.app/fx/run.html#bottom-sheet · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bottom-sheet.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bottom-sheet · Library: https://promptium-jet.vercel.app
 
 Tags: css, sheet, mobile, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

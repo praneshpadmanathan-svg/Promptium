@@ -2,11 +2,11 @@
 
 > A minimal field whose underline draws outward from the middle when focused, and its caption darkens.
 
-Source: https://promptium.vercel.app/fx/center-underline-field.md · Live demo: https://promptium.vercel.app/fx/run.html#center-underline-field · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/center-underline-field.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#center-underline-field · Library: https://promptium-jet.vercel.app
 
 Tags: css, form, input, minimal
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

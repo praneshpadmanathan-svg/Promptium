@@ -2,11 +2,11 @@
 
 > A notification bell that swings with a decaying wobble, its clapper trailing, as a red dot pops in.
 
-Source: https://promptium.vercel.app/fx/bell-ring.md · Live demo: https://promptium.vercel.app/fx/run.html#bell-ring · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bell-ring.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bell-ring · Library: https://promptium-jet.vercel.app
 
 Tags: css, icon, notification, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

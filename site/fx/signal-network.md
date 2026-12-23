@@ -2,11 +2,11 @@
 
 > A quiet network of nodes where pulses of light hop from link to link.
 
-Source: https://promptium.vercel.app/fx/signal-network.md · Live demo: https://promptium.vercel.app/fx/run.html#signal-network · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/signal-network.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#signal-network · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, network, tech
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

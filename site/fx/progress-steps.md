@@ -2,11 +2,11 @@
 
 > A multi-step progress tracker filling from one step to the next.
 
-Source: https://promptium.vercel.app/fx/progress-steps.md · Live demo: https://promptium.vercel.app/fx/run.html#progress-steps · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/progress-steps.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#progress-steps · Library: https://promptium-jet.vercel.app
 
 Tags: css, loader, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

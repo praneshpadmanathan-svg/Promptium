@@ -2,11 +2,11 @@
 
 > A content card that lifts on hover and physically sinks with a tighter shadow when pressed.
 
-Source: https://promptium.vercel.app/fx/pressable-card.md · Live demo: https://promptium.vercel.app/fx/run.html#pressable-card · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/pressable-card.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#pressable-card · Library: https://promptium-jet.vercel.app
 
 Tags: css, card, press, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

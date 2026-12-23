@@ -2,11 +2,11 @@
 
 > Fully rounded terminals that feel gentle and approachable, ideal for kids and wellness.
 
-Source: https://promptium.vercel.app/fx/font-rounded.md · Live demo: https://promptium.vercel.app/fx/run.html#font-rounded · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-rounded.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-rounded · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

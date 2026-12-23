@@ -2,11 +2,11 @@
 
 > Layered hills in sunset colors, each layer scrolling at its own pace. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/sunset-waves.md · Live demo: https://promptium.vercel.app/fx/run.html#sunset-waves · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/sunset-waves.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#sunset-waves · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, landscape, warm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

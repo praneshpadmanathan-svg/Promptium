@@ -2,11 +2,11 @@
 
 > Wide, expressive outlined letters with a bright accent label, a favorite for agencies.
 
-Source: https://promptium.vercel.app/fx/font-outline-display.md · Live demo: https://promptium.vercel.app/fx/run.html#font-outline-display · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-outline-display.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-outline-display · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

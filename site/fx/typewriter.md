@@ -2,11 +2,11 @@
 
 > Types a phrase, pauses, erases, and moves to the next, with a blinking caret.
 
-Source: https://promptium.vercel.app/fx/typewriter.md · Live demo: https://promptium.vercel.app/fx/run.html#typewriter · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/typewriter.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#typewriter · Library: https://promptium-jet.vercel.app
 
 Tags: text, js, hero, loop
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

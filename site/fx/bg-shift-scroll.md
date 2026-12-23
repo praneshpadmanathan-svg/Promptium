@@ -2,11 +2,11 @@
 
 > The page background and text color glide smoothly to a new palette as each section takes over the screen.
 
-Source: https://promptium.vercel.app/fx/bg-shift-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#bg-shift-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bg-shift-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bg-shift-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, color, sections, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

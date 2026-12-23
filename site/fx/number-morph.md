@@ -2,11 +2,11 @@
 
 > A large stat changes value with only the changed digits blurring out and new ones fading in, in a stagger.
 
-Source: https://promptium.vercel.app/fx/number-morph.md · Live demo: https://promptium.vercel.app/fx/run.html#number-morph · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/number-morph.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#number-morph · Library: https://promptium-jet.vercel.app
 
 Tags: text, numbers, stats, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

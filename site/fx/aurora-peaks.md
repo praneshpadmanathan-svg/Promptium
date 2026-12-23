@@ -2,11 +2,11 @@
 
 > Green and violet aurora ribbons above a dark mountain ridge and a starry sky. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/aurora-peaks.md · Live demo: https://promptium.vercel.app/fx/run.html#aurora-peaks · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/aurora-peaks.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#aurora-peaks · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, sky, night
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

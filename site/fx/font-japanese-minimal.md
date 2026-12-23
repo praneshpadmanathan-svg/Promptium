@@ -2,11 +2,11 @@
 
 > A calm Japanese-inspired pairing that handles both Japanese and Latin text beautifully.
 
-Source: https://promptium.vercel.app/fx/font-japanese-minimal.md · Live demo: https://promptium.vercel.app/fx/run.html#font-japanese-minimal · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-japanese-minimal.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-japanese-minimal · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

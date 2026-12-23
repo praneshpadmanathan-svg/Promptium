@@ -2,11 +2,11 @@
 
 > Shifting faceted shards that catch the light like cut glass. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/crystal.md · Live demo: https://promptium.vercel.app/fx/run.html#crystal · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/crystal.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#crystal · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, geometric, premium
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

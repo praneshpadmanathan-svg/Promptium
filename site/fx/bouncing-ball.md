@@ -2,11 +2,11 @@
 
 > A glossy ball bounces with squash and stretch while its soft shadow grows and shrinks on the floor.
 
-Source: https://promptium.vercel.app/fx/bouncing-ball.md · Live demo: https://promptium.vercel.app/fx/run.html#bouncing-ball · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bouncing-ball.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bouncing-ball · Library: https://promptium-jet.vercel.app
 
 Tags: loader, physics, playful, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

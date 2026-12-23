@@ -2,11 +2,11 @@
 
 > Stars streak toward the viewer from a vanishing point. Speeds up while the pointer is held down.
 
-Source: https://promptium.vercel.app/fx/starfield-warp.md · Live demo: https://promptium.vercel.app/fx/run.html#starfield-warp · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/starfield-warp.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#starfield-warp · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, space, particles, hero
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

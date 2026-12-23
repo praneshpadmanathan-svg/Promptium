@@ -2,11 +2,11 @@
 
 > Three nested rings spin on different axes around a glowing core, like a gimbal in motion.
 
-Source: https://promptium.vercel.app/fx/gyroscope.md · Live demo: https://promptium.vercel.app/fx/run.html#gyroscope · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/gyroscope.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#gyroscope · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, rings, loader
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

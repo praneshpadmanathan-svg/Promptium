@@ -2,11 +2,11 @@
 
 > A subtle animated noise overlay that makes flat colors and gradients feel photographic.
 
-Source: https://promptium.vercel.app/fx/film-grain.md · Live demo: https://promptium.vercel.app/fx/run.html#film-grain · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/film-grain.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#film-grain · Library: https://promptium-jet.vercel.app
 
 Tags: overlay, texture, canvas, subtle
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

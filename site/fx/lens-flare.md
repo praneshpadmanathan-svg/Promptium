@@ -2,11 +2,11 @@
 
 > A drifting light source with an anamorphic streak and soft colored ghosts. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/lens-flare.md · Live demo: https://promptium.vercel.app/fx/run.html#lens-flare · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/lens-flare.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#lens-flare · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, light, cinematic
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A flock that steers together using simple separation, alignment and cohesion rules.
 
-Source: https://promptium.vercel.app/fx/boids.md · Live demo: https://promptium.vercel.app/fx/run.html#boids · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/boids.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#boids · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, simulation, nature
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

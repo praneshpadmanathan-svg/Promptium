@@ -2,11 +2,11 @@
 
 > The pointer's recent path stays behind as a line of dots marching toward it and fading at the tail.
 
-Source: https://promptium.vercel.app/fx/marching-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#marching-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/marching-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#marching-trail · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, trail, path
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

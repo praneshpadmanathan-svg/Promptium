@@ -2,11 +2,11 @@
 
 > A ring cursor that springs after the pointer and stretches along its direction of travel, squashing back round when it stops.
 
-Source: https://promptium.vercel.app/fx/elastic-cursor.md · Live demo: https://promptium.vercel.app/fx/run.html#elastic-cursor · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/elastic-cursor.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#elastic-cursor · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A moving gradient rendered in two colors with ordered dithering, like early screens. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/dither-gradient.md · Live demo: https://promptium.vercel.app/fx/run.html#dither-gradient · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dither-gradient.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dither-gradient · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, retro, pixel
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

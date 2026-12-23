@@ -2,11 +2,11 @@
 
 > Letters slowly spread apart and draw back in, as if the word is breathing.
 
-Source: https://promptium.vercel.app/fx/letter-spacing-breathe.md · Live demo: https://promptium.vercel.app/fx/run.html#letter-spacing-breathe · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/letter-spacing-breathe.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#letter-spacing-breathe · Library: https://promptium-jet.vercel.app
 
 Tags: text, typography, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

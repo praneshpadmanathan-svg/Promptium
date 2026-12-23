@@ -2,11 +2,11 @@
 
 > A clear glass lens glides over a striped backdrop, bending what is behind it. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/glass-lens.md · Live demo: https://promptium.vercel.app/fx/run.html#glass-lens · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/glass-lens.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#glass-lens · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, glass, refraction
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A card that tilts toward the pointer in 3D, with a moving glare.
 
-Source: https://promptium.vercel.app/fx/tilt-card.md · Live demo: https://promptium.vercel.app/fx/run.html#tilt-card · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/tilt-card.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#tilt-card · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

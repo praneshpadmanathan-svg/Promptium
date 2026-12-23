@@ -2,11 +2,11 @@
 
 > Outlined letters with a moving gradient running through the stroke.
 
-Source: https://promptium.vercel.app/fx/gradient-stroke-text.md · Live demo: https://promptium.vercel.app/fx/run.html#gradient-stroke-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/gradient-stroke-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#gradient-stroke-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, typography
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

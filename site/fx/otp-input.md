@@ -2,11 +2,11 @@
 
 > Six code boxes with a blinking caret; each digit pops in, and the row turns green once the code is complete.
 
-Source: https://promptium.vercel.app/fx/otp-input.md · Live demo: https://promptium.vercel.app/fx/run.html#otp-input · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/otp-input.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#otp-input · Library: https://promptium-jet.vercel.app
 
 Tags: css, form, input, code
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

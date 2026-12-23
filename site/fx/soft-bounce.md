@@ -2,11 +2,11 @@
 
 > Glossy pastel balls bouncing and colliding with real physics; hold the pointer to push them away.
 
-Source: https://promptium.vercel.app/fx/soft-bounce.md · Live demo: https://promptium.vercel.app/fx/run.html#soft-bounce · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/soft-bounce.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#soft-bounce · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, physics, playful, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

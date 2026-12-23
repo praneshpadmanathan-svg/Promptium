@@ -2,11 +2,11 @@
 
 > A wave of boldness travels through a word, each letter swelling from light to black weight and back.
 
-Source: https://promptium.vercel.app/fx/weight-wave.md · Live demo: https://promptium.vercel.app/fx/run.html#weight-wave · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/weight-wave.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#weight-wave · Library: https://promptium-jet.vercel.app
 
 Tags: text, variable-font, letters, google-fonts
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

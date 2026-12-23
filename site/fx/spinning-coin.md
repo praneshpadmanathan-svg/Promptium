@@ -2,11 +2,11 @@
 
 > A gold coin with real edge thickness spins in 3D over a shadow that narrows as it turns edge-on.
 
-Source: https://promptium.vercel.app/fx/spinning-coin.md · Live demo: https://promptium.vercel.app/fx/run.html#spinning-coin · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/spinning-coin.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#spinning-coin · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, coin, spin
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

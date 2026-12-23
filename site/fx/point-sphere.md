@@ -2,11 +2,11 @@
 
 > A sphere made of hundreds of points, turning slowly with a gentle breathing ripple.
 
-Source: https://promptium.vercel.app/fx/point-sphere.md · Live demo: https://promptium.vercel.app/fx/run.html#point-sphere · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/point-sphere.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#point-sphere · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, 3d, minimal
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

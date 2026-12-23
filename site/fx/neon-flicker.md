@@ -2,11 +2,11 @@
 
 > A neon sign that hums with glow and stutters now and then.
 
-Source: https://promptium.vercel.app/fx/neon-flicker.md · Live demo: https://promptium.vercel.app/fx/run.html#neon-flicker · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/neon-flicker.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#neon-flicker · Library: https://promptium-jet.vercel.app
 
 Tags: text, typography, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

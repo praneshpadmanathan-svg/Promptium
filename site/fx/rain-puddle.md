@@ -2,11 +2,11 @@
 
 > Raindrops landing on a dark puddle, each sending out a fading ring. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/rain-puddle.md · Live demo: https://promptium.vercel.app/fx/run.html#rain-puddle · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/rain-puddle.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#rain-puddle · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, water, calm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Glowing filaments crawl from a bright core to the glass; the pointer draws them in.
 
-Source: https://promptium.vercel.app/fx/plasma-globe.md · Live demo: https://promptium.vercel.app/fx/run.html#plasma-globe · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/plasma-globe.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#plasma-globe · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, electric, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

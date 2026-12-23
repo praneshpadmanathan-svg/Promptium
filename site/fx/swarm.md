@@ -2,11 +2,11 @@
 
 > A buzzing swarm that circles a moving target, or the pointer, never quite settling.
 
-Source: https://promptium.vercel.app/fx/swarm.md · Live demo: https://promptium.vercel.app/fx/run.html#swarm · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/swarm.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#swarm · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, nature, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

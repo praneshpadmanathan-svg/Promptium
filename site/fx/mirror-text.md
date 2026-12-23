@@ -2,11 +2,11 @@
 
 > A softly floating headline with a blurred reflection that fades into a glossy floor line.
 
-Source: https://promptium.vercel.app/fx/mirror-text.md · Live demo: https://promptium.vercel.app/fx/run.html#mirror-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/mirror-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#mirror-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, reflection, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

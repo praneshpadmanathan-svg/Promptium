@@ -2,11 +2,11 @@
 
 > Warm points of light wandering and blinking in the dark.
 
-Source: https://promptium.vercel.app/fx/fireflies.md · Live demo: https://promptium.vercel.app/fx/run.html#fireflies · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/fireflies.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#fireflies · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, nature, glow
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

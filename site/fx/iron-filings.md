@@ -2,11 +2,11 @@
 
 > Iron filings on paper turn to line up with the field of two magnets; the pointer moves one.
 
-Source: https://promptium.vercel.app/fx/iron-filings.md · Live demo: https://promptium.vercel.app/fx/run.html#iron-filings · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/iron-filings.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#iron-filings · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, physics, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

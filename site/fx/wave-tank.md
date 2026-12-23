@@ -2,11 +2,11 @@
 
 > Three wave sources circle each other, their ripples crossing into shifting patterns. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/wave-tank.md · Live demo: https://promptium.vercel.app/fx/run.html#wave-tank · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/wave-tank.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#wave-tank · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, water, physics
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

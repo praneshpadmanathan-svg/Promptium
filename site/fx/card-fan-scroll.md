@@ -2,11 +2,11 @@
 
 > A pinned stack of cards fans out into an arc as you scroll down and gathers back together as you scroll up.
 
-Source: https://promptium.vercel.app/fx/card-fan-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#card-fan-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/card-fan-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#card-fan-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, cards, sticky, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A still night sky full of stars that twinkle at their own pace. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/starfield-shader.md · Live demo: https://promptium.vercel.app/fx/run.html#starfield-shader · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/starfield-shader.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#starfield-shader · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, space, calm
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

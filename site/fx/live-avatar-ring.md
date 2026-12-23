@@ -2,11 +2,11 @@
 
 > An avatar inside a slowly rotating gradient ring with a pulsing halo and a LIVE tag.
 
-Source: https://promptium.vercel.app/fx/live-avatar-ring.md · Live demo: https://promptium.vercel.app/fx/run.html#live-avatar-ring · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/live-avatar-ring.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#live-avatar-ring · Library: https://promptium-jet.vercel.app
 
 Tags: css, avatar, status, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

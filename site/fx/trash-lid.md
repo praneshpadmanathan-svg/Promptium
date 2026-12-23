@@ -2,11 +2,11 @@
 
 > The bin's lid tips open, a sheet drops inside, and the lid settles shut again.
 
-Source: https://promptium.vercel.app/fx/trash-lid.md · Live demo: https://promptium.vercel.app/fx/run.html#trash-lid · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/trash-lid.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#trash-lid · Library: https://promptium-jet.vercel.app
 
 Tags: css, icon, delete, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

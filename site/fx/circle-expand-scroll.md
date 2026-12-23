@@ -2,11 +2,11 @@
 
 > A small colored circle in a dark pinned scene grows with scrolling until it fills the screen and reveals a new scene.
 
-Source: https://promptium.vercel.app/fx/circle-expand-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#circle-expand-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/circle-expand-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#circle-expand-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, clip-path, transition, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

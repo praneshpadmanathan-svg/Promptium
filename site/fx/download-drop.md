@@ -2,11 +2,11 @@
 
 > The arrow dips and drops into the tray, the tray bounces, and a green checkmark draws itself in.
 
-Source: https://promptium.vercel.app/fx/download-drop.md · Live demo: https://promptium.vercel.app/fx/run.html#download-drop · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/download-drop.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#download-drop · Library: https://promptium-jet.vercel.app
 
 Tags: css, icon, download, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

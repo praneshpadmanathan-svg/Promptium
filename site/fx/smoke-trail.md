@@ -2,11 +2,11 @@
 
 > Soft wisps of smoke curl up from the pointer, drifting, widening and fading as they rise.
 
-Source: https://promptium.vercel.app/fx/smoke-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#smoke-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/smoke-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#smoke-trail · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, smoke, trail
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

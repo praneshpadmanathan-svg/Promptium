@@ -2,11 +2,11 @@
 
 > On hover the button lifts and two outline layers fan out behind it, like a stack of cards.
 
-Source: https://promptium.vercel.app/fx/stacked-layers.md · Live demo: https://promptium.vercel.app/fx/run.html#stacked-layers · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/stacked-layers.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#stacked-layers · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

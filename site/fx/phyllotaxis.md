@@ -2,11 +2,11 @@
 
 > Seeds placed by the golden angle form sunflower spirals that slowly twist and reform.
 
-Source: https://promptium.vercel.app/fx/phyllotaxis.md · Live demo: https://promptium.vercel.app/fx/run.html#phyllotaxis · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/phyllotaxis.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#phyllotaxis · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, math, nature
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

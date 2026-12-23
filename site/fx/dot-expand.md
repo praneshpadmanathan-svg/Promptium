@@ -2,11 +2,11 @@
 
 > A small dot beside the label swells to flood the whole button, flipping the text color as it spreads.
 
-Source: https://promptium.vercel.app/fx/dot-expand.md · Live demo: https://promptium.vercel.app/fx/run.html#dot-expand · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/dot-expand.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#dot-expand · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

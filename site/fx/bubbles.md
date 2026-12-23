@@ -2,11 +2,11 @@
 
 > Clear soap bubbles rising and wobbling, with a soft highlight.
 
-Source: https://promptium.vercel.app/fx/bubbles.md · Live demo: https://promptium.vercel.app/fx/run.html#bubbles · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/bubbles.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#bubbles · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, water, playful
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

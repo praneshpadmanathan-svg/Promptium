@@ -2,11 +2,11 @@
 
 > Serif lines soak into paper from a blurry, wavering blot and settle into crisp ink, then fade and repeat.
 
-Source: https://promptium.vercel.app/fx/ink-bleed.md · Live demo: https://promptium.vercel.app/fx/run.html#ink-bleed · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/ink-bleed.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#ink-bleed · Library: https://promptium-jet.vercel.app
 
 Tags: text, svg-filter, serif, entrance
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

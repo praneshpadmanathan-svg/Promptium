@@ -2,11 +2,11 @@
 
 > The pointer spells a word as it moves, laying letters along its path that tilt with the direction and drift away.
 
-Source: https://promptium.vercel.app/fx/letter-trail.md · Live demo: https://promptium.vercel.app/fx/run.html#letter-trail · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/letter-trail.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#letter-trail · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, text, trail
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Fine threads stretch from the top and bottom edges to the pointer, weaving a shifting string-art fan.
 
-Source: https://promptium.vercel.app/fx/string-art.md · Live demo: https://promptium.vercel.app/fx/run.html#string-art · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/string-art.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#string-art · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, lines, generative
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

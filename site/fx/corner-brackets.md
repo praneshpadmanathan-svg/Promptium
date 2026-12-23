@@ -2,11 +2,11 @@
 
 > Four corner brackets float outside the label and close in on hover until they join into a frame.
 
-Source: https://promptium.vercel.app/fx/corner-brackets.md · Live demo: https://promptium.vercel.app/fx/run.html#corner-brackets · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/corner-brackets.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#corner-brackets · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A tactile dial with a ring of ticks that light up as you drag it, like a hardware volume knob.
 
-Source: https://promptium.vercel.app/fx/rotary-knob.md · Live demo: https://promptium.vercel.app/fx/run.html#rotary-knob · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/rotary-knob.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#rotary-knob · Library: https://promptium-jet.vercel.app
 
 Tags: css, knob, dial, slider
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

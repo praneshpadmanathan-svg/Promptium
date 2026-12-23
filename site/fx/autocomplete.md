@@ -2,11 +2,11 @@
 
 > A search field whose suggestion list unfolds under it as you type, bolding the matched letters and moving the highlight.
 
-Source: https://promptium.vercel.app/fx/autocomplete.md · Live demo: https://promptium.vercel.app/fx/run.html#autocomplete · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/autocomplete.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#autocomplete · Library: https://promptium-jet.vercel.app
 
 Tags: css, search, autocomplete, form
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

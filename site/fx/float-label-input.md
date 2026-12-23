@@ -2,11 +2,11 @@
 
 > A text field whose placeholder label glides up and shrinks into a caption when the field is focused or filled.
 
-Source: https://promptium.vercel.app/fx/float-label-input.md · Live demo: https://promptium.vercel.app/fx/run.html#float-label-input · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/float-label-input.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#float-label-input · Library: https://promptium-jet.vercel.app
 
 Tags: css, form, input, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

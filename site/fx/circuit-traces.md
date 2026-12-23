@@ -2,11 +2,11 @@
 
 > Glowing circuit traces grow across a dark board, ending in pads, then slowly fade.
 
-Source: https://promptium.vercel.app/fx/circuit-traces.md · Live demo: https://promptium.vercel.app/fx/run.html#circuit-traces · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/circuit-traces.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#circuit-traces · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, background, tech, generative
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

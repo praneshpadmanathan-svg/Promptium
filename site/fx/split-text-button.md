@@ -2,11 +2,11 @@
 
 > The label rolls up and is replaced by a copy rolling in from below.
 
-Source: https://promptium.vercel.app/fx/split-text-button.md · Live demo: https://promptium.vercel.app/fx/run.html#split-text-button · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/split-text-button.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#split-text-button · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Raindrops slide down a misted window over blurred city lights; drag to wipe the glass.
 
-Source: https://promptium.vercel.app/fx/rain-on-glass.md · Live demo: https://promptium.vercel.app/fx/run.html#rain-on-glass · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/rain-on-glass.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#rain-on-glass · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, weather, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

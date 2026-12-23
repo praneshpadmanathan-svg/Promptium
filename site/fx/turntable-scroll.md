@@ -2,11 +2,11 @@
 
 > A pinned 3D box turns a full circle as you scroll, with a caption for each side fading in as it faces you.
 
-Source: https://promptium.vercel.app/fx/turntable-scroll.md · Live demo: https://promptium.vercel.app/fx/run.html#turntable-scroll · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/turntable-scroll.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#turntable-scroll · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, 3d, product, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

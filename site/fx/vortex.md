@@ -2,11 +2,11 @@
 
 > Particles pulled into a whirlpool around the pointer, then flung back out.
 
-Source: https://promptium.vercel.app/fx/vortex.md · Live demo: https://promptium.vercel.app/fx/run.html#vortex · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/vortex.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#vortex · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, interactive, orbit
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

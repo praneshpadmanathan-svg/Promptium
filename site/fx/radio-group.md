@@ -2,11 +2,11 @@
 
 > A set of radio options where the selection grows into a filled dot.
 
-Source: https://promptium.vercel.app/fx/radio-group.md · Live demo: https://promptium.vercel.app/fx/run.html#radio-group · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/radio-group.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#radio-group · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

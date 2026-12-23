@@ -2,11 +2,11 @@
 
 > Rockets launch and burst into glittering shells of color.
 
-Source: https://promptium.vercel.app/fx/fireworks.md · Live demo: https://promptium.vercel.app/fx/run.html#fireworks · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/fireworks.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#fireworks · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, celebration, night
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

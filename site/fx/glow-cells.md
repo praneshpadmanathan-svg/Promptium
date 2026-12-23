@@ -2,11 +2,11 @@
 
 > Soft glowing cells that drift and pulse like light under the sea. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/glow-cells.md · Live demo: https://promptium.vercel.app/fx/run.html#glow-cells · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/glow-cells.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#glow-cells · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, organic, glow
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

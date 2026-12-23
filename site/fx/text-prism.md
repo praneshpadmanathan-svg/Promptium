@@ -2,11 +2,11 @@
 
 > A word inside a headline sits on a three-sided prism that tumbles to show the next word, pausing on each face.
 
-Source: https://promptium.vercel.app/fx/text-prism.md · Live demo: https://promptium.vercel.app/fx/run.html#text-prism · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/text-prism.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#text-prism · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, text, rotator
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > An open book whose right page lifts and turns over to the left in 3D, shading as it passes the spine.
 
-Source: https://promptium.vercel.app/fx/page-turn.md · Live demo: https://promptium.vercel.app/fx/run.html#page-turn · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/page-turn.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#page-turn · Library: https://promptium-jet.vercel.app
 
 Tags: css, 3d, book, page
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

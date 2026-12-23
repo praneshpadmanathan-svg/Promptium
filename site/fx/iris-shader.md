@@ -2,11 +2,11 @@
 
 > A close-up iris with radial fibers and a pupil that gently dilates. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/iris-shader.md · Live demo: https://promptium.vercel.app/fx/run.html#iris-shader · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/iris-shader.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#iris-shader · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, organic, macro
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

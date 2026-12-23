@@ -2,11 +2,11 @@
 
 > A circle of color bursts out from the center and fills the button.
 
-Source: https://promptium.vercel.app/fx/fill-from-center.md · Live demo: https://promptium.vercel.app/fx/run.html#fill-from-center · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/fill-from-center.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#fill-from-center · Library: https://promptium-jet.vercel.app
 
 Tags: css, hover, ui, button
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

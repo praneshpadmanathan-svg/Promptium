@@ -2,11 +2,11 @@
 
 > Deleting a row folds it away and raises a snackbar with a draining timer; Undo brings the row back.
 
-Source: https://promptium.vercel.app/fx/snackbar-undo.md · Live demo: https://promptium.vercel.app/fx/run.html#snackbar-undo · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/snackbar-undo.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#snackbar-undo · Library: https://promptium-jet.vercel.app
 
 Tags: css, snackbar, undo, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

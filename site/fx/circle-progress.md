@@ -2,11 +2,11 @@
 
 > A ring that fills up to 100 percent with a counting number in the middle.
 
-Source: https://promptium.vercel.app/fx/circle-progress.md · Live demo: https://promptium.vercel.app/fx/run.html#circle-progress · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/circle-progress.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#circle-progress · Library: https://promptium-jet.vercel.app
 
 Tags: css, loader, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

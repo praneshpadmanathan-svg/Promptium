@@ -2,11 +2,11 @@
 
 > The plane icon takes off and loops back in from the left while the label rolls from Send to Sent.
 
-Source: https://promptium.vercel.app/fx/paper-plane-send.md · Live demo: https://promptium.vercel.app/fx/run.html#paper-plane-send · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/paper-plane-send.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#paper-plane-send · Library: https://promptium-jet.vercel.app
 
 Tags: css, icon, send, hover
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

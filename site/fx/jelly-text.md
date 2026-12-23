@@ -2,11 +2,11 @@
 
 > Letters squash and stretch like jelly in a quick ripple, then rest before the next wobble.
 
-Source: https://promptium.vercel.app/fx/jelly-text.md · Live demo: https://promptium.vercel.app/fx/run.html#jelly-text · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/jelly-text.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#jelly-text · Library: https://promptium-jet.vercel.app
 
 Tags: text, playful, css-only, letters
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

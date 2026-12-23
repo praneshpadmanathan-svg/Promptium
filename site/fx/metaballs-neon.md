@@ -2,11 +2,11 @@
 
 > Glowing neon blobs that merge into one another as they drift. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/metaballs-neon.md · Live demo: https://promptium.vercel.app/fx/run.html#metaballs-neon · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/metaballs-neon.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#metaballs-neon · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, neon, metaballs
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

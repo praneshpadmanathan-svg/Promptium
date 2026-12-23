@@ -2,11 +2,11 @@
 
 > Chunky letters with a long stacked shadow, like a retro poster.
 
-Source: https://promptium.vercel.app/fx/extrude-3d.md · Live demo: https://promptium.vercel.app/fx/run.html#extrude-3d · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/extrude-3d.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#extrude-3d · Library: https://promptium-jet.vercel.app
 
 Tags: text, typography, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

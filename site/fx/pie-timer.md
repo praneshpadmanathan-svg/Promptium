@@ -2,11 +2,11 @@
 
 > A pie wedge sweeps around a circle like a countdown timer, fades out, and starts again.
 
-Source: https://promptium.vercel.app/fx/pie-timer.md · Live demo: https://promptium.vercel.app/fx/run.html#pie-timer · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/pie-timer.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#pie-timer · Library: https://promptium-jet.vercel.app
 
 Tags: loader, timer, conic, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

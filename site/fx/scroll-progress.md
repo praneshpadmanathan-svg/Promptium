@@ -2,11 +2,11 @@
 
 > A thin progress bar at the top of the page that fills as you read.
 
-Source: https://promptium.vercel.app/fx/scroll-progress.md · Live demo: https://promptium.vercel.app/fx/run.html#scroll-progress · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/scroll-progress.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#scroll-progress · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, js, css
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

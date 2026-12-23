@@ -2,11 +2,11 @@
 
 > A row of pendulums with slightly different lengths drift in and out of beautiful waves.
 
-Source: https://promptium.vercel.app/fx/pendulum-wave.md · Live demo: https://promptium.vercel.app/fx/run.html#pendulum-wave · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/pendulum-wave.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#pendulum-wave · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, physics, minimal
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

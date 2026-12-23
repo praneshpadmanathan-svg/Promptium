@@ -2,11 +2,11 @@
 
 > A slanted divider glides across the screen, flipping the word and background between dark and light.
 
-Source: https://promptium.vercel.app/fx/duotone-split.md · Live demo: https://promptium.vercel.app/fx/run.html#duotone-split · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/duotone-split.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#duotone-split · Library: https://promptium-jet.vercel.app
 
 Tags: text, clip-path, css-only, hero
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A rounded, friendly old-style serif headline over a clean geometric sans for body text.
 
-Source: https://promptium.vercel.app/fx/font-young-serif.md · Live demo: https://promptium.vercel.app/fx/run.html#font-young-serif · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-young-serif.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-young-serif · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

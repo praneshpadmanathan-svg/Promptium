@@ -2,11 +2,11 @@
 
 > Words light up one at a time under a sliding pill, like live captions following speech.
 
-Source: https://promptium.vercel.app/fx/caption-highlight.md · Live demo: https://promptium.vercel.app/fx/run.html#caption-highlight · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/caption-highlight.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#caption-highlight · Library: https://promptium-jet.vercel.app
 
 Tags: text, captions, js, highlight
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > Chunky pixel lettering for game sites and retro arcade vibes.
 
-Source: https://promptium.vercel.app/fx/font-pixel.md · Live demo: https://promptium.vercel.app/fx/run.html#font-pixel · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/font-pixel.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#font-pixel · Library: https://promptium-jet.vercel.app
 
 Tags: typography, google-fonts, pairing
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

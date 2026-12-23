@@ -2,11 +2,11 @@
 
 > A living maze like a reaction-diffusion pattern, slowly rewriting itself. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/turing-pattern.md · Live demo: https://promptium.vercel.app/fx/run.html#turing-pattern · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/turing-pattern.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#turing-pattern · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, organic, pattern
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

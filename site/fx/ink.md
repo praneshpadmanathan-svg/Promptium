@@ -2,11 +2,11 @@
 
 > Dark ink blooming and curling through clear water. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/ink.md · Live demo: https://promptium.vercel.app/fx/run.html#ink · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/ink.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#ink · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, organic, monochrome
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

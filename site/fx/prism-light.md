@@ -2,11 +2,11 @@
 
 > A white beam enters a glass prism and fans out into a soft spectrum. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/prism-light.md · Live demo: https://promptium.vercel.app/fx/run.html#prism-light · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/prism-light.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#prism-light · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, light, rainbow
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

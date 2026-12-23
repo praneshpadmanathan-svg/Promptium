@@ -2,11 +2,11 @@
 
 > A feathered mask sweeps left to right, revealing a headline and its subline with a soft edge.
 
-Source: https://promptium.vercel.app/fx/soft-wipe.md · Live demo: https://promptium.vercel.app/fx/run.html#soft-wipe · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/soft-wipe.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#soft-wipe · Library: https://promptium-jet.vercel.app
 
 Tags: text, mask, css-only, entrance
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A word assembled from hundreds of particles that scatter from the pointer.
 
-Source: https://promptium.vercel.app/fx/magnet-text-particles.md · Live demo: https://promptium.vercel.app/fx/run.html#magnet-text-particles · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/magnet-text-particles.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#magnet-text-particles · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, text, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

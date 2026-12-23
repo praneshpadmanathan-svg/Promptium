@@ -2,11 +2,11 @@
 
 > A shower of hot sparks spraying out, falling under gravity and skipping off the floor.
 
-Source: https://promptium.vercel.app/fx/spark-shower.md · Live demo: https://promptium.vercel.app/fx/run.html#spark-shower · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/spark-shower.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#spark-shower · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, particles, fire, physics
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

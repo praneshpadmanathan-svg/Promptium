@@ -2,11 +2,11 @@
 
 > Rounded squares expanding outward one inside another.
 
-Source: https://promptium.vercel.app/fx/ripple-loader.md · Live demo: https://promptium.vercel.app/fx/run.html#ripple-loader · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/ripple-loader.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#ripple-loader · Library: https://promptium-jet.vercel.app
 
 Tags: css, loader, ui
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

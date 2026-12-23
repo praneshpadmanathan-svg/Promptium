@@ -2,11 +2,11 @@
 
 > A field of short needles that all turn to point at the pointer, growing brighter and longer as it nears.
 
-Source: https://promptium.vercel.app/fx/compass-field.md · Live demo: https://promptium.vercel.app/fx/run.html#compass-field · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/compass-field.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#compass-field · Library: https://promptium-jet.vercel.app
 
 Tags: canvas, cursor, field, interactive
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

@@ -2,11 +2,11 @@
 
 > A hand-drawn brush stroke draws itself beneath one key word, holds, then fades and redraws.
 
-Source: https://promptium.vercel.app/fx/underline-swash.md · Live demo: https://promptium.vercel.app/fx/run.html#underline-swash · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/underline-swash.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#underline-swash · Library: https://promptium-jet.vercel.app
 
 Tags: text, svg, underline, css-only
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

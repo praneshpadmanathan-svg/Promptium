@@ -2,11 +2,11 @@
 
 > A stage pins in place while three feature steps scroll by, the visual card changing color and shape for each step.
 
-Source: https://promptium.vercel.app/fx/pinned-showcase.md · Live demo: https://promptium.vercel.app/fx/run.html#pinned-showcase · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/pinned-showcase.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#pinned-showcase · Library: https://promptium-jet.vercel.app
 
 Tags: scroll, sticky, features, js
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 

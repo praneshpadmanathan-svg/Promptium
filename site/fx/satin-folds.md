@@ -2,11 +2,11 @@
 
 > Soft satin fabric folding and catching the light in long, smooth highlights. WebGL, one fragment shader.
 
-Source: https://promptium.vercel.app/fx/satin-folds.md · Live demo: https://promptium.vercel.app/fx/run.html#satin-folds · Library: https://promptium.vercel.app
+Source: https://promptium-jet.vercel.app/fx/satin-folds.md · Live demo: https://promptium-jet.vercel.app/fx/run.html#satin-folds · Library: https://promptium-jet.vercel.app
 
 Tags: webgl, shader, fabric, premium
 
-License: MIT (free for personal and commercial use). See https://promptium.vercel.app/legal.html
+License: MIT (free for personal and commercial use). See https://promptium-jet.vercel.app/legal.html
 
 ## Instructions for the AI implementing this
 
