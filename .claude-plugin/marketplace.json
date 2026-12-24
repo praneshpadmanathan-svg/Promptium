@@ -3,6 +3,9 @@
   "owner": {
     "name": "Pranesh"
   },
+  "metadata": {
+    "description": "A free Claude skill with 993 web effects and 12 animated site themes for building premium websites."
+  },
   "plugins": [
     {
       "name": "website-builder",
