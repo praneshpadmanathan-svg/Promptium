@@ -1,0 +1,23 @@
+name: Broken effect or bug
+description: Something doesn't look or work right
+labels: [bug]
+body:
+  - type: input
+    id: effect
+    attributes:
+      label: Effect or theme name
+      placeholder: e.g. Aurora, Event Horizon
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you see, and what you expected. A screenshot or recording helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Chrome 131 on Windows 11

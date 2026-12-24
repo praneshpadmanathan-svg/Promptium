@@ -1,0 +1,16 @@
+name: Effect or theme request
+description: Suggest a new effect, theme or category
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do?
+      description: Describe the effect or site theme. Links to reference videos or GIFs are welcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Backgrounds, Shaders, Particles, Cursor & Trails, Text, Fonts, Buttons & Hover, Cards, Navigation & Menus, Page Transitions, Forms & Inputs, Image & Media, Charts & Data, Loaders, 3D, Scroll, Theme (whole site), Not sure]

@@ -1,10 +1,30 @@
-# Claude Website Builder
+<p align="center"><img src="docs/banner.png" alt="Promptium: premium web effects for Claude" width="100%"></p>
 
-**A free Claude skill that builds premium, animated websites.** 993 ready-made web effects and 12 complete animated site themes, written so Claude (or any AI) can drop them into your project.
+<h1 align="center">Promptium · Claude Website Builder skill</h1>
 
-[Live gallery](https://promptium-jet.vercel.app) · [Download the skill](https://promptium-jet.vercel.app/website-builder-skill.zip) · MIT licensed
+<p align="center"><b>A free Claude skill that makes every website Claude builds look premium.</b><br>993 tested web effects, 12 complete animated site themes, and a design guide that teaches Claude to pick only what looks best.</p>
 
-Ask Claude for "a landing page for my bakery with a premium feel" or "add a magnetic hover to these buttons", and the skill gives it real, tested code instead of the same generic fade-in.
+<p align="center">
+<a href="https://promptium-jet.vercel.app"><img alt="Live gallery" src="https://img.shields.io/badge/live%20gallery-promptium-d4a85a?style=flat-square"></a>
+<img alt="Effects" src="https://img.shields.io/badge/effects-993-111?style=flat-square">
+<img alt="Themes" src="https://img.shields.io/badge/themes-12-111?style=flat-square">
+<a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
+<img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill%20%2B%20plugin-c96442?style=flat-square">
+<img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-111?style=flat-square">
+</p>
+
+<p align="center"><a href="https://promptium-jet.vercel.app">Live gallery</a> · <a href="https://promptium-jet.vercel.app/website-builder-skill.zip">Download the skill</a> · <a href="#install">Install</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
+
+<p align="center"><img src="docs/demo.gif" alt="Promptium effects playing" width="300"> &nbsp; <img src="docs/ai-link.gif" alt="Copying an AI link for an effect" width="300"></p>
+
+Ask Claude for "a landing page for my bakery" and, with this skill installed, it picks a fitting theme or a signature effect, a matching headline style, one consistent button hover and scroll reveal, and leaves out the rest. No more generic fade-ins.
+
+## How Claude uses it
+
+1. Reads your brief and picks a mood (luxury, tech, playful, editorial, calm, utility).
+2. Starts from a matching theme, or chooses 4 to 6 effects that work together, using the built-in design guide.
+3. Rebuilds them in your stack (React, Next.js, Vue, Svelte, Astro or plain HTML) with your colours and content.
+4. Tells you what it used and offers alternatives.
 
 ## What's inside
 
@@ -24,8 +44,8 @@ Ask Claude for "a landing page for my bakery with a premium feel" or "add a magn
 
 **Claude Code**
 ```
-/plugin marketplace add praneshpadmanathan-svg/claude-website-builder
-/plugin install website-builder@claude-website-builder
+/plugin marketplace add praneshpadmanathan-svg/promptium-claude-skill
+/plugin install website-builder@promptium
 ```
 Or copy `skills/website-builder` into `~/.claude/skills/`.
 
@@ -34,12 +54,16 @@ Every effect also has an AI-readable page, for example `https://promptium-jet.ve
 
 ## Repo layout
 
-- `skills/website-builder/` — the skill: `SKILL.md`, a catalog per category in `references/`, every effect in `effects/`, every theme in `themes/`
+- `skills/website-builder/` — the skill: `SKILL.md`, the design guide and a catalog per category in `references/`, every effect in `effects/`, every theme in `themes/`
 - `.claude-plugin/` — Claude Code plugin and marketplace files
 - `site/` — the live gallery (served by Vercel)
 - `src/` — the source of every effect and theme, plus `build.py`, which builds the site and the skill
 
 Rebuild everything: `cd src && ORIGIN=https://promptium-jet.vercel.app python3 build.py ../site`
+
+## Contributing
+
+New effects, themes and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are in the [changelog](CHANGELOG.md).
 
 ## License
 

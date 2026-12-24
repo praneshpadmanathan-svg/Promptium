@@ -124,7 +124,7 @@ idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
 open(os.path.join(OUT, "library.html"), "w").write(idx)
 home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read()
 home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
-            .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else "").replace("__SKILL_URL__", skill_build.REPO_URL if False else "https://github.com/praneshpadmanathan-svg/claude-website-builder"))
+            .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else "").replace("__SKILL_URL__", skill_build.REPO_URL if False else "https://github.com/praneshpadmanathan-svg/promptium-claude-skill"))
 open(os.path.join(OUT, "index.html"), "w").write(home)
 pass  # pricing page retired: everything is free
 # ---- social preview image on every page ----
