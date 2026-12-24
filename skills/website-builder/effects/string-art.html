@@ -1,0 +1,15 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0b0d}canvas{display:block;width:100vw;height:100vh;touch-action:none}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=innerWidth,H=innerHeight,mx=W/2,my=H/2,auto=true,down=false;
+function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);if(typeof onSize==='function')onSize()}
+addEventListener('pointermove',e=>{auto=false;mx=e.clientX;my=e.clientY});addEventListener('pointerdown',e=>{down=true;mx=e.clientX;my=e.clientY});addEventListener('pointerup',()=>down=false);
+function pt(t){if(!auto)return;const s=RM?.25:1;mx=W/2+Math.sin(t*.0011*s)*W*.32+Math.sin(t*.0029*s)*W*.05;my=H/2+Math.sin(t*.0017*s+1)*H*.28}
+const GAP=18;
+function frame(){x.clearRect(0,0,W,H);x.lineWidth=1;x.globalCompositeOperation='lighter';
+ for(let px=0;px<=W;px+=GAP){const u=px/W;x.strokeStyle=`hsla(${200+u*80},85%,62%,.16)`;x.beginPath();x.moveTo(px,0);x.quadraticCurveTo((px+mx)/2,my*.35,mx,my);x.stroke();
+  x.strokeStyle=`hsla(${280-u*80},85%,62%,.16)`;x.beginPath();x.moveTo(px,H);x.quadraticCurveTo((px+mx)/2,my+(H-my)*.65,mx,my);x.stroke()}
+ x.globalCompositeOperation='source-over';x.fillStyle='#fff';x.beginPath();x.arc(mx,my,3,0,7);x.fill()}
+addEventListener('resize',size);size();(function L(t){pt(t);frame(t);requestAnimationFrame(L)})(0);
+</script>

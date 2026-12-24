@@ -1,0 +1,13 @@
+<svg width="0" height="0" style="position:absolute"><filter id="ink" x="-20%" y="-40%" width="140%" height="180%">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/>
+<feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"><animate attributeName="scale" dur="6s" repeatCount="indefinite" values="46;0;0;46" keyTimes="0;.42;.82;1" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.7 0 .84 0"/></feDisplacementMap>
+<feGaussianBlur stdDeviation="0"><animate attributeName="stdDeviation" dur="6s" repeatCount="indefinite" values="5;0;0;5" keyTimes="0;.42;.82;1" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.7 0 .84 0"/></feGaussianBlur></filter></svg>
+<div class="w"><h1>Slow ink,<br>quiet pages.</h1><p>Words settle into the paper.</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f4f1ea;color:#1c1a17;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+h1{margin:0;font-size:12vmin;letter-spacing:-.045em;font-weight:700;text-align:center}h1{font-size:10vmin;font-family:Georgia,'Times New Roman',serif;font-weight:700;line-height:1.02;letter-spacing:-.02em}p{text-align:center;margin:3vmin 0 0;font:italic 3vmin Georgia,serif;color:#6b645a}.w{filter:url(#ink);animation:o 6s infinite}@keyframes o{0%{opacity:0}30%,82%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('animate').forEach(a=>a.remove());
+</script>

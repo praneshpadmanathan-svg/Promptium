@@ -1,0 +1,93 @@
+# Backgrounds (91 effects)
+
+- `effects/aurora.html` · **Aurora** · Soft, slow-moving blurred color fields, like northern lights behind glass. · _gradient, ambient, css-only, hero_
+- `effects/starfield-warp.html` · **Starfield Warp** · Stars streak toward the viewer from a vanishing point. Speeds up while the pointer is held down. · _canvas, space, particles, hero_
+- `effects/dot-wave.html` · **Dot Grid Wave** · A calm field of dots that ripples like water, with a bulge that follows the pointer. · _canvas, grid, interactive, minimal_
+- `effects/constellation.html` · **Constellation** · Drifting points that link with hairlines when close, and reach toward the pointer. · _canvas, particles, network, tech_
+- `effects/liquid-shader.html` · **Liquid Gradient** · A WebGL shader of slowly folding liquid color. Smooth on any screen size, one draw call. · _webgl, shader, gradient, hero_
+- `effects/retro-grid.html` · **Horizon Grid** · An endless perspective grid rolling toward a glowing horizon. Pure CSS. · _css-only, 3d, synthwave, grid_
+- `effects/code-rain.html` · **Code Rain** · Columns of falling glyphs with bright leading characters and long fading tails. · _canvas, text, cyber, loop_
+- `effects/bokeh.html` · **Bokeh Lights** · Out-of-focus circles of warm light floating upward, like a city at night through a lens. · _canvas, ambient, warm, particles_
+- `effects/film-grain.html` · **Film Grain** · A subtle animated noise overlay that makes flat colors and gradients feel photographic. · _overlay, texture, canvas, subtle_
+- `effects/mesh-gradient.html` · **Mesh Gradient** · Four soft radial color pools slowly shifting position, the modern hero backdrop. · _css, pattern, background_
+- `effects/diagonal-stripes.html` · **Moving Stripes** · Bold diagonal stripes sliding endlessly, like a construction barrier or progress bar. · _css, pattern, background_
+- `effects/dot-pattern.html` · **Dot Matrix** · A fine dot pattern fading toward the edges, the classic subtle tech background. · _css, pattern, background_
+- `effects/grid-lines.html` · **Blueprint Grid** · A fine blueprint grid with major and minor lines, drifting slowly. · _css, pattern, background_
+- `effects/conic-burst.html` · **Sunburst** · Rays of alternating color radiating from the center and turning slowly. · _css, pattern, background_
+- `effects/checker.html` · **Sliding Checker** · A two-tone checkerboard pattern sliding diagonally. · _css, pattern, background_
+- `effects/waves-svg.html` · **Layered Waves** · Three translucent SVG waves rolling at different speeds along the bottom. · _css, pattern, background_
+- `effects/blobs-bg.html` · **Floating Blobs** · Large soft-edged color blobs floating behind content, perfect for landing pages. · _css, pattern, background_
+- `effects/glass-cards.html` · **Glassmorphism** · Frosted glass panels floating over vivid color, with light borders. · _css, pattern, background_
+- `effects/noise-gradient-css.html` · **Spotlight Gradient** · A dark backdrop with a single soft beam of light from above, very product-launch. · _css, pattern, background_
+- `effects/isometric-cubes.html` · **Isometric Cubes** · A tiled pattern of isometric cubes made from pure CSS gradients. · _css, pattern, background_
+- `effects/zigzag.html` · **Zigzag** · A playful chevron pattern marching sideways. · _css, pattern, background_
+- `effects/gradient-cycle.html` · **Hue Cycle** · A full-screen gradient that slowly cycles through the whole color wheel. · _css, pattern, background_
+- `effects/sky-day-night.html` · **Day to Night Sky** · A sky that slowly moves from day to sunset to night and back, with a sun crossing it. · _css, pattern, background_
+- `effects/scanlines.html` · **CRT Scanlines** · A retro CRT screen look with scanlines, flicker and a glowing vignette. · _css, pattern, background_
+- `effects/topo-lines.html` · **Topographic** · Concentric contour lines like a map, slowly shifting. Pure CSS. · _css, pattern, background_
+- `effects/conic-aura.html` · **Conic Aura** · A blurred ring of spectrum color slowly turning behind a dark center, like a product reveal. · _css, background_
+- `effects/grain-wash.html` · **Grain Wash** · Soft pastel color pools under a fine film grain, drifting like a printed poster. · _css, background_
+- `effects/tile-wave.html` · **Tile Wave** · A grid of rounded tiles lit by a slow diagonal wave of light. · _css, background_
+- `effects/soft-columns.html` · **Soft Columns** · Rows of translucent gradient columns rising and falling like a calm equalizer. · _css, background_
+- `effects/sonar.html` · **Sonar** · Thin rings expanding from the center in a slow, steady pulse. · _css, background_
+- `effects/linen-light.html` · **Linen Light** · A woven linen texture with a soft band of light sliding across it. · _css, background_
+- `effects/goo-field.html` · **Goo Field** · Soft violet blobs that stretch and merge with a gooey liquid edge. · _css, background_
+- `effects/drifting-stars.html` · **Drifting Stars** · Three layers of stars drifting upward at different speeds for quiet depth. · _css, background_
+- `effects/pastel-sky.html` · **Pastel Sky** · Soft white clouds drifting across a pink and blue evening sky. · _css, background_
+- `effects/gingham.html` · **Gingham** · A classic gingham check in soft red, sliding slowly on the diagonal. · _css, background_
+- `effects/terrazzo.html` · **Terrazzo** · Chips of colored stone scattered across a warm plaster surface, turning very slowly. · _css, background_
+- `effects/floating-shapes.html` · **Floating Shapes** · Playful rings, pills and triangles bobbing gently over a cream backdrop. · _css, background_
+- `effects/twisting-squares.html` · **Twisting Squares** · Nested rounded squares that twist in sequence, making a soft spiral tunnel. · _css, background_
+- `effects/stage-lights.html` · **Stage Lights** · Two warm and cool spotlights sweeping across a dark stage, crossing in the middle. · _css, background_
+- `effects/venetian-blinds.html` · **Venetian Blinds** · Window blinds that tilt open in a ripple to show a sunset gradient behind. · _css, background_
+- `effects/bauhaus-tiles.html` · **Bauhaus Tiles** · A grid of bold geometric tiles in muted colors, one turning at a time. · _css, background_
+- `effects/orbit-lines.html` · **Orbit Lines** · Concentric dashed orbits turning at different speeds around a small glowing sun. · _css, background_
+- `effects/grid-reveal.html` · **Grid Reveal** · A faint grid that lights up in a soft circle following the pointer, or wandering on its own. · _css, background, interactive_
+- `effects/sunset-bands.html` · **Sunset Bands** · Horizontal bands of blurred sunset color that slowly breathe and shift. · _css, background_
+- `effects/silk-threads.html` · **Silk Threads** · Dozens of fine colored threads flowing together like a ribbon in water. · _canvas, background, lines, generative_
+- `effects/circuit-traces.html` · **Circuit Traces** · Glowing circuit traces grow across a dark board, ending in pads, then slowly fade. · _canvas, background, tech, generative_
+- `effects/oscilloscope.html` · **Oscilloscope** · A glowing green trace dancing across a phosphor screen with a faint grid. · _canvas, background, retro, tech_
+- `effects/pixel-shimmer.html` · **Pixel Shimmer** · A field of soft pixels fading in and out under a slow wave of color. · _canvas, background, pixel, calm_
+- `effects/color-fog.html` · **Color Fog** · Thick, soft fog of pink and lavender light rolling slowly across the screen. · _canvas, background, soft, gradient_
+- `effects/ridge-lines.html` · **Ridge Lines** · Stacked white ridge lines that rise and fall in the middle, each hiding the one behind. · _canvas, background, minimal, data_
+- `effects/plaster-spotlight.html` · **Plaster Spotlight** · A single warm gallery spotlight washes a textured plaster wall, its cone swaying a touch and its pool of light breathing slowly. · _css, background, light, gallery, warm_
+- `effects/champagne-sheen.html` · **Champagne Sheen** · An ivory-to-champagne gradient with a broad satin highlight gliding across it and a soft glow drifting behind, under faint paper grain. · _css, background, gradient, luxury, light_
+- `effects/midnight-silk.html` · **Midnight Silk** · Midnight-blue silk sheen: blurred bands of steel and navy turn slowly against each other like light moving over a draped fabric. · _css, background, fabric, dark, luxury_
+- `effects/deco-shimmer.html` · **Deco Shimmer** · An Art Deco fan-scale pattern in fine gold line on black, with a slow band of light running across the metal. · _css, background, pattern, gold, art-deco_
+- `effects/showroom-sweep.html` · **Showroom Sweep** · A dark brushed-metal panel where a soft specular sweep passes now and then, like light crossing a car in a showroom. · _css, background, metal, light, dark_
+- `effects/valley-mist.html` · **Valley Mist** · Dawn over layered blue hills, with long banks of mist drifting between the ridges at different speeds. · _css, background, landscape, atmosphere, calm_
+- `effects/wall-washers.html` · **Wall Washers** · Five ceiling downlights throw soft scallops of light down a dark wall, each one slowly swelling and dimming in turn. · _css, background, light, architecture, warm_
+- `effects/window-light.html` · **Window Light** · A four-pane patch of afternoon sun slides slowly across a dim room, stretching and warming in colour as it goes. · _css, background, light, interior, warm_
+- `effects/pinstripe-sheen.html` · **Pinstripe Sheen** · Navy twill with fine chalk pinstripes and a soft sheen of light that follows the pointer across the cloth. · _css, background, fabric, interactive, tailoring_
+- `effects/horizon-line.html` · **Horizon Line** · A minimal night hero: one thin, luminous horizon line glowing gold between a dark sky and its faint reflection. · _css, background, minimal, light, hero_
+- `effects/lantern-glow.html` · **Lantern Glow** · Paper lanterns at different depths hang in a warm dusk, bobbing slightly and breathing light, the far ones soft and out of focus. · _css, background, light, warm, festive_
+- `effects/backlit-perforation.html` · **Backlit Perforation** · A dark perforated metal screen with warm and cool lights moving slowly behind it, glowing through thousands of tiny holes. · _css, background, architecture, light, pattern_
+- `effects/reeded-glass.html` · **Reeded Glass** · Soft colour moving behind a pane of fluted, reeded glass that breaks it into gentle vertical bands. · _css, background, glass, gradient, interior_
+- `effects/raw-concrete.html` · **Raw Concrete** · Board-formed architectural concrete with tie holes and faint joints, raked by low sunlight that drifts slowly across it. · _css, background, architecture, texture, light_
+- `effects/damask-sheen.html` · **Damask Sheen** · Tone-on-tone plum damask, the woven motif appearing only where a slow band of light rolls over the silk. · _css, background, fabric, pattern, luxury_
+- `effects/brass-inlay.html` · **Brass Inlay** · Dark walnut set with a grid of fine brass inlay, small glints of light travelling along the metal lines. · _css, background, gold, pattern, interior_
+- `effects/mother-of-pearl.html` · **Mother of Pearl** · Soft pearlescent pinks, mints and lavenders turning slowly under white highlights and the faint growth lines of nacre. · _css, background, iridescent, soft, luxury_
+- `effects/light-pillars.html` · **Light Pillars** · Tall slanted beams of light hang in a hazy dark hall, each fading in and out on its own slow rhythm. · _css, background, light, atmosphere, dark_
+- `effects/aperture-bokeh.html` · **Aperture Bokeh** · Out-of-focus city lights rendered as six-bladed aperture bokeh, drifting slowly while the focus breathes in and out. · _canvas, background, bokeh, lens, night_
+- `effects/star-chart.html` · **Star Chart** · A celestial chart in navy and gold: faint coordinate rings turn slowly while invented constellations are drawn star to star, then fade. · _canvas, background, night, stars, gold_
+- `effects/velvet-curtain.html` · **Velvet Curtain** · A deep red theatre curtain with heavy folds that sway gently, picked out by a soft spotlight that wanders across it. · _canvas, background, fabric, theatre, dark_
+- `effects/smoke-ribbons.html` · **Smoke Ribbons** · Three slow ribbons of soft smoke, one faintly warm, unfurl and overlap across a dark room. · _canvas, background, smoke, atmosphere, dark_
+- `effects/gold-mosaic.html` · **Gold Mosaic** · A wall of small gold glass tiles, each set at a slightly different angle, so a slowly moving light makes them glitter unevenly. · _canvas, background, gold, pattern, light_
+- `effects/moonpath.html` · **Moonpath** · A low moon over a calm night sea lays a long path of glints on the water, each one swelling and fading slowly. · _canvas, background, night, water, light_
+- `effects/dusk-velour.html` · **Dusk Velour** · A deep, dithered dusk gradient where three soft pools of plum, indigo and amber light drift slowly; built to sit behind a hero headline. WebGL, one fragment shader. · _webgl, shader, gradient, soft, hero_
+- `effects/pulse-grid-floor.html` · **Pulse Grid Floor** · A dark perspective grid floor scrolls toward a violet horizon glow while light packets race down its lanes toward the viewer. · _canvas, grid, perspective, hero, glow_
+- `effects/hero-mesh-glow.html` · **Hero Mesh Glow** · Five large colour pools of indigo, cyan and pink drift and blend additively under a fine dot grid that fades out toward the fold. · _canvas, gradient, mesh, hero, ambient_
+- `effects/grid-beams.html` · **Grid Beams** · Comet-like beams of light shoot along the lines of a faint square grid, vertically and horizontally, behind a vignetted hero. · _css, grid, beams, hero, js_
+- `effects/cursor-dot-spotlight.html` · **Dot Matrix Spotlight** · A faint dot matrix lights up in an indigo-to-cyan gradient wherever the pointer hovers, with a soft halo, behind a frosted card. · _css, mask, dots, cursor, interactive_
+- `effects/data-flow-lines.html` · **Data Flow Lines** · Six curved wires feed glowing pulses into a central core chip, which flashes and sends them on along six wires to the other side. · _canvas, data, lines, tech, flow_
+- `effects/hero-light-rays.html` · **Hero Light Rays** · Soft volumetric rays fan down from a bright point above the headline, shimmering as two striped light layers turn against each other. · _css, light, rays, hero, dark_
+- `effects/isometric-tile-pulse.html` · **Isometric Tile Pulse** · An isometric field of small cubes rises and falls in rings around a wandering source, their lit tops shifting from indigo to cyan. · _canvas, isometric, 3d, wave, grid_
+- `effects/horizon-glow-arc.html` · **Horizon Glow Arc** · The rim of a dark planet curves across the bottom of the screen, its atmosphere glowing and a highlight gliding along it under faint stars. · _css, space, glow, hero, launch_
+- `effects/watercolor-bleed.html` · **Watercolor Bleed** · Pigment blooms open on cold-press paper one after another, their ragged edges creeping outward and pooling darker at the rim before slowly drying away. · _canvas, watercolor, organic, paper, art_
+- `effects/paper-cutout-valley.html` · **Paper Cutout Valley** · Six layers of cut paper hills in sage and forest green stack into a valley, each casting a soft shadow, bobbing gently and shifting in parallax with the pointer. · _svg, paper, parallax, illustration, nature_
+- `effects/tide-line.html` · **Tide Line** · A top-down shoreline where each swash slides up the sand in a ruffle of foam, leaves a band of darkened wet sand and lace, then drains back to the sea. · _canvas, ocean, beach, aerial, nature_
+- `effects/dune-sea-dusk.html` · **Dune Sea at Dusk** · Crescent dunes stack toward a low sun, each with a lit face and a sharp shadowed lee, while fine sand streams off the nearest crests in the evening wind. · _canvas, desert, parallax, landscape, warm_
+- `effects/boreal-morning-fog.html` · **Boreal Morning Fog** · Ridges of spruce recede into a pale morning, with banks of fog sliding between each row at its own pace and a soft shaft of sunlight from above. · _canvas, forest, fog, atmosphere, landscape_
+- `effects/risograph-bloom.html` · **Risograph Bloom** · A two-ink risograph print of a sun, leaves and tide lines in fluorescent pink and blue, overprinting where they cross, with speckled ink, soft edges and a gentle misregistration shift. · _svg, risograph, print, grain, art_
+- `effects/halftone-sunset.html` · **Halftone Sunset** · A sunset over the sea printed in two rotated halftone screens, orange and magenta overprinting on cream stock, with the sun's glitter path shimmering in the dots. · _canvas, halftone, print, sunset, retro_
+- `effects/ink-wash-mountains.html` · **Ink Wash Mountains** · Sumi-e mountains in graded ink washes rise out of drifting mist on rice paper, while a few distant birds cross the sky and a small vermilion seal marks the corner. · _canvas, ink, sumi-e, landscape, calm_

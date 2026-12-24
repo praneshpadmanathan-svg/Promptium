@@ -1,0 +1,9 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#04060c}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+let size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d};size();addEventListener('resize',()=>size());
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+(function l2(t){T=t/1000;x.clearRect(0,0,w,h);const n=40;for(let i=0;i<n;i++){const yy=h*.08+i*(h*.84/n),a=i*.35+T*1.5,amp=Math.min(w,h)*.2;const x1=w/2+Math.sin(a)*amp,x2=w/2+Math.sin(a+Math.PI)*amp,z1=Math.cos(a),z2=-z1;x.strokeStyle='rgba(120,160,255,.25)';x.lineWidth=d;x.beginPath();x.moveTo(x1,yy);x.lineTo(x2,yy);x.stroke();x.fillStyle=`rgba(80,200,255,${.4+z1*.3+.3})`;x.beginPath();x.arc(x1,yy,(3+z1*1.5)*d,0,7);x.fill();x.fillStyle=`rgba(255,90,170,${.4+z2*.3+.3})`;x.beginPath();x.arc(x2,yy,(3+z2*1.5)*d,0,7);x.fill()}requestAnimationFrame(l2)})(0);
+</script>

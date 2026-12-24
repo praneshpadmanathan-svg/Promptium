@@ -1,0 +1,16 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0a0a0c}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,mx=-1e4,my=-1e4,auto=true;
+const GAP=22,AMP=6,COLOR='255,255,255';
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{auto=false;mx=e.clientX*d;my=e.clientY*d});
+(function loop(t){t/=1000;x.clearRect(0,0,w,h);
+ if(auto){mx=w/2+Math.cos(t*.7)*w*.3;my=h/2+Math.sin(t*1.1)*h*.3}
+ const g=GAP*d;for(let gx=g/2;gx<w;gx+=g)for(let gy=g/2;gy<h;gy+=g){
+  const dist=Math.hypot(gx-mx,gy-my),near=Math.max(0,1-dist/(160*d));
+  const wave=Math.sin(gx*.012/d+t*1.6)*Math.cos(gy*.014/d+t*1.2);
+  const r=(1.1+wave*.5+near*2.4)*d,yy=gy+wave*AMP*d-near*10*d;
+  x.fillStyle=`rgba(${COLOR},${.25+wave*.15+near*.7})`;x.beginPath();x.arc(gx,yy,r,0,7);x.fill()}
+ requestAnimationFrame(loop)})(0);
+</script>

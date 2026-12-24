@@ -1,0 +1,8 @@
+<button class="fx" id="b">Explore features</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:radial-gradient(120px circle at var(--x,50%) var(--y,50%),#5e5ce6,#1c1c1e 70%);box-shadow:inset 0 0 0 1px #ffffff1a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const b=document.getElementById('b');let auto=true;function at(px,py){b.style.setProperty('--x',px+'px');b.style.setProperty('--y',py+'px')}b.addEventListener('pointermove',e=>{auto=false;const r=b.getBoundingClientRect();at(e.clientX-r.left,e.clientY-r.top)});(function l(t){if(auto){const r=b.getBoundingClientRect();at(r.width/2+Math.sin(t/600)*r.width*.45,r.height/2);requestAnimationFrame(l)}})(0);</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

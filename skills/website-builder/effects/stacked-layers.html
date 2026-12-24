@@ -1,0 +1,11 @@
+<button class="fx"><i></i><i></i>Get started</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#000;background:none;isolation:isolate;border-radius:14px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.fx::before,.fx i{content:'';position:absolute;inset:0;border-radius:inherit;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.fx::before{background:#ffd60a;z-index:-1}.fx i{box-shadow:inset 0 0 0 1.5px #ffd60a;z-index:-2}.fx i+i{z-index:-3;opacity:.5}
+.fx:hover,.fx.demo{transform:translate(-5px,-5px)}.fx:hover i,.fx.demo i{transform:translate(7px,7px)}.fx:hover i+i,.fx.demo i+i{transform:translate(14px,14px)}
+.fx:active{transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

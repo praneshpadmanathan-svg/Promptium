@@ -1,0 +1,21 @@
+{
+  "name": "website-builder",
+  "description": "993 premium web effects and 12 animated site themes that Claude can build into any website.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pranesh"
+  },
+  "homepage": "https://promptium-jet.vercel.app",
+  "repository": "https://github.com/praneshpadmanathan-svg/claude-website-builder",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "web design",
+    "animations",
+    "landing page",
+    "css",
+    "webgl",
+    "ui",
+    "frontend"
+  ]
+}

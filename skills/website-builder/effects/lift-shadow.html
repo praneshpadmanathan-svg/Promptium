@@ -1,0 +1,7 @@
+<button class="fx">Order now</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#1d1d1f;background:#fff;box-shadow:0 1px 2px #0001,0 4px 12px #0001;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}.fx:hover,.fx.demo{transform:translateY(-4px);box-shadow:0 2px 4px #0001,0 18px 36px #0002}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

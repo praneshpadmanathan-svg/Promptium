@@ -1,0 +1,13 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#050507;cursor:none}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,pts=[],m={x:0,y:0},auto=true;const LEN=40,HUE=200,WIDTH=10;
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{auto=false;m.x=e.clientX*d;m.y=e.clientY*d});
+(function loop(t){t/=1000;if(auto){m.x=w/2+Math.sin(t*1.3)*w*.32;m.y=h/2+Math.sin(t*2.1)*h*.28}
+ const head=pts[0]||m;pts.unshift({x:head.x+(m.x-head.x)*.35,y:head.y+(m.y-head.y)*.35});if(pts.length>LEN)pts.pop();
+ x.clearRect(0,0,w,h);x.lineCap='round';x.globalCompositeOperation='lighter';
+ for(let i=1;i<pts.length;i++){const k=1-i/pts.length;x.strokeStyle=`hsla(${HUE+i*3},100%,65%,${k})`;x.lineWidth=WIDTH*k*d;x.shadowBlur=20*d;x.shadowColor=`hsl(${HUE},100%,60%)`;
+  x.beginPath();x.moveTo(pts[i-1].x,pts[i-1].y);x.lineTo(pts[i].x,pts[i].y);x.stroke()}
+ requestAnimationFrame(loop)})(0);
+</script>

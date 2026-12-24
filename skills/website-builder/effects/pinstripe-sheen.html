@@ -1,0 +1,8 @@
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:radial-gradient(40vmax 30vmax at var(--x,60%) var(--y,40%),#5a6f9a50,#0000 70%),repeating-linear-gradient(90deg,#0000 0 22px,#c8cfdc30 22px 23px),repeating-linear-gradient(45deg,#ffffff06 0 1px,#0000 1px 3px),repeating-linear-gradient(-45deg,#0000001c 0 1px,#0000 1px 3px),linear-gradient(#111b2e,#0a1120)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let auto=true;function at(a,b){document.body.style.setProperty('--x',a+'px');document.body.style.setProperty('--y',b+'px')}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});at(innerWidth*.62,innerHeight*.38);if(!RM)(function l(t){if(auto){at(innerWidth/2+Math.sin(t/2600)*innerWidth*.3,innerHeight/2+Math.sin(t/1900)*innerHeight*.25);requestAnimationFrame(l)}})(0);
+</script>

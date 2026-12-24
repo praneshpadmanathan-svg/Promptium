@@ -1,0 +1,12 @@
+<button class="fx">Tap</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:#ff375f;padding:18px 44px}.fx.hit{animation:sq .55s cubic-bezier(.3,1.6,.5,1)}
+.fx::before,.fx::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.fx.hit::before{animation:wv .8s cubic-bezier(.2,.8,.2,1)}.fx.hit::after{animation:wv .8s .12s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sq{0%{transform:none}20%{transform:scale(.9,.86)}}@keyframes wv{0%{box-shadow:0 0 0 0 #ff375fcc}100%{box-shadow:0 0 0 26px #ff375f00}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const b=document.querySelector('.fx');function hit(){b.classList.remove('hit');void b.offsetWidth;b.classList.add('hit')}b.addEventListener('pointerdown',hit);
+const it=setInterval(hit,1500);addEventListener('pointermove',()=>clearInterval(it),{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

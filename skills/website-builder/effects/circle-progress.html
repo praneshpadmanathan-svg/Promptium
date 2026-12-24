@@ -1,0 +1,7 @@
+<div class="w"><svg viewBox="0 0 100 100" width="140"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c2e" stroke-width="8"/><circle id="r" cx="50" cy="50" r="42" fill="none" stroke="#0a84ff" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 50 50)"/></svg><b id="n">0%</b></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.w{position:relative;display:grid;place-items:center}.w b{position:absolute;font-size:28px;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const r=document.getElementById('r'),n=document.getElementById('n');let v=0;setInterval(()=>{v=v>=100?0:v+1;r.setAttribute('stroke-dashoffset',100-v);n.textContent=v+'%'},30)</script>

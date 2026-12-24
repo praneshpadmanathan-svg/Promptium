@@ -1,0 +1,16 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Jost:wght@400&display=swap" rel="stylesheet">
+
+<figure><b class="q">&ldquo;</b><blockquote><span class="ln" style="--i:0">We do not make objects for a season.</span><span class="ln" style="--i:1">We make them for the people</span><span class="ln" style="--i:2">who will one day inherit them.</span></blockquote><figcaption>From the atelier notebook</figcaption></figure>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f3eee4;color:#1f1a14;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+figure{margin:0 6vw;text-align:center;position:relative}
+.q{display:block;height:.42em;font:italic 400 30vmin/1 'Playfair Display',serif;color:#c9a96e;transform-origin:50% 70%;animation:q 8s cubic-bezier(.34,1.56,.64,1) infinite backwards}
+blockquote{margin:0;font:italic 400 5.6vmin/1.45 'Playfair Display',serif;color:#1f1a14}
+.ln{display:table;margin:0 auto;padding:0 .1em;background:linear-gradient(#e2cfa6,#e2cfa6) 0 88%/100% .32em no-repeat;animation:h 8s cubic-bezier(.65,0,.35,1) infinite backwards;animation-delay:calc(.7s + var(--i)*.45s)}
+figcaption{margin-top:3.4vmin;font:400 1.6vmin 'Jost',sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#8a7f6d;animation:f 8s ease infinite backwards 1.8s}
+figcaption::before{content:'';display:inline-block;width:5vmin;height:1px;margin-right:1.6vmin;vertical-align:middle;background:#c9a96e}
+@keyframes q{0%{opacity:0;transform:scale(.5) rotate(-14deg)}10%,84%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes h{0%{background-size:0 .32em;opacity:.3}12%{background-size:100% .32em;opacity:1}84%{background-size:100% .32em;opacity:1}96%,100%{opacity:0}}
+@keyframes f{0%{opacity:0}12%,80%{opacity:1}94%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>

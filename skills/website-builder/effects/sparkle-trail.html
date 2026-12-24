@@ -1,0 +1,13 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0c0a1a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,p=[],m={x:0,y:0},auto=true;
+const PER_FRAME=3,GRAVITY=.06,COLORS=['#fff','#ffd36e','#ff8fd8','#8fd3ff'];
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{auto=false;m.x=e.clientX*d;m.y=e.clientY*d});
+function star(cx,cy,r){x.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,rr=i%2?r*.35:r;x.lineTo(cx+Math.cos(a)*rr,cy+Math.sin(a)*rr)}x.fill()}
+(function loop(t){t/=1000;if(auto){m.x=w/2+Math.cos(t*1.2)*w*.3;m.y=h/2+Math.sin(t*2.4)*h*.22}
+ for(let i=0;i<PER_FRAME;i++)p.push({x:m.x,y:m.y,vx:(Math.random()-.5)*3*d,vy:(Math.random()-1)*2*d,life:1,r:(2+Math.random()*4)*d,c:COLORS[Math.random()*COLORS.length|0]});
+ x.clearRect(0,0,w,h);for(const s of p){s.vy+=GRAVITY*d;s.x+=s.vx;s.y+=s.vy;s.life-=.018;x.globalAlpha=Math.max(0,s.life)*(.6+.4*Math.sin(t*20+s.r));x.fillStyle=s.c;star(s.x,s.y,s.r*s.life)}
+ p=p.filter(s=>s.life>0);x.globalAlpha=1;requestAnimationFrame(loop)})(0);
+</script>

@@ -1,0 +1,14 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@1&family=Jost:wght@500&display=swap" rel="stylesheet">
+
+<div class="v"><small>I.</small><p style="--i:0"><em>01</em>Light pools along the marble floor,</p><p style="--i:1" class="in"><em>02</em>a clock keeps counsel with the dark,</p><p style="--i:2"><em>03</em>and somewhere past the open door</p><p style="--i:3" class="in"><em>04</em>the evening sets its quiet mark.</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f3eee4;color:#2a241c;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.v{perspective:800px;margin-left:10vmin;font:italic 400 5vmin/1.55 'EB Garamond',serif;color:#2a241c}
+.v small{display:block;font:500 1.8vmin 'Jost',sans-serif;letter-spacing:.35em;color:#9c7a3c;margin-bottom:2vmin}
+.v p{margin:0;position:relative;transform-origin:50% 0;animation:u 9s cubic-bezier(.2,.7,.2,1) infinite backwards;animation-delay:calc(var(--i)*.55s)}
+.v p.in{padding-left:2.2em}
+.v em{position:absolute;left:-3.4em;top:.62em;font:500 1.4vmin 'Jost',sans-serif;letter-spacing:.2em;color:#b49a6a}
+.v p.in em{left:-3.4em}
+@keyframes u{0%{opacity:0;transform:rotateX(-82deg) translateY(.2em);filter:blur(3px)}14%,76%{opacity:1;transform:none;filter:none}90%,100%{opacity:0;transform:translateY(-.25em);filter:blur(2px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>

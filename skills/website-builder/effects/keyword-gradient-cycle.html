@@ -1,0 +1,15 @@
+<div class="w"><small>Developer platform</small><h1>Ship <span class="kw"><b class="in">faster</b></span><br>with every commit.</h1><i class="ul"></i></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.w{text-align:center;padding:0 5vw}.w small{display:inline-block;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#a5b4fc;padding:6px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px #a5b4fc44;margin-bottom:22px}h1{margin:0;font-size:clamp(32px,9vmin,92px);line-height:1.02;letter-spacing:-.055em;font-weight:700}.kw{display:inline-grid;vertical-align:baseline;justify-items:start;clip-path:inset(0 -.3em -.28em -.1em);transition:width .55s cubic-bezier(.6,0,.2,1);text-align:left}.kw b{grid-area:1/1;white-space:nowrap;padding-right:.06em;background:linear-gradient(90deg,#818cf8,#22d3ee,#f472b6,#818cf8) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fl 6s linear infinite;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .5s,filter .5s}.kw b.out{transform:translateY(-70%);opacity:0;filter:blur(8px)}.kw b.pre{transform:translateY(70%);opacity:0;filter:blur(8px);transition:none}.ul{display:block;width:min(40vw,240px);height:2px;margin:28px auto 0;border-radius:2px;background:linear-gradient(90deg,transparent,#818cf8,#22d3ee,transparent) 0 0/200% 100%;animation:fl 3s linear infinite}@keyframes fl{to{background-position:-300% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const W=['faster','safer','together','globally','with confidence'],kw=document.querySelector('.kw');let k=0;
+function wid(t){const s=document.createElement('b');s.textContent=t;s.style.cssText='position:absolute;visibility:hidden';kw.appendChild(s);const v=s.offsetWidth;s.remove();return v}
+kw.style.width=wid(W[0])+'px';
+function next(){k=(k+1)%W.length;const old=kw.querySelector('b.in'),nb=document.createElement('b');nb.className='pre';nb.textContent=W[k];kw.appendChild(nb);kw.style.width=wid(W[k])+'px';
+ old.classList.remove('in');old.classList.add('out');setTimeout(()=>old.remove(),650);requestAnimationFrame(()=>requestAnimationFrame(()=>{nb.className='in'}))}
+if(!RM)setInterval(next,2600);addEventListener('resize',()=>kw.style.width=wid(W[k])+'px');
+</script>

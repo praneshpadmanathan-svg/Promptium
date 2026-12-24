@@ -1,0 +1,7 @@
+<div class="fx sc"><div class="in"><div class="f">Front</div><div class="f b">Back</div></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.sc{padding:0;background:none;width:220px;height:140px;perspective:900px}.in{position:absolute;inset:0;transition:transform .8s cubic-bezier(.3,.8,.3,1);transform-style:preserve-3d}.f{position:absolute;inset:0;display:grid;place-items:center;border-radius:18px;backface-visibility:hidden;background:#0a84ff;font-size:24px}.b{background:#ff375f;transform:rotateY(180deg)}.sc:hover .in,.sc.demo .in{transform:rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

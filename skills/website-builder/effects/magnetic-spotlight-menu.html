@@ -1,0 +1,17 @@
+<i class="glow"></i><div class="st"><ul class="m b"><li><span>01</span>Collections</li><li><span>02</span>High Jewellery</li><li><span>03</span>Watchmaking</li><li><span>04</span>Heritage</li><li><span>05</span>Boutiques</li></ul><ul class="m g" aria-hidden="true"><li><span>01</span>Collections</li><li><span>02</span>High Jewellery</li><li><span>03</span>Watchmaking</li><li><span>04</span>Heritage</li><li><span>05</span>Boutiques</li></ul></div><p class="ft">Maison · by appointment</p>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0a0a0b;color:#f3eee4;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}.st{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);display:grid}.m{grid-area:1/1;list-style:none;margin:0;padding:0}.m li{font:400 clamp(26px,7vmin,62px)/1.28 Georgia,Times New Roman,serif;letter-spacing:-.01em;display:flex;align-items:baseline;gap:18px;white-space:nowrap}.m span{font:500 11px system-ui;letter-spacing:.2em;opacity:.7}.b{color:#ffffff24}.g{color:#ead3a2;-webkit-mask:radial-gradient(circle var(--r,130px) at var(--x,50%) var(--y,50%),#000 0,#0009 45%,#0000 100%);mask:radial-gradient(circle var(--r,130px) at var(--x,50%) var(--y,50%),#000 0,#0009 45%,#0000 100%)}.glow{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px;border-radius:50%;background:radial-gradient(#c9a96e24,transparent 62%);pointer-events:none}.ft{position:fixed;left:0;right:0;bottom:5vh;margin:0;text-align:center;font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:#6f695f}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let mx=innerWidth/2,my=innerHeight/2,auto=true;
+addEventListener('pointermove',e=>{auto=false;mx=e.clientX;my=e.clientY});
+function pt(t){if(!auto)return;const s=RM?.25:1,W=innerWidth,H=innerHeight;mx=W/2+Math.sin(t*.0011*s)*W*.32+Math.sin(t*.0029*s)*W*.05;my=H/2+Math.sin(t*.0017*s+1)*H*.28}
+const st=document.querySelector('.st'),g=document.querySelector('.g'),gl=document.querySelector('.glow'),li=[...document.querySelectorAll('.b li')];let sx=mx,sy=my,r=130;
+(function l(t){pt(t);const R=st.getBoundingClientRect();let tx=mx,ty=my,best=null,bd=1e9,tr=150;
+ li.forEach(e=>{const b=e.getBoundingClientRect(),dd=Math.abs(my-(b.top+b.height/2));if(mx>b.left-80&&mx<b.right+80&&dd<bd){bd=dd;best=b}});
+ if(best&&bd<best.height*.9){ty=best.top+best.height/2;tx=mx+(best.left+best.width*.4-mx)*.35;tr=100}
+ sx+=(tx-sx)*.12;sy+=(ty-sy)*.12;r+=(tr-r)*.1;g.style.setProperty('--x',(sx-R.left).toFixed(1)+'px');g.style.setProperty('--y',(sy-R.top).toFixed(1)+'px');g.style.setProperty('--r',r.toFixed(1)+'px');
+ gl.style.transform=`translate(${sx}px,${sy}px)`;requestAnimationFrame(l)})(0);
+</script>

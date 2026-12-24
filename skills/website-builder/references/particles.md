@@ -1,0 +1,82 @@
+# Particles (80 effects)
+
+- `effects/snowfall.html` · **Snowfall** · Gentle snow drifting down at different depths, swaying in a light breeze. · _canvas, particles, winter, calm_
+- `effects/rain.html` · **Rainfall** · Thin streaks of rain at a slight angle, with tiny splashes at the bottom. · _canvas, particles, weather, moody_
+- `effects/fireflies.html` · **Fireflies** · Warm points of light wandering and blinking in the dark. · _canvas, particles, nature, glow_
+- `effects/confetti.html` · **Confetti** · Colorful paper pieces tumbling and spinning as they fall. · _canvas, particles, celebration, playful_
+- `effects/bubbles.html` · **Bubbles** · Clear soap bubbles rising and wobbling, with a soft highlight. · _canvas, particles, water, playful_
+- `effects/embers.html` · **Embers** · Glowing sparks rising from a fire, cooling from yellow to red as they climb. · _canvas, particles, warm, fire_
+- `effects/leaves.html` · **Falling Leaves** · Autumn leaves fluttering down, flipping as they catch the air. · _canvas, particles, autumn, nature_
+- `effects/galaxy.html` · **Galaxy Swirl** · Thousands of stars orbiting a bright core in spiral arms. · _canvas, particles, space, orbit_
+- `effects/vortex.html` · **Vortex** · Particles pulled into a whirlpool around the pointer, then flung back out. · _canvas, particles, interactive, orbit_
+- `effects/flow-field.html` · **Flow Field** · Thin lines tracing invisible currents, building up silky trails. · _canvas, particles, generative, art_
+- `effects/fountain.html` · **Fountain** · A jet of particles arcing up and falling back under gravity. · _canvas, particles, physics, playful_
+- `effects/orbits.html` · **Orbits** · Small moons circling a center on tilted elliptical paths. · _canvas, particles, space, minimal_
+- `effects/gravity-well.html` · **Gravity Well** · Hold the pointer down to create a black hole that pulls everything in. · _canvas, particles, interactive, physics_
+- `effects/repel-dots.html` · **Repel Field** · A calm grid of dots that scatters away from the pointer and springs back. · _canvas, particles, interactive, grid_
+- `effects/fireworks.html` · **Fireworks** · Rockets launch and burst into glittering shells of color. · _canvas, particles, celebration, night_
+- `effects/magnet-text-particles.html` · **Particle Text** · A word assembled from hundreds of particles that scatter from the pointer. · _canvas, particles, text, interactive_
+- `effects/dna.html` · **DNA Helix** · Two strands of points twisting around each other in a rotating double helix. · _canvas, particles, science, 3d_
+- `effects/boids.html` · **Flocking Birds** · A flock that steers together using simple separation, alignment and cohesion rules. · _canvas, particles, simulation, nature_
+- `effects/sand.html` · **Falling Sand** · Grains pour from the pointer and pile up in dunes, a tiny cellular simulation. · _canvas, particles, simulation, pixel, interactive_
+- `effects/magnetic-field.html` · **Magnetic Field** · Particles trace the field lines between two magnetic poles; the pointer moves one pole. · _canvas, particles, physics, interactive_
+- `effects/swarm.html` · **Swarm** · A buzzing swarm that circles a moving target, or the pointer, never quite settling. · _canvas, particles, nature, interactive_
+- `effects/dust-motes.html` · **Dust in Light** · Tiny dust motes floating through a warm beam of sunlight, bright only inside the beam. · _canvas, particles, calm, warm_
+- `effects/lorenz-attractor.html` · **Lorenz Attractor** · Hundreds of points follow the Lorenz equations, tracing the famous butterfly as it turns. · _canvas, particles, math, chaos_
+- `effects/lissajous-trails.html` · **Lissajous Trails** · Points flowing along three nested Lissajous curves, leaving glowing trails. · _canvas, particles, math, minimal_
+- `effects/dandelion-seeds.html` · **Dandelion Seeds** · Dandelion seeds drifting sideways on a soft breeze, rocking under their tiny parachutes. · _canvas, particles, nature, calm_
+- `effects/spark-shower.html` · **Spark Shower** · A shower of hot sparks spraying out, falling under gravity and skipping off the floor. · _canvas, particles, fire, physics_
+- `effects/point-sphere.html` · **Point Sphere** · A sphere made of hundreds of points, turning slowly with a gentle breathing ripple. · _canvas, particles, 3d, minimal_
+- `effects/champagne.html` · **Champagne** · Fine golden bubbles rising in steady streams, speeding up and growing as they climb. · _canvas, particles, luxury, warm_
+- `effects/smoke-puffs.html` · **Smoke Puffs** · Soft gray puffs rising from below, widening and fading as they drift. · _canvas, particles, atmosphere, soft_
+- `effects/rain-on-glass.html` · **Rain on Glass** · Raindrops slide down a misted window over blurred city lights; drag to wipe the glass. · _canvas, particles, weather, interactive_
+- `effects/plasma-globe.html` · **Plasma Globe** · Glowing filaments crawl from a bright core to the glass; the pointer draws them in. · _canvas, particles, electric, interactive_
+- `effects/clifford-attractor.html` · **Clifford Attractor** · Thousands of iterations of a strange attractor build a silky shape that slowly morphs. · _canvas, particles, math, generative_
+- `effects/spring-mesh.html` · **Spring Mesh** · A grid of points joined by springs that bends and wobbles where it is pushed. · _canvas, particles, physics, interactive_
+- `effects/hanging-cloth.html` · **Hanging Cloth** · A soft curtain hanging from pins, swaying in the wind; push it with the pointer. · _canvas, particles, physics, fabric, interactive_
+- `effects/figure-eight.html` · **Figure Eight** · Three equal masses chase each other around a figure-eight orbit, a real three-body solution. · _canvas, particles, physics, space, minimal_
+- `effects/noise-rings.html` · **Noise Rings** · Concentric rings of dots, each gently warped by its own slow wave. · _canvas, particles, minimal, generative_
+- `effects/phyllotaxis.html` · **Phyllotaxis** · Seeds placed by the golden angle form sunflower spirals that slowly twist and reform. · _canvas, particles, math, nature_
+- `effects/shape-morph.html` · **Shape Morph** · Hundreds of particles flow between a circle, triangle, square, star and infinity sign. · _canvas, particles, morph, geometry_
+- `effects/signal-network.html` · **Signal Network** · A quiet network of nodes where pulses of light hop from link to link. · _canvas, particles, network, tech_
+- `effects/meteor-shower.html` · **Meteor Shower** · Shooting stars streak across a calm, softly twinkling night sky. · _canvas, particles, space, night_
+- `effects/spirograph.html` · **Spirograph** · A pen traces looping spirograph curves whose gears slowly change size. · _canvas, particles, generative, math_
+- `effects/iron-filings.html` · **Iron Filings** · Iron filings on paper turn to line up with the field of two magnets; the pointer moves one. · _canvas, particles, physics, interactive_
+- `effects/pendulum-wave.html` · **Pendulum Wave** · A row of pendulums with slightly different lengths drift in and out of beautiful waves. · _canvas, particles, physics, minimal_
+- `effects/soft-bounce.html` · **Soft Bounce** · Glossy pastel balls bouncing and colliding with real physics; hold the pointer to push them away. · _canvas, particles, physics, playful, interactive_
+- `effects/gold-leaf-fall.html` · **Gold Leaf Fall** · Flakes of beaten gold leaf tumble slowly through a dark room, flaring bright whenever a face turns to the light. · _canvas, particles, gold, luxury, falling_
+- `effects/stardust-flow.html` · **Stardust Flow** · Fine violet, rose and gold dust streams through slow cosmic currents, leaving soft luminous trails like a nebula forming. · _canvas, particles, space, flow, glow_
+- `effects/sky-lanterns.html` · **Sky Lanterns** · Paper sky lanterns rise slowly into a dusk sky at many depths, swaying a little, their warm glow softening with distance. · _canvas, particles, light, warm, festive_
+- `effects/lamplight-snow.html` · **Lamplight Snow** · Snow falls through the night, almost invisible until it drifts into the warm cone of an old street lamp. · _canvas, particles, winter, light, night_
+- `effects/glint-field.html` · **Glint Field** · Scattered four-point glints bloom and fade slowly across dark velvet, like light catching facets in a jeweller's tray. · _canvas, particles, jewellery, sparkle, dark_
+- `effects/hanging-pearls.html` · **Hanging Pearls** · Two strands of pearls hang from gold pins and sway gently on a real rope simulation, each pearl softly lit with a rosy overtone. · _canvas, particles, jewellery, physics, luxury_
+- `effects/light-orbit.html` · **Light Orbit** · Points of light circle a dark sphere on tilted 3D orbits, drawing long-exposure trails and vanishing as they pass behind it. · _canvas, particles, space, 3d, long-exposure_
+- `effects/atomiser-puff.html` · **Atomiser Puff** · A glass atomiser releases a soft puff of fine mist every few seconds; the droplets slow, spread and fade into the air. · _canvas, particles, luxury, mist, soft_
+- `effects/rose-petals.html` · **Rose Petals** · Blush rose petals drift down through warm light, turning over in three dimensions as they fall. · _canvas, particles, romantic, falling, soft_
+- `effects/particle-halo.html` · **Particle Halo** · Nine hundred golden points orbit in a breathing ring of light, its edge rippling softly like a corona. · _canvas, particles, gold, ring, glow_
+- `effects/floating-ash.html` · **Floating Ash** · Flakes of ash lift slowly from a hidden fire, a few still glowing at their edges before they cool to grey and drift away. · _canvas, particles, fire, atmosphere, dark_
+- `effects/plankton-light.html` · **Plankton Light** · Tiny drifting plankton sparkle only where slanted sunbeams reach down through the dark water. · _canvas, particles, water, light, deep_
+- `effects/comet-tail.html` · **Comet Tail** · A bright comet crosses the stars, shedding a curved golden dust tail and a straight blue ion tail that always points away from the sun. · _canvas, particles, space, night, glow_
+- `effects/parallax-starlight.html` · **Parallax Starlight** · Three depths of stars twinkle slowly and shift with parallax as the pointer moves; the brightest carry soft diffraction spikes. · _canvas, particles, space, stars, interactive_
+- `effects/hourglass-sand.html` · **Brass Hourglass** · Fine sand runs through the neck of a brass-framed hourglass, the lower mound slowly growing; when it empties the glass turns itself over. · _canvas, particles, time, physics, luxury_
+- `effects/jellyfish-drift.html` · **Jellyfish Drift** · Translucent jellyfish pulse slowly upward through dark water, trailing fine glowing tentacles past falling marine snow. · _canvas, particles, water, glow, organic_
+- `effects/down-feathers.html` · **Down Feathers** · Soft white feathers drift down through pale light, rocking side to side the way real feathers fall. · _canvas, particles, soft, falling, calm_
+- `effects/sparkler.html` · **Sparkler** · A sparkler throws off branching golden sparks as it traces slow loops through the dark; move the pointer to write with it. · _canvas, particles, fire, celebration, interactive_
+- `effects/diamond-dust.html` · **Diamond Dust** · Ice crystals hang in frozen sunlit air, glinting one by one, beneath a faint 22-degree halo ringing the sun. · _canvas, particles, winter, sparkle, light_
+- `effects/starfall-veil.html` · **Starfall Veil** · A curtain of fine glittering dust falls slowly in soft folds, shading from champagne gold to rose across the dark. · _canvas, particles, gold, falling, glow_
+- `effects/packet-network.html` · **Packet Network** · A jittered mesh of nodes and links where hundreds of glowing packets hop from node to node, each arrival making its node ping. · _canvas, particles, network, data, tech_
+- `effects/prompt-sparks.html` · **Prompt Sparks** · Streams of sparks spiral in from the edges and are absorbed by a glowing prompt box, which brightens as it types out each request. · _canvas, particles, ai, input, glow_
+- `effects/mark-assemble.html` · **Mark Assemble** · Two thousand particles spring together into a hexagonal product mark, scatter in a burst, then regroup as a version number. · _canvas, particles, logo, morph, launch_
+- `effects/voice-orb-particles.html` · **Voice Orb Particles** · A ring of particles breathes with a simulated voice: syllable peaks push it outward in ripples and silences let it settle into a calm halo. · _canvas, particles, voice, ai, audio_
+- `effects/conversion-funnel.html` · **Conversion Funnel** · Particles stream through a narrowing funnel past four stage gates, some dropping out in grey at each one, while live counts and rates tick up. · _canvas, particles, data, funnel, analytics_
+- `effects/token-stream.html` · **Token Stream** · Word tokens emerge one by one from a glowing slit as small labelled chips, drifting right in a gentle wave and fading, like a model writing. · _canvas, particles, ai, text, tokens_
+- `effects/cluster-sort.html` · **Cluster Sort** · Seven hundred grey points flow into five coloured clusters around labelled centroids, which keep relocating so the data regroups. · _canvas, particles, data, clusters, ml_
+- `effects/embedding-space.html` · **Embedding Space** · A rotating 3D cloud of six coloured clusters where a pulsing query point jumps around every few seconds and links to its six nearest neighbours. · _canvas, particles, 3d, ai, vectors_
+- `effects/cherry-blossom-drift.html` · **Cherry Blossom Drift** · Notched cherry petals tumble in three dimensions from a flowering branch through a dusky pink sky, riding slow gusts and swirling away from the pointer. · _canvas, petals, spring, nature, interactive_
+- `effects/meadow-in-the-wind.html` · **Meadow in the Wind** · Thousands of grass blades and wildflowers lean as gusts roll across a golden-hour meadow in visible waves, parting softly around the pointer. · _canvas, grass, wind, nature, interactive_
+- `effects/firefly-hollow.html` · **Firefly Hollow** · A blue-green summer night over a still pond: fireflies wander through tall grass, each glowing up slowly and dimming again, mirrored in the water and drawn gently toward the pointer. · _canvas, fireflies, night, glow, interactive_
+- `effects/autumn-leaf-fall.html` · **Autumn Leaf Fall** · Maple, oak and birch leaves in ember reds and ochres flutter down like pendulums through a misty wood and settle into a growing drift; sweeping the pointer kicks up a gust. · _canvas, leaves, autumn, nature, interactive_
+- `effects/pollen-in-a-sunbeam.html` · **Pollen in a Sunbeam** · A slanting shaft of afternoon light crosses a dim greenhouse and reveals drifting pollen and dust that glitter only inside the beam; moving the pointer stirs the air. · _canvas, light, dust, atmosphere, interactive_
+- `effects/butterfly-garden.html` · **Butterfly Garden** · Painted butterflies flutter on wandering paths over a cottage-garden border, settle on flowers to rest with slow wingbeats, and veer away when the pointer comes close. · _canvas, butterflies, garden, nature, interactive_
+- `effects/starling-murmuration.html` · **Starling Murmuration** · Hundreds of starlings wheel above a reed bed at dusk, the flock folding and stretching into shifting ribbons as it follows a wandering lead and splits around the pointer like a hawk. · _canvas, flocking, birds, dusk, interactive_
+- `effects/moon-jellyfish.html` · **Moon Jellyfish** · Translucent moon jellies pulse slowly up through deep blue water, their scalloped bells contracting to push them along while trailing tentacles sway behind and marine snow drifts past. · _canvas, ocean, jellyfish, glow, calm_

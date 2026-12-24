@@ -1,0 +1,7 @@
+<nav><a class="fx" href="#">Overview</a><a class="fx" href="#">Tech specs</a><a class="fx" href="#">Buy</a></nav>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}nav{display:flex;gap:34px}.fx{padding:6px 0;border-radius:0;color:#1d1d1f;text-decoration:none}.fx::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:#1d1d1f;transform:scaleX(0);transform-origin:right;transition:transform .4s cubic-bezier(.6,0,.2,1)}.fx:hover::after,.fx.demo::after{transform:scaleX(1);transform-origin:left}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

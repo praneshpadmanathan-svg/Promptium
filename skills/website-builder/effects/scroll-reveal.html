@@ -1,0 +1,9 @@
+<section class="rv"><h2>Section 1</h2><p>Content glides in as you reach it.</p></section><section class="rv"><h2>Section 2</h2><p>Content glides in as you reach it.</p></section><section class="rv"><h2>Section 3</h2><p>Content glides in as you reach it.</p></section><section class="rv"><h2>Section 4</h2><p>Content glides in as you reach it.</p></section><section class="rv"><h2>Section 5</h2><p>Content glides in as you reach it.</p></section><section class="rv"><h2>Section 6</h2><p>Content glides in as you reach it.</p></section>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,system-ui,sans-serif}section{min-height:70vh;display:grid;place-content:center;text-align:center}h2{font-size:9vmin;margin:0;letter-spacing:-.04em}p{color:#86868b}.rv{opacity:0;transform:translateY(60px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.25});document.querySelectorAll('.rv').forEach(el=>io.observe(el));let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();
+</script>

@@ -1,0 +1,9 @@
+<div id="g"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#f0ece2}#g{position:fixed;inset:0;display:grid}#g i{position:relative;overflow:hidden}#g i::after{content:'';position:absolute;inset:0;background:var(--b);transform:rotate(var(--r));transition:transform .9s cubic-bezier(.65,0,.35,1)}#g .q::after{border-radius:100% 0 0 0}#g .h::after{background:radial-gradient(circle at 50% 100%,var(--b) 49.5%,transparent 50%)}#g .t::after{clip-path:polygon(0 0,100% 0,0 100%)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const g=document.getElementById('g'),C=['#e4572e','#f3a712','#29335c','#a8c686','#f0ece2'];function build(){g.innerHTML='';const s=Math.max(60,Math.min(innerWidth,innerHeight)/5),cs=Math.ceil(innerWidth/s),rs=Math.ceil(innerHeight/s);g.style.gridTemplateColumns=`repeat(${cs},${s}px)`;g.style.gridAutoRows=s+'px';for(let i=0;i<cs*rs;i++){const t=document.createElement('i'),a=C[Math.random()*5|0];let b=C[Math.random()*5|0];if(b===a)b=C[(C.indexOf(a)+2)%5];t.style.background=a;t.style.setProperty('--b',b);t.dataset.r=(Math.random()*4|0)*90;t.style.setProperty('--r',t.dataset.r+'deg');t.className=['q','h','t'][Math.random()*3|0];g.appendChild(t)}}build();addEventListener('resize',build);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{const t=g.children[Math.random()*g.children.length|0];if(!t)return;t.dataset.r=+t.dataset.r+90;t.style.setProperty('--r',t.dataset.r+'deg')},650);
+</script>

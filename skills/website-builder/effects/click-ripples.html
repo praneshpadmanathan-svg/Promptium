@@ -1,0 +1,9 @@
+<canvas id="c"></canvas>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fafafa}canvas{display:block;width:100vw;height:100vh}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,R=[];function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();function add(px,py){const hue=Math.random()*360;for(let k=0;k<3;k++)R.push({x:px,y:py,r:0,a:1,delay:k*8,hue})}addEventListener('pointerdown',e=>add(e.clientX*d,e.clientY*d));const it=setInterval(()=>add(Math.random()*w,Math.random()*h),900);addEventListener('pointerdown',()=>clearInterval(it),{once:true});(function l(){x.clearRect(0,0,w,h);for(const r of R){if(r.delay-->0)continue;r.r+=3*d;r.a-=.012;x.strokeStyle=`hsla(${r.hue},80%,55%,${Math.max(0,r.a)})`;x.lineWidth=2*d;x.beginPath();x.arc(r.x,r.y,r.r,0,7);x.stroke()}R=R.filter(r=>r.a>0);requestAnimationFrame(l)})();
+</script>

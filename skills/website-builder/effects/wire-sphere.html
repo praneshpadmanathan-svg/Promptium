@@ -1,0 +1,9 @@
+<canvas id="c"></canvas>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#000}canvas{display:block;width:100vw;height:100vh}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h;function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();const P=[];for(let i=0;i<600;i++){const y=1-(i/599)*2,r=Math.sqrt(1-y*y),a=i*2.39996;P.push([Math.cos(a)*r,y,Math.sin(a)*r])}(function l(t){t/=1000;x.clearRect(0,0,w,h);const R=Math.min(w,h)*.38,ca=Math.cos(t*.4),sa=Math.sin(t*.4),cb=Math.cos(.35),sb=Math.sin(.35);for(const[a,b,e]of P){const X=a*ca-e*sa,Z=a*sa+e*ca,Y=b*cb-Z*sb,Z2=b*sb+Z*cb;const k=1.6/(2.6-Z2);x.fillStyle=`rgba(100,210,255,${.15+(Z2+1)*.4})`;x.beginPath();x.arc(w/2+X*R*k,h/2+Y*R*k,(.8+Z2*.6+.6)*d,0,7);x.fill()}requestAnimationFrame(l)})(0);
+</script>

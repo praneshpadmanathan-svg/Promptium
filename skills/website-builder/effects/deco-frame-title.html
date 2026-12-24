@@ -1,0 +1,17 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400&display=swap" rel="stylesheet">
+
+<div class="d"><svg viewBox="0 0 600 360" aria-hidden="true"><path pathLength="1" d="M40 10 H560 V30 H590 V330 H560 V350 H40 V330 H10 V30 H40 Z"/><path pathLength="1" class="i" d="M52 22 H548 V42 H578 V318 H548 V338 H52 V318 H22 V42 H52 Z"/><path pathLength="1" class="fan" d="M300 92 L256.8 76.3"/><path pathLength="1" class="fan" d="M300 92 L264.8 62.4"/><path pathLength="1" class="fan" d="M300 92 L277.0 52.2"/><path pathLength="1" class="fan" d="M300 92 L292.0 46.7"/><path pathLength="1" class="fan" d="M300 92 L308.0 46.7"/><path pathLength="1" class="fan" d="M300 92 L323.0 52.2"/><path pathLength="1" class="fan" d="M300 92 L335.2 62.4"/><path pathLength="1" class="fan" d="M300 92 L343.2 76.3"/><path pathLength="1" class="i" d="M286 300 L300 286 L314 300 L300 314 Z"/></svg><div class="t"><h1>The Grand Foyer</h1><p>Opening season</p></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0d1312;color:#f2ede4;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.d{position:relative;width:min(92vw,120vmin)}
+svg{display:block;width:100%;overflow:visible}
+path{fill:none;stroke:#c9a96e;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:0;animation:dr 8s cubic-bezier(.65,0,.35,1) infinite}
+path.i{stroke-width:.8;stroke:#c9a96e99;animation-delay:.3s}
+path.fan{stroke-width:1;animation-delay:.6s}
+.t{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding-top:6%}
+h1{margin:0;font:400 6.8vmin/1 'Marcellus',serif;letter-spacing:.2em;padding-left:.2em;text-transform:uppercase;color:#efe6d6;animation:tt 8s ease infinite backwards}
+p{margin:2.4vmin 0 0;font:400 1.6vmin 'Jost',sans-serif;letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:#a8946c;animation:tt 8s ease infinite backwards .3s}
+@keyframes dr{0%{stroke-dashoffset:1;opacity:1}32%,86%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes tt{0%,30%{opacity:0;transform:translateY(8px)}46%,86%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>

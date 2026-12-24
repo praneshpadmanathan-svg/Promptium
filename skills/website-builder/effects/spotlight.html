@@ -1,0 +1,13 @@
+<main><h1>Look closer.</h1><p>The light follows you.</p></main><div class="dark"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:linear-gradient(135deg,#1d4ed8,#9333ea,#f43f5e)}
+main{position:fixed;inset:0;display:grid;place-content:center;text-align:center;color:#fff;font-family:-apple-system,system-ui,sans-serif}
+h1{font-size:11vmin;margin:0;letter-spacing:-.04em}p{opacity:.8;font-size:3.4vmin}
+.dark{--x:50%;--y:50%;--r:22vmin;position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle var(--r) at var(--x) var(--y),transparent 0,rgba(0,0,0,.6) 60%,rgba(0,0,0,.96) 100%)}
+</style>
+<script>
+const s=document.querySelector('.dark');let auto=true,tx=innerWidth/2,ty=innerHeight/2,cx=tx,cy=ty;
+addEventListener('pointermove',e=>{auto=false;tx=e.clientX;ty=e.clientY});
+(function loop(t){if(auto){tx=innerWidth/2+Math.cos(t/900)*innerWidth*.3;ty=innerHeight/2+Math.sin(t/700)*innerHeight*.25}
+ cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;s.style.setProperty('--x',cx+'px');s.style.setProperty('--y',cy+'px');requestAnimationFrame(loop)})(0);
+</script>

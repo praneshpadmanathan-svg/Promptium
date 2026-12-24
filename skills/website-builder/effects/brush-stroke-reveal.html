@@ -1,0 +1,15 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400&display=swap" rel="stylesheet">
+
+<div class="w"><svg class="br" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="bf" x="-10%" y="-40%" width="120%" height="180%"><feTurbulence type="fractalNoise" baseFrequency=".006 .32" numOctaves="2" seed="4" result="s"/><feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.55" result="sa"/><feComposite in="SourceGraphic" in2="sa" operator="in" result="st"/><feTurbulence type="fractalNoise" baseFrequency=".025" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="st" in2="n" scale="28" xChannelSelector="R" yChannelSelector="G"/></filter></defs><path class="p1" pathLength="1" d="M40 165 C 260 120, 560 190, 960 130"/><path class="p2" pathLength="1" d="M120 250 C 380 228, 640 262, 880 236"/></svg><h1>Grown, not made.</h1><p>Studio for landscape &amp; slow design</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#f4ecdf;color:#1f1a14;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.w{position:relative;display:grid;justify-items:center;gap:2vmin;padding:6vmin 4vmin}
+.br{position:absolute;left:-8%;top:-14%;width:116%;height:128%;overflow:visible}
+.br path{fill:none;stroke-linecap:round;filter:url(#bf);stroke-dasharray:1 1;stroke-dashoffset:1;animation:sw 7s cubic-bezier(.6,.05,.3,1) infinite}
+.p1{stroke:#d9734e;stroke-width:150}.p2{stroke:#3f6b5a;stroke-width:34;opacity:.8;animation-delay:.55s!important}
+h1{position:relative;margin:0;font:400 11vmin/1 'Young Serif',serif;letter-spacing:-.02em;color:#1f1a14;animation:tx 7s cubic-bezier(.6,.05,.3,1) infinite}
+p{position:relative;margin:0;font:400 1.9vmin 'Karla',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#f4ecdf;animation:tx 7s cubic-bezier(.6,.05,.3,1) infinite .35s}
+@keyframes sw{0%{stroke-dashoffset:1;opacity:1}22%,84%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes tx{0%,10%{clip-path:inset(0 100% 0 0);opacity:1}30%,84%{clip-path:inset(0 0 0 0);opacity:1}96%,100%{clip-path:inset(0 0 0 0);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>

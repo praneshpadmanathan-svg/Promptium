@@ -1,0 +1,9 @@
+<div class="w"><p id="p">Every detail was considered. Every material was chosen with care. The result is something that feels effortless, because so much effort went into it.</p></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;background:#000;font-family:-apple-system,system-ui,sans-serif}.w{height:300vh}p{position:sticky;top:20vh;margin:0 8vw;font-size:6.5vmin;font-weight:700;letter-spacing:-.03em;line-height:1.2}p span{color:#333;transition:color .2s}p span.on{color:#f5f5f7}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const p=document.getElementById('p');p.innerHTML=p.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const S=[...p.children],wr=document.querySelector('.w');addEventListener('scroll',()=>{const k=scrollY/(wr.offsetHeight-innerHeight);S.forEach((s,i)=>s.classList.toggle('on',i/S.length<k*1.1))});let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();
+</script>

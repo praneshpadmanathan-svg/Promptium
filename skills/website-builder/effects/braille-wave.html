@@ -1,0 +1,14 @@
+<div class="bw"><b></b><span>Indexing repository</span><em>0 files</em></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.bw{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:12px;background:#0c0c13;box-shadow:inset 0 0 0 1px #ffffff14;font:500 clamp(13px,2.2vmin,16px) ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.bw b{font-weight:400;font-size:1.25em;letter-spacing:-.05em;background:linear-gradient(90deg,#818cf8,#22d3ee,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:pre}.bw span{color:#d4d4de}.bw em{font-style:normal;color:#6b6b80;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const b=document.querySelector('.bw b'),em=document.querySelector('.bw em'),W=14;
+const bit=[[0x01,0x08],[0x02,0x10],[0x04,0x20],[0x40,0x80]];
+function frame(t){let s='';for(let i=0;i<W;i++){let c=0;for(let k=0;k<2;k++){const col=i*2+k,y=Math.round(1.5+1.5*Math.sin(col*.45-t*.006));c|=bit[y][k];if(Math.sin(col*.45-t*.006)>.7)c|=bit[Math.max(0,y-1)][k]}s+=String.fromCharCode(0x2800+c)}
+ b.textContent=s;em.textContent=Math.floor(t/7).toLocaleString()+' files'}
+if(RM)frame(4000);else(function l(t){frame(t);requestAnimationFrame(l)})(0);
+</script>

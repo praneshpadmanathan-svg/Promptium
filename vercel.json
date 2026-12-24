@@ -56,10 +56,5 @@
         }
       ]
     }
-  ],
-  "functions": {
-    "api/premium.js": {
-      "includeFiles": "premium/**"
-    }
-  }
+  ]
 }

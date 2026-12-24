@@ -1,0 +1,13 @@
+<div class="dt"></div><div class="lit"></div><div class="halo"></div><div class="card"><small>Realtime</small><b>Insights the moment<br>they happen.</b></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#07070b;color:#ededf2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased}.dt,.lit,.halo{position:fixed;inset:0;pointer-events:none}.dt{background:radial-gradient(#ffffff18 1.1px,transparent 1.5px) 0 0/18px 18px}.lit{background:linear-gradient(120deg,#818cf8,#22d3ee 50%,#f0abfc);-webkit-mask:radial-gradient(#000 1.3px,transparent 1.7px) 0 0/18px 18px,radial-gradient(220px circle at var(--x,50%) var(--y,50%),#000,transparent 70%);-webkit-mask-composite:source-in;mask:radial-gradient(#000 1.3px,transparent 1.7px) 0 0/18px 18px,radial-gradient(220px circle at var(--x,50%) var(--y,50%),#000,transparent 70%);mask-composite:intersect}.halo{background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),#6366f11f,transparent 70%)}.card{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:28px 34px;border-radius:18px;background:#0b0b12b3;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px #ffffff1a,0 30px 60px #0008}.card small{display:block;font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#7dd3fc;margin-bottom:10px}.card b{font-size:clamp(20px,4.4vmin,34px);line-height:1.1;letter-spacing:-.035em;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let mx=innerWidth/2,my=innerHeight/2,auto=true;addEventListener('pointermove',e=>{auto=false;mx=e.clientX;my=e.clientY});
+function pt(t){if(!auto||RM)return;const s=1,W=innerWidth,H=innerHeight;mx=W/2+Math.sin(t*.0009*s)*W*.3+Math.sin(t*.0023*s)*W*.05;my=H/2+Math.sin(t*.0014*s+1)*H*.26}
+const b=document.body.style,set=()=>{b.setProperty('--x',mx+'px');b.setProperty('--y',my+'px')};
+if(RM){set();addEventListener('pointermove',set)}else(function l(t){pt(t);set();requestAnimationFrame(l)})(0);
+</script>

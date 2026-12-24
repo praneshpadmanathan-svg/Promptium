@@ -1,0 +1,13 @@
+{
+  "name": "claude-website-builder",
+  "owner": {
+    "name": "Pranesh"
+  },
+  "plugins": [
+    {
+      "name": "website-builder",
+      "source": "./",
+      "description": "993 premium web effects and 12 animated site themes that Claude can build into any website."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap" rel="stylesheet">
+<button class="fx">The atelier</button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0b;color:#efe6d6;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{font:400 15px/1 'Jost',sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:22px 46px;border-radius:0;color:#f4efe6;background:none;box-shadow:inset 0 0 0 1px #f4efe6;overflow:hidden}
+.fx::after{content:'';position:absolute;inset:0;background:#f4efe6;mix-blend-mode:difference;transform:scaleX(0);transform-origin:right;transition:transform .85s cubic-bezier(.76,0,.24,1)}
+.fx:hover::after,.fx.demo::after{transform:scaleX(1);transform-origin:left}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

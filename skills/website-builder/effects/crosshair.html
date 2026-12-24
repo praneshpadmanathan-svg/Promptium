@@ -1,0 +1,9 @@
+<i class="hx"></i><i class="vy"></i><b id="lab"></b>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff;cursor:none;font:12px ui-monospace,monospace}.hx,.vy{position:fixed;background:#ff375f;pointer-events:none}.hx{left:0;right:0;height:1px}.vy{top:0;bottom:0;width:1px}b{position:fixed;padding:3px 6px;background:#ff375f;color:#fff;border-radius:4px;font-weight:500}body::before{content:'';position:fixed;inset:0;background:linear-gradient(#0000000a 1px,transparent 1px) 0 0/20px 20px,linear-gradient(90deg,#0000000a 1px,transparent 1px) 0 0/20px 20px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const hx=document.querySelector('.hx'),vy=document.querySelector('.vy'),lab=document.getElementById('lab');let auto=true;function at(px,py){hx.style.top=py+'px';vy.style.left=px+'px';lab.style.left=px+10+'px';lab.style.top=py+10+'px';lab.textContent=`${px|0}, ${py|0}`}addEventListener('pointermove',e=>{auto=false;at(e.clientX,e.clientY)});(function l(t){if(auto){at(innerWidth/2+Math.sin(t/1100)*innerWidth*.3,innerHeight/2+Math.sin(t/700)*innerHeight*.3);requestAnimationFrame(l)}})(0);
+</script>

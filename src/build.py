@@ -5,12 +5,12 @@ from fx1 import FX
 _N = len(FX)
 import fx16, fx17  # the Luxury collection: Premium
 _N2 = len(FX)
-PREMIUM = {f["slug"] for f in FX[_N:_N2]}
+PREMIUM = set()  # everything is free (Dec 24, 2026)
 import fx15  # lighting batch (free)
 import fx18, fx19, fx20  # tech, nature and new-category batches (free)
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
 import datetime
-PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "2027-01-23")  # Premium is free for everyone until this date (inclusive)
+PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "")  # Premium is free for everyone until this date (inclusive)
 PROMO = bool(PROMO_UNTIL) and datetime.date.today() <= datetime.date.fromisoformat(PROMO_UNTIL)
 PROMO_LABEL = datetime.date.fromisoformat(PROMO_UNTIL).strftime("%b %-d, %Y") if PROMO_UNTIL else ""
 LOCKED = set() if PROMO else PREMIUM
@@ -94,7 +94,7 @@ for c in CATS:
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n## Themes (whole prebuilt sites)\n\n" + "".join(f"- [{t['name']}]({ORIGIN}/themes/{t['slug']}.md): {t['summary']}\n" for t in json.load(open(os.path.join(os.path.dirname(__file__), "themes", "themes.json")))))
 open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in LOCKED))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
-urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/pricing.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
 shutil.copytree(os.path.join(os.path.dirname(__file__), "fonts"), os.path.join(OUT, "fonts"))
@@ -113,9 +113,7 @@ open(os.path.join(OUT, "fx", "run.html"), "w").write("""<!DOCTYPE html><html><he
 tpl = open(os.path.join(os.path.dirname(__file__), "index.template.html")).read()
 counts = {c: sum(1 for f in FX if f["cat"] == c) for c in CATS}
 json.dump({d["slug"]: d["code"] for d in data if d["code"]}, open(os.path.join(OUT, "fx", "code.json"), "w"), separators=(",",":"))
-_pd = os.path.join(os.path.dirname(os.path.abspath(OUT)), "premium")
-os.makedirs(_pd, exist_ok=True)
-json.dump({f["slug"]: f["code"] for f in FX if f["slug"] in PREMIUM}, open(os.path.join(_pd, "code.json"), "w"), separators=(",",":"))
+
 lite = [{k: v for k, v in d.items() if k not in ("code", "params")} for d in data]
 json.dump({d["slug"]: d["params"] for d in data}, open(os.path.join(OUT, "fx", "params.json"), "w"), separators=(",",":"))
 idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
@@ -126,12 +124,9 @@ idx = (tpl.replace("__DATA__", json.dumps(lite).replace("</", "<\\/"))
 open(os.path.join(OUT, "library.html"), "w").write(idx)
 home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read()
 home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
-            .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else ""))
+            .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else "").replace("__SKILL_URL__", skill_build.REPO_URL if False else "https://github.com/praneshpadmanathan-svg/claude-website-builder"))
 open(os.path.join(OUT, "index.html"), "w").write(home)
-pr = open(os.path.join(os.path.dirname(__file__), "pricing.template.html")).read()
-pr = (pr.replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX))).replace("__NPREM__", str(len(PREMIUM))).replace("__NFREE__", str(len(FX) - len(PREMIUM)))
-        .replace("__PRICE__", os.environ.get("PRICE", "$4.99")).replace("__PREMIUM_URL__", PREMIUM_URL or "#").replace("__PROMO__", PROMO_LABEL if PROMO else ""))
-open(os.path.join(OUT, "pricing.html"), "w").write(pr)
+pass  # pricing page retired: everything is free
 # ---- social preview image on every page ----
 shutil.copy(os.path.join(os.path.dirname(__file__), "og.png"), os.path.join(OUT, "og.png"))
 OG = (f'<meta property="og:image" content="{ORIGIN}/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
@@ -181,5 +176,9 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 th = open(os.path.join(os.path.dirname(__file__), "themes.template.html")).read()
 th = th.replace("__THEMES__", json.dumps(THEMES).replace("</", "<\\/")).replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX)))
 open(os.path.join(OUT, "themes.html"), "w").write(th)
-for _p in ("index.html", "library.html", "pricing.html", "themes.html", "legal.html"): add_og(_p)
+for _p in ("index.html", "library.html", "themes.html", "legal.html"): add_og(_p)
+# ---- the Claude skill ----
+import skill_build
+_zip = skill_build.build(FX, CATS, THEMES, os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ORIGIN)
+shutil.copy(_zip, os.path.join(OUT, "website-builder-skill.zip"))
 print(len(FX), "effects", counts)

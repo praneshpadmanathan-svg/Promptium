@@ -1,0 +1,15 @@
+<div class="n"><div id="v" class="v"><b><span>1,024</span></b></div><small>requests per second</small></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.n{text-align:center}.v{display:flex;justify-content:center;font-size:20vmin;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}.v b{display:grid;font-weight:inherit}.v span{grid-area:1/1;transition:opacity .7s cubic-bezier(.22,1,.36,1),filter .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}.v span.out{opacity:0;filter:blur(10px);transform:translateY(-.14em) scale(.94)}.v span.pre{opacity:0;filter:blur(10px);transform:translateY(.14em) scale(1.06)}small{display:block;margin-top:2vmin;font-size:3vmin;color:#86868b;letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const V=['1,024','1,280','2,048','3,512','4,096'],box=document.getElementById('v');let k=0;
+box.innerHTML=V[0].split('').map(c=>`<b><span>${c}</span></b>`).join('');
+function next(){k=(k+1)%V.length;const s=V[k];[...box.children].forEach((cell,i)=>{const cur=cell.lastElementChild;if(cur.textContent===s[i])return;
+ cur.style.transitionDelay=i*45+'ms';cur.classList.add('out');const n=document.createElement('span');n.textContent=s[i];n.className='pre';n.style.transitionDelay=i*45+'ms';cell.appendChild(n);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>n.className=''));setTimeout(()=>cur.remove(),1000)})}
+if(!RM)setInterval(next,2400);
+</script>

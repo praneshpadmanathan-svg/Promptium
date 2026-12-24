@@ -1,0 +1,8 @@
+<button class="fx" id="b"><span>Submit</span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:#0a84ff;width:160px;height:52px;padding:0;transition:width .35s,background .3s}.fx.load{width:52px}.fx.load span{opacity:0}.fx.load::after{content:'';position:absolute;inset:14px;border-radius:50%;border:3px solid #fff5;border-top-color:#fff;animation:sp .7s linear infinite}.fx.ok{background:#30d158;width:52px}.fx.ok span{opacity:0}.fx.ok::after{content:'\2713';position:absolute;inset:0;display:grid;place-items:center;font-size:22px;animation:none;border:0}.fx span{transition:opacity .2s}@keyframes sp{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const b=document.getElementById('b');function go(){b.className='fx load';setTimeout(()=>b.className='fx ok',1300);setTimeout(()=>b.className='fx',2600)}b.onclick=go;const it=setInterval(go,3400);go();addEventListener('pointerdown',()=>clearInterval(it),{once:true});</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

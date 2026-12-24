@@ -1,0 +1,16 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<button class="fx"><i></i><i></i><i></i><i></i><span>Request a viewing</span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0a09;color:#efe6d6;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{font:500 21px/1 'Cormorant Garamond',serif;letter-spacing:.06em;padding:20px 40px;color:#efe6d6;background:none;border-radius:0}
+.fx i{position:absolute;width:14px;height:14px;border:0 solid #8d8576;transition:transform .6s cubic-bezier(.34,1.56,.64,1),border-color .4s}
+.fx i:nth-child(1){left:0;top:0;border-width:1px 0 0 1px;transform:translate(-12px,-12px)}
+.fx i:nth-child(2){right:0;top:0;border-width:1px 1px 0 0;transform:translate(12px,-12px)}
+.fx i:nth-child(3){left:0;bottom:0;border-width:0 0 1px 1px;transform:translate(-12px,12px)}
+.fx i:nth-child(4){right:0;bottom:0;border-width:0 1px 1px 0;transform:translate(12px,12px)}
+.fx span{transition:color .5s}
+.fx:hover i,.fx.demo i{transform:none;border-color:#c9a96e}
+.fx:hover span,.fx.demo span{color:#e6cf9e}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

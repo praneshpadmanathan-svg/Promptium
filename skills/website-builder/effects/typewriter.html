@@ -1,0 +1,14 @@
+<h1>Build something <span id="w"></span><i></i></h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,sans-serif}
+body{background:#0b0b0f;color:#f5f5f7}h1{font-size:7vmin;letter-spacing:-.03em;font-weight:600;margin:0 6vw}
+#w{background:linear-gradient(90deg,#60a5fa,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+i{display:inline-block;width:.06em;height:.9em;background:#c084fc;margin-left:.06em;vertical-align:-.08em;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+</style>
+<script>
+const WORDS=['beautiful.','fast.','that lasts.'],TYPE=70,ERASE=40,el=document.getElementById('w');let i=0;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{for(;;){const wd=WORDS[i++%WORDS.length];for(let k=1;k<=wd.length;k++){el.textContent=wd.slice(0,k);await sleep(TYPE)}await sleep(1400);
+ for(let k=wd.length;k>=0;k--){el.textContent=wd.slice(0,k);await sleep(ERASE)}await sleep(300)}})();
+</script>

@@ -1,0 +1,10 @@
+<button class="fx"><span class="a"><i style="--i:0">C</i><i style="--i:1">o</i><i style="--i:2">n</i><i style="--i:3">t</i><i style="--i:4">i</i><i style="--i:5">n</i><i style="--i:6">u</i><i style="--i:7">e</i></span><span class="b" aria-hidden="true"><i style="--i:0">L</i><i style="--i:1">e</i><i style="--i:2">t</i><i style="--i:3">'</i><i style="--i:4">s</i><i style="--i:5">&nbsp;</i><i style="--i:6">g</i><i style="--i:7">o</i></span></button>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#fff;background:#5e5ce6;overflow:hidden;min-width:170px}.fx span{display:flex;justify-content:center}.fx .b{position:absolute;inset:0;align-items:center}
+.fx i{font-style:normal;display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .5s,opacity .5s;transition-delay:calc(var(--i)*25ms)}
+.fx .b i{opacity:0;filter:blur(6px);transform:translateY(70%)}
+.fx:hover .a i,.fx.demo .a i{opacity:0;filter:blur(6px);transform:translateY(-70%)}.fx:hover .b i,.fx.demo .b i{opacity:1;filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

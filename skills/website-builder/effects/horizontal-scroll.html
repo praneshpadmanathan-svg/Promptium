@@ -1,0 +1,9 @@
+<div class="w"><div class="pin"><div class="row"><i style="--h:0">1</i><i style="--h:50">2</i><i style="--h:100">3</i><i style="--h:150">4</i><i style="--h:200">5</i><i style="--h:250">6</i></div></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+html,body{overflow:auto!important;height:auto}body{margin:0;background:#f5f5f7;font-family:-apple-system,system-ui,sans-serif}.w{height:400vh}.pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}.row{display:flex;gap:4vw;padding:0 10vw}.row i{flex:none;width:60vw;height:60vh;border-radius:28px;display:grid;place-items:center;font:700 14vmin -apple-system,system-ui;color:#fff;font-style:normal;background:linear-gradient(135deg,hsl(var(--h),80%,60%),hsl(calc(var(--h) + 40),80%,45%))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const r=document.querySelector('.row'),wr=document.querySelector('.w');addEventListener('scroll',()=>{const k=scrollY/(wr.offsetHeight-innerHeight);r.style.transform=`translateX(${-k*(r.scrollWidth-innerWidth)}px)`});let au=true;addEventListener('wheel',()=>au=false,{once:true});addEventListener('touchstart',()=>au=false,{once:true});let dir=1;(function as(){if(!au)return;scrollBy(0,dir*1.5);if(innerHeight+scrollY>=document.body.scrollHeight-2)dir=-1;if(scrollY<=0)dir=1;requestAnimationFrame(as)})();
+</script>

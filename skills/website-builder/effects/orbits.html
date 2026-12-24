@@ -1,0 +1,16 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#050507}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=40;
+function spawn(p){p.rr=(.15+R()*.8);p.sp=(.2+R())*(R()<.5?-1:1);p.ph=R()*6;p.tilt=.3+R()*.5;p.r=(1.5+R()*2.5)*d;p.c='#f5f5f7';}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.fillStyle='rgba(5,5,7,.25)';x.fillRect(0,0,w,h);
+ for(const p of P){const s=Math.min(w,h)*.45;const a=T*p.sp/p.rr*.4+p.ph;p.x=w/2+Math.cos(a)*p.rr*s;p.y=h/2+Math.sin(a)*p.rr*s*p.tilt;p.a=.4+.6*(Math.sin(a)*.5+.5);}
+ for(const p of P){x.fillStyle=p.c;x.globalAlpha=p.a??1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.globalAlpha=1;}
+ requestAnimationFrame(loop)})(0);
+</script>

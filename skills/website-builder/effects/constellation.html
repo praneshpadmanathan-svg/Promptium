@@ -1,0 +1,16 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#06070b}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,p=[],m={x:-1e4,y:-1e4};
+const LINK=120,COLOR='140,180,255';
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;const N=Math.min(140,Math.floor(innerWidth*innerHeight/9000));
+ p=Array.from({length:N},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.4*d,vy:(Math.random()-.5)*.4*d}))}
+addEventListener('resize',size);size();addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>m.x=-1e4);
+(function loop(){x.clearRect(0,0,w,h);const L=LINK*d;
+ for(const a of p){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1}
+ const all=p.concat([m]);
+ for(let i=0;i<p.length;i++)for(let j=i+1;j<all.length;j++){const a=p[i],b=all[j],dd=Math.hypot(a.x-b.x,a.y-b.y);
+  if(dd<L){x.strokeStyle=`rgba(${COLOR},${(1-dd/L)*.6})`;x.lineWidth=d*.8;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+ x.fillStyle=`rgb(${COLOR})`;for(const a of p){x.beginPath();x.arc(a.x,a.y,1.6*d,0,7);x.fill()}
+ requestAnimationFrame(loop)})();
+</script>

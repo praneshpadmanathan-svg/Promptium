@@ -1,0 +1,6 @@
+<div class="s"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0b0b10;display:grid;place-items:center}.s{perspective:900px}.cube{--z:min(18vmin,90px);width:calc(var(--z)*2);height:calc(var(--z)*2);position:relative;transform-style:preserve-3d;animation:r 10s linear infinite}.cube i{position:absolute;inset:0;border:1px solid #ffffff55;background:linear-gradient(135deg,#64d2ff22,#bf5af222);backdrop-filter:blur(2px)}.cube i:nth-child(1){transform:translateZ(var(--z))}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(var(--z))}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(var(--z))}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(var(--z))}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(var(--z))}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(var(--z))}@keyframes r{to{transform:rotateX(-20deg) rotateY(1turn)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>

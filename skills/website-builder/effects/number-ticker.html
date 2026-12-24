@@ -1,0 +1,7 @@
+<div class="tk" id="k"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.tk{display:flex;font-size:16vmin;font-weight:700;letter-spacing:-.04em;height:1.1em;overflow:hidden;font-variant-numeric:tabular-nums}.tk .col{display:flex;flex-direction:column;transition:transform 1s cubic-bezier(.3,1.1,.4,1)}.tk .col span{height:1.1em;line-height:1.1em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const k=document.getElementById('k');function show(v){const s='$'+v.toLocaleString();k.innerHTML=[...s].map(ch=>/\d/.test(ch)?`<div class=col style="transform:translateY(-${ch*1.1}em)">${[...'0123456789'].map(d=>`<span>${d}</span>`).join('')}</div>`:`<span>${ch}</span>`).join('')}let v=1299;show(v);setInterval(()=>{v=1000+Math.random()*8999|0;const cols=k.querySelectorAll('.col'),s=String(v).padStart(4,'0');if(cols.length===4)cols.forEach((c,i)=>c.style.transform=`translateY(-${s[i]*1.1}em)`);else show(v)},2000)</script>

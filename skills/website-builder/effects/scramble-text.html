@@ -1,0 +1,13 @@
+<h1 id="t"></h1>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,sans-serif}
+body{background:#0a0a0a;color:#f5f5f7}h1{font:600 8vmin/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.02em;margin:0}
+h1 span{color:#4ade80}
+</style>
+<script>
+const PHRASES=['Design is how it works.','Ship it today.','Make it feel alive.'],CHARS='!<>-_\\/[]{}=+*^?#ABCDEF0123';const el=document.getElementById('t');
+function run(to){return new Promise(res=>{const q=[...to].map((ch,i)=>({ch,start:Math.random()*20|0,end:20+i*1.5+Math.random()*10|0}));let f=0;
+ (function step(){let out='',done=0;for(const o of q){if(f>=o.end){done++;out+=o.ch}else if(f>=o.start)out+=`<span>${CHARS[Math.random()*CHARS.length|0]}</span>`;else out+='&nbsp;'}
+  el.innerHTML=out;f++;done===q.length?res():requestAnimationFrame(step)})()})}
+(async()=>{let i=0;for(;;){await run(PHRASES[i++%PHRASES.length]);await new Promise(r=>setTimeout(r,1600))}})();
+</script>

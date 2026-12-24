@@ -1,0 +1,16 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#07070a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=500;
+function spawn(p){p.x=R()*w;p.y=R()*h;p.vx=0;p.vy=0;p.c=`hsl(${190+R()*80},90%,65%)`;p.r=1.2*d;}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.fillStyle='rgba(7,7,10,.18)';x.fillRect(0,0,w,h);
+ for(const p of P){const cx=m.x<0?w/2+Math.cos(T*.6)*w*.2:m.x,cy=m.x<0?h/2+Math.sin(T*.8)*h*.2:m.y;const dx=cx-p.x,dy=cy-p.y,dd=Math.hypot(dx,dy)+30;p.vx+=(dx/dd*.25-dy/dd*.6)*d;p.vy+=(dy/dd*.25+dx/dd*.6)*d;p.vx*=.96;p.vy*=.96;p.x+=p.vx;p.y+=p.vy;if(dd<35)spawn(p);}
+ for(const p of P){x.fillStyle=p.c;x.globalAlpha=p.a??1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.globalAlpha=1;}
+ requestAnimationFrame(loop)})(0);
+</script>

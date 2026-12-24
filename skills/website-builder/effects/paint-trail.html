@@ -1,0 +1,9 @@
+<canvas id="c"></canvas>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff}canvas{display:block;width:100vw;height:100vh}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,lx,ly,hue=0,auto=true;function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();function stroke(px,py){if(lx!==undefined){const sp=Math.hypot(px-lx,py-ly);x.strokeStyle=`hsl(${hue=(hue+2)%360},85%,60%)`;x.lineWidth=Math.max(4,30-sp*.3)*d;x.lineCap='round';x.beginPath();x.moveTo(lx,ly);x.lineTo(px,py);x.stroke()}lx=px;ly=py}addEventListener('pointermove',e=>{if(auto){auto=false;lx=undefined}stroke(e.clientX*d,e.clientY*d)});(function l(t){x.fillStyle='rgba(255,255,255,.03)';x.fillRect(0,0,w,h);if(auto)stroke(w/2+Math.sin(t/700)*w*.35,h/2+Math.sin(t/430)*h*.3);requestAnimationFrame(l)})(0);
+</script>

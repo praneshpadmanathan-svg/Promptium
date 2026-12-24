@@ -1,0 +1,83 @@
+# Loaders (81 effects)
+
+- `effects/spinner-arc.html` · **Arc Spinner** · The quiet system spinner: a thin arc that sweeps around a faint track. · _css, loader, ui_
+- `effects/spoke-spinner.html` · **Spoke Spinner** · Twelve fading spokes, the classic activity indicator. · _css, loader, ui_
+- `effects/bounce-dots.html` · **Bouncing Dots** · Three dots hopping in sequence, like someone typing a reply. · _css, loader, ui_
+- `effects/equalizer.html` · **Equalizer** · Five bars rising and falling at different tempos, like a music visualizer. · _css, loader, ui_
+- `effects/pulse-rings.html` · **Pulse Rings** · Rings radiating outward from a center point, like a live signal. · _css, loader, ui_
+- `effects/orbit-loader.html` · **Orbit** · Two dots orbiting each other on a tilted path. · _css, loader, ui_
+- `effects/infinity.html` · **Infinity** · A dot tracing a smooth figure-eight forever. · _css, loader, ui_
+- `effects/square-flip.html` · **Flipping Tile** · A square that flips over on alternating axes. · _css, loader, ui_
+- `effects/grid-fade.html` · **Grid Fade** · A 3x3 grid of squares lighting up in a diagonal wave. · _css, loader, ui_
+- `effects/progress-sheen.html` · **Progress Sheen** · An indeterminate progress bar with a glossy band sliding through it. · _css, loader, ui_
+- `effects/gooey.html` · **Gooey Blobs** · Liquid blobs that merge and pull apart, using an SVG goo filter. · _css, loader, ui_
+- `effects/hourglass.html` · **Hourglass** · A small hourglass that flips once the sand runs out. · _css, loader, ui_
+- `effects/ring-dual.html` · **Dual Ring** · Two rings spinning in opposite directions at different speeds. · _css, loader, ui_
+- `effects/morph-blob.html` · **Morphing Blob** · A soft blob that keeps reshaping itself, shifting color as it breathes. · _css, loader, ui_
+- `effects/wave-dots.html` · **Wave Dots** · A line of dots rippling up and down in a smooth sine wave. · _css, loader, ui_
+- `effects/clock-loader.html` · **Clock** · A clock face whose hands race around the dial. · _css, loader, ui_
+- `effects/triangle-trace.html` · **Triangle Trace** · A line endlessly tracing the outline of a triangle. · _css, loader, ui_
+- `effects/cube-loader.html` · **Spinning Cube** · A small 3D cube tumbling in place. · _css, loader, ui_
+- `effects/skeleton.html` · **Skeleton Shimmer** · Placeholder blocks for content that is still loading, with a moving shimmer. · _css, loader, ui_
+- `effects/battery.html` · **Charging Battery** · A battery icon filling up cell by cell. · _css, loader, ui_
+- `effects/heartbeat.html` · **Heartbeat** · A heart that beats with a double pulse, and an ECG line beneath it. · _css, loader, ui_
+- `effects/dots-circle.html` · **Dot Circle** · Eight dots around a circle, each shrinking in turn as the wave passes. · _css, loader, ui_
+- `effects/text-loading.html` · **Loading Wave** · The word LOADING with each letter lifting in turn. · _css, loader, ui_
+- `effects/conic-spinner.html` · **Gradient Ring** · A ring of fading conic gradient spinning smoothly, a modern take on the spinner. · _css, loader, ui_
+- `effects/dots-trail-loader.html` · **Comet Dots** · Dots chasing each other around a circle, shrinking like a comet's tail. · _css, loader, ui_
+- `effects/bar-bounce.html` · **Stretch Bars** · Three bars stretching and squashing in a quick, springy rhythm. · _css, loader, ui_
+- `effects/ripple-loader.html` · **Ripple Squares** · Rounded squares expanding outward one inside another. · _css, loader, ui_
+- `effects/planet-loader.html` · **Planet Orbit** · A tiny moon circling a glowing planet with a tilted ring. · _css, loader, ui_
+- `effects/text-dots-loader.html` · **Thinking Dots** · A chat-style 'thinking' bubble with three softly pulsing dots. · _css, loader, ui_
+- `effects/progress-steps.html` · **Step Progress** · A multi-step progress tracker filling from one step to the next. · _css, loader, ui_
+- `effects/circle-progress.html` · **Circular Progress** · A ring that fills up to 100 percent with a counting number in the middle. · _css, loader, ui_
+- `effects/newton-cradle.html` · **Newton's Cradle** · Five hanging balls where the outer two swing in turn, with natural pendulum easing. · _loader, css, physics_
+- `effects/sunflower-spinner.html` · **Sunflower** · Dots arranged in a golden-angle spiral slowly turn while a pulse ripples outward from the center. · _loader, css, spiral_
+- `effects/upload-bar.html` · **Upload Progress** · A determinate progress bar with a label and live percentage that eases forward and turns green when complete. · _loader, progress, js, determinate_
+- `effects/sliding-segment.html` · **Sliding Segment** · An indeterminate track where two colored segments race across, stretching and shrinking as they go. · _loader, progress, indeterminate, css_
+- `effects/shuffle-squares.html` · **Shuffle Squares** · Three rounded squares glide around a two-by-two grid together, always leaving one slot empty. · _loader, css, spinner_
+- `effects/breath-loader.html` · **Breathing Guide** · A glowing circle slowly expands and contracts on an eight-second cycle with 'Breathe in' and 'Breathe out' labels. · _loader, calm, css, wellness_
+- `effects/atom-loader.html` · **Atom** · Three electrons trace tilted elliptical orbits around a softly glowing nucleus. · _loader, science, js_
+- `effects/water-fill.html` · **Water Fill** · A round gauge slowly fills and drains with water whose two wave layers roll at different speeds. · _loader, svg, progress, css_
+- `effects/elastic-arc.html` · **Elastic Arc** · A circular spinner whose arc stretches long and shrinks short while the whole ring rotates. · _loader, svg, spinner, css_
+- `effects/bouncing-ball.html` · **Bouncing Ball** · A glossy ball bounces with squash and stretch while its soft shadow grows and shrinks on the floor. · _loader, physics, playful, css_
+- `effects/folding-cube.html` · **Folding Cube** · Four quarters of a tilted square fold in one after another in 3D, then fold away. · _loader, 3d, css_
+- `effects/signal-bars.html` · **Signal Strength** · Four bars of rising height light up one after another, like a connection searching for signal. · _loader, status, css_
+- `effects/honeycomb.html` · **Honeycomb** · Seven hexagons pop into a honeycomb cluster one by one with a springy scale, then shrink away. · _loader, hexagon, css_
+- `effects/rolling-block.html` · **Rolling Block** · A rounded square tips over its corner again and again, rolling along a line that fades at both ends. · _loader, css, spinner_
+- `effects/shape-shift.html` · **Shape Shift** · A single shape morphs from square to triangle to diamond to a smaller square, turning and changing color. · _loader, morph, clip-path, css_
+- `effects/gyro-loader.html` · **Gyro Loader** · Three open rings spin on different 3D axes around a bright core, like a tiny gyroscope. · _loader, 3d, css_
+- `effects/pie-timer.html` · **Pie Timer** · A pie wedge sweeps around a circle like a countdown timer, fades out, and starts again. · _loader, timer, conic, css_
+- `effects/conveyor-dots.html` · **Conveyor Dots** · A row of dots drifts steadily to the right, a new one growing in on the left as the last one shrinks away. · _loader, dots, css_
+- `effects/gear-train-loader.html` · **Gear Train Movement** · Three brass wheels of a watch movement mesh and turn at true tooth ratios on a dark bridge, ruby jewels at their pivots. · _loader, svg, watchmaking, gears_
+- `effects/balance-wheel-loader.html` · **Balance Wheel** · A screwed gold balance wheel swings back and forth on its blued hairspring, which coils and breathes with each beat. · _loader, svg, watchmaking, oscillate_
+- `effects/chronograph-counter.html` · **Chronograph Counter** · A cream chronograph dial counts up: the centre seconds hand sweeps a lap while the totaliser ticks and the readout climbs to one hundred, then flies back. · _loader, svg, counter, watchmaking_
+- `effects/curtain-intro-loader.html` · **Curtain Intro Loader** · A full-screen intro counts from 000 to 100 beside a hairline, then splits horizontally like a curtain to reveal the page, and closes again to loop. · _loader, intro, page-transition, counter_
+- `effects/champagne-ring-sweep.html` · **Champagne Ring Sweep** · A hairline ring with a champagne-gold sweep whose bright head carries a soft glint, easing faster and slower as it laps. · _loader, css, ring, gold_
+- `effects/falling-sand-glass.html` · **Falling Sand Glass** · A brass-capped sand glass drains grain by grain into a growing cone, then turns over smoothly and starts again. · _loader, canvas, hourglass, timer_
+- `effects/monogram-stroke-loader.html` · **Monogram Stroke Loader** · A geometric monogram draws itself in fine gold strokes, fills with a soft gilt glow, holds, then fades to draw again. · _loader, svg, stroke, monogram_
+- `effects/odometer-percent.html` · **Odometer Percent** · Serif digits roll like a mechanical odometer from 0 to 100 percent, the tens wheel turning only as the units pass nine, above a hairline that fills. · _loader, counter, odometer, typography_
+- `effects/pearl-strand-loader.html` · **Pearl Strand** · Fourteen lustrous pearls on a silk thread swell and catch the light one after another around a small gold clasp. · _loader, css, jewellery, sequence_
+- `effects/perfume-drop-loader.html` · **Perfume Drop** · A single amber drop gathers at a gold nozzle, falls, and lands in a still pool, sending out two slow rings. · _loader, svg, perfume, drop_
+- `effects/moon-phase-loader.html` · **Moon Phase** · A watch moon-phase complication: two gilt moons on a starry navy disc turn slowly through the aperture, waxing and waning behind its curved shoulders. · _loader, css, watchmaking, moon_
+- `effects/tourbillon-loader.html` · **Tourbillon** · A tourbillon cage turns once every few seconds while the balance inside swings and the escape wheel steps, all on separate rhythms. · _loader, svg, watchmaking, complication_
+- `effects/hairline-progress.html` · **Hairline Progress** · An editorial loader: a single gold hairline crosses the screen with a serif percentage, quarter marks lighting as it passes and roman section labels beneath. · _loader, progress, editorial, minimal_
+- `effects/slat-reveal-loader.html` · **Slat Reveal Loader** · Seven narrow slats turn in sequence to assemble a gold foil emblem, hold it, then turn away the other way like louvres. · _loader, css, 3d, louvre_
+- `effects/gem-facet-loader.html` · **Gem Facet Loader** · The side profile of a brilliant-cut stone draws itself facet by facet in hairline gold, then a soft light sweeps across the crown. · _loader, svg, jewellery, stroke_
+- `effects/seconds-track-loader.html` · **Seconds Track** · A railway seconds track of sixty ticks lights clockwise in a smooth sweep, each tick glowing gold then fading slowly behind the leading edge. · _loader, css, watchmaking, sweep_
+- `effects/skeleton-to-content.html` · **Skeleton to Content** · A dashboard card shimmers as a skeleton, then each block resolves into real content, a chart, avatars and figures, before reloading. · _loader, skeleton, shimmer, dashboard, css_
+- `effects/thinking-orb.html` · **Thinking Orb** · A small iridescent orb wobbles and swirls like liquid while it works, above a Thinking label whose letters shimmer in a travelling wave. · _loader, ai, orb, gradient, css-only_
+- `effects/voice-waveform.html` · **Voice Waveform** · A mirrored voice waveform of rounded bars ripples with a speech-like rhythm inside a recording pill with a red dot and a running timer. · _loader, audio, voice, waveform, js_
+- `effects/pipeline-stages.html` · **Pipeline Stages** · A four-stage CI pipeline where each node spins while running, connectors fill with a moving glow, and checks pop in until the whole run turns green. · _loader, progress, steps, ci, js_
+- `effects/document-scan.html` · **Document Scan** · A glowing scan beam sweeps down a document skeleton, lines turning indigo as it passes, while a percentage counts up and the beam resets. · _loader, scan, document, ai, css_
+- `effects/cloud-sync.html` · **Cloud Sync** · Two arrows chase each other inside a cloud outline as small file dots float up into it, then the status settles to Up to date with a check. · _loader, sync, cloud, status, css_
+- `effects/braille-wave.html` · **Braille Wave** · A line of braille characters forms a rolling sine wave of dots in a monospace status line, a text-only loader that fits anywhere a terminal does. · _loader, text, braille, terminal, js_
+- `effects/globe-ping.html` · **Globe Ping** · A small dotted globe turns slowly while location pings ripple on its visible face, under a Finding the nearest region status line. · _loader, globe, canvas, network, 3d_
+- `effects/seed-sprout-loader.html` · **Seed Sprout Loader** · A seed in a little mound of soil splits open, pushes up a stem and unfolds two leaves, then the shoot settles back and the cycle starts again. · _loader, css, nature_
+- `effects/moon-tide-loader.html` · **Moon Tide Loader** · A pale moon waxes and wanes above a little bay while the water below rises and falls with it, a slow lunar clock for longer waits. · _loader, css, moon, water_
+- `effects/leaf-spinner.html` · **Leaf Spinner** · Eight leaves arranged in a wreath brighten and fade in turn like a classic activity spinner, shading from spring green to deep fern as they go round. · _loader, css, spinner, leaves_
+- `effects/pigment-drop-loader.html` · **Pigment Drop Loader** · A drop of rose pigment falls into a bowl of clear water, splashes, sends out rings and blooms into a soft cloud of colour that clears before the next drop. · _loader, css, water, watercolor_
+- `effects/sun-arc-loader.html` · **Sun Arc Loader** · A small sun rises from behind rolling hills, arcs across the sky and sets on the other side while the sky warms from dawn pink to gold and back. · _loader, css, sun, landscape_
+- `effects/enso-loader.html` · **Enso Brush Loader** · A zen ensō circle is painted in one breath of sumi ink with a ragged dry-brush edge, rests a moment and dissolves, the opening shifting a little each round. · _loader, svg, ink, zen_
+- `effects/blooming-petal-loader.html` · **Blooming Petal Loader** · Six blush petals open around a golden centre like a flower greeting the morning, close again and turn a little further each time. · _loader, css, flower, bloom_
+- `effects/wheat-sway-loader.html` · **Wheat Sway Loader** · Five ears of wheat sway one after another in a soft breeze, a gentle wave travelling across the little field while you wait. · _loader, css, wheat, wind_

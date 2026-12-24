@@ -1,0 +1,8 @@
+<div class="fx sr" id="s"><i>&#9733;</i><i>&#9733;</i><i>&#9733;</i><i>&#9733;</i><i>&#9733;</i></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.sr{padding:0;background:none;display:flex;gap:6px;font-size:38px}.sr i{font-style:normal;color:#3a3a3c;cursor:pointer;transition:color .2s,transform .2s}.sr i.on{color:#ffd60a;transform:scale(1.15)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>const S=[...document.querySelectorAll('.sr i')];function set(n){S.forEach((s,i)=>s.classList.toggle('on',i<n))}S.forEach((s,i)=>s.onmouseenter=()=>{clearInterval(it);set(i+1)});let n=0;const it=setInterval(()=>set(n=n%5+1),450);</script>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

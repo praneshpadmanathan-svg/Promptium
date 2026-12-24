@@ -1,0 +1,9 @@
+<canvas id="c"></canvas>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#0f0f12}canvas{display:block;width:100vw;height:100vh}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,auto=true,m={x:0,y:0};const N=24,P=Array.from({length:N},()=>({x:0,y:0}));function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}addEventListener('resize',size);size();addEventListener('pointermove',e=>{auto=false;m.x=e.clientX*d;m.y=e.clientY*d});(function l(t){t/=1000;if(auto){m.x=w/2+Math.cos(t*1.4)*w*.3;m.y=h/2+Math.sin(t*2.3)*h*.3}x.clearRect(0,0,w,h);let px=m.x,py=m.y;P.forEach((p,i)=>{p.x+=(px-p.x)*.35;p.y+=(py-p.y)*.35;px=p.x;py=p.y;x.fillStyle=`hsl(${150+i*5},80%,${65-i}%)`;x.beginPath();x.arc(p.x,p.y,(N-i)*.6*d,0,7);x.fill()});requestAnimationFrame(l)})(0);
+</script>

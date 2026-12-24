@@ -1,0 +1,13 @@
+<label class="ul"><span>Full name</span><input placeholder="Type here"></label>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.ul{position:relative;display:block;width:min(80vw,320px)}
+.ul span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#86868b;transition:color .3s}
+.ul input{all:unset;box-sizing:border-box;width:100%;padding:10px 0 12px;font-size:22px;color:#1d1d1f;border-bottom:1px solid #d2d2d7}.ul input::placeholder{color:#c7c7cc}
+.ul::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:#1d1d1f;transform:scaleX(0);transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.ul:focus-within::after,.ul.demo::after{transform:scaleX(1)}.ul:focus-within span,.ul.demo span{color:#1d1d1f}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+(()=>{const els=document.querySelectorAll('.ul');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1500);addEventListener('pointerdown',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})();
+</script>

@@ -1,0 +1,105 @@
+# Text (103 effects)
+
+- `effects/shimmer-text.html` · **Shimmer Text** · A band of light sweeps across a headline, like the shine on brushed metal. CSS only. · _text, css-only, gradient, headline_
+- `effects/scramble-text.html` · **Decode Text** · Letters scramble through random characters and lock into place one by one, cycling through phrases. · _text, js, cyber, hero_
+- `effects/rise-reveal.html` · **Rise Reveal** · Each word slides up from behind a mask in a soft stagger. The classic premium product-page entrance. · _text, css, stagger, entrance_
+- `effects/typewriter.html` · **Typewriter** · Types a phrase, pauses, erases, and moves to the next, with a blinking caret. · _text, js, hero, loop_
+- `effects/glitch-text.html` · **Glitch Text** · Split RGB channels and sliced jitter, firing in short bursts like a corrupted signal. · _text, css-only, glitch, cyber_
+- `effects/gradient-border-text.html` · **Outline Fill** · Outlined letters that fill with color from left to right, then drain away. Pure CSS. · _text, css-only, outline, hover_
+- `effects/wave-letters.html` · **Wave Letters** · Each letter bobs up and down in turn, forming a gentle wave. · _text, typography, css_
+- `effects/neon-flicker.html` · **Neon Sign** · A neon sign that hums with glow and stutters now and then. · _text, typography, css_
+- `effects/flow-gradient-text.html` · **Flowing Gradient** · A headline filled with slowly flowing multicolor gradient. · _text, typography, css_
+- `effects/blur-in.html` · **Blur In** · Words come into focus one by one, from blurry to sharp. · _text, typography, css_
+- `effects/highlighter.html` · **Highlighter** · A marker sweeps behind key words to highlight them. · _text, typography, css_
+- `effects/counter-up.html` · **Count Up** · A big number that counts up with an easing curve, for stats sections. · _text, typography, css_
+- `effects/extrude-3d.html` · **3D Extrude** · Chunky letters with a long stacked shadow, like a retro poster. · _text, typography, css_
+- `effects/circular-text.html` · **Circular Text** · Text set around a circle that slowly turns, like a badge or stamp. · _text, typography, css_
+- `effects/marquee.html` · **Infinite Marquee** · A seamless band of words scrolling sideways forever. · _text, typography, css_
+- `effects/split-reveal.html` · **Split Reveal** · A headline that splits horizontally to reveal a second line inside. · _text, typography, css_
+- `effects/letter-spacing-breathe.html` · **Breathing Type** · Letters slowly spread apart and draw back in, as if the word is breathing. · _text, typography, css_
+- `effects/rainbow-shadow.html` · **Chromatic Shadow** · A headline with cyan and magenta shadows that drift apart and back. · _text, typography, css_
+- `effects/word-rotate.html` · **Rotating Word** · One word in the sentence flips through options with a 3D roll. · _text, typography, css_
+- `effects/strike-reveal.html` · **Scratch Out** · A word gets crossed out and a better one appears beside it. · _text, typography, css_
+- `effects/typing-code.html` · **Typing Code** · A code editor that types out a snippet with syntax colors. · _text, typography_
+- `effects/gradient-stroke-text.html` · **Gradient Stroke** · Outlined letters with a moving gradient running through the stroke. · _text, typography_
+- `effects/handwrite-svg.html` · **Handwriting Draw** · A signature-style word that draws itself stroke by stroke. · _text, typography_
+- `effects/char-flip.html` · **Flip Board Text** · Letters flip through characters like an airport departures board. · _text, typography_
+- `effects/text-gradient-hover.html` · **Spotlight Text** · A big dark headline where a spotlight of color follows the pointer through the letters. · _text, typography_
+- `effects/stagger-lines.html` · **Line by Line** · A paragraph whose lines slide in one after another with a mask. · _text, typography_
+- `effects/number-ticker.html` · **Number Ticker** · Digits roll vertically like a mechanical counter to show a changing price. · _text, typography_
+- `effects/glow-pulse-text.html` · **Glow Pulse** · Text with a slow, breathing neon glow in soft blue. · _text, typography_
+- `effects/mask-video-text.html` · **Image Fill Text** · Big letters filled with a slowly moving colorful image. · _text, typography_
+- `effects/bounce-in-letters.html` · **Bounce In** · Letters drop in from above and land with a playful bounce. · _text, typography_
+- `effects/text-wave-path.html` · **Text on a Wave** · A sentence glides endlessly along a curved SVG wave, filled with a soft color gradient. · _text, svg, path, js_
+- `effects/ink-bleed.html` · **Ink Bleed** · Serif lines soak into paper from a blurry, wavering blot and settle into crisp ink, then fade and repeat. · _text, svg-filter, serif, entrance_
+- `effects/soft-wipe.html` · **Soft Wipe** · A feathered mask sweeps left to right, revealing a headline and its subline with a soft edge. · _text, mask, css-only, entrance_
+- `effects/kinetic-stack.html` · **Kinetic Stack** · Three stacked uppercase words slide up from hidden lines in a stagger, hold, then exit upward. · _text, kinetic, css-only, hero_
+- `effects/sliced-text.html` · **Sliced Text** · A heavy word is cut along its middle; the halves slide apart sideways along a hairline and rejoin. · _text, clip-path, css-only_
+- `effects/depth-spin-text.html` · **Depth Spin** · A word built from twelve stacked layers swings slowly in 3D, showing a solid colored side. · _text, 3d, css-only_
+- `effects/jelly-text.html` · **Jelly Text** · Letters squash and stretch like jelly in a quick ripple, then rest before the next wobble. · _text, playful, css-only, letters_
+- `effects/typo-fix.html` · **Typo Fix** · Types a sentence like a person would: makes a small typo, backspaces, corrects it and finishes. · _text, typewriter, js, loop_
+- `effects/number-morph.html` · **Number Morph** · A large stat changes value with only the changed digits blurring out and new ones fading in, in a stagger. · _text, numbers, stats, js_
+- `effects/domino-letters.html` · **Domino Letters** · Letters swing down into place one after another like falling tiles, then tip away backward. · _text, 3d, letters, css-only_
+- `effects/weight-wave.html` · **Weight Wave** · A wave of boldness travels through a word, each letter swelling from light to black weight and back. · _text, variable-font, letters, google-fonts_
+- `effects/underline-swash.html` · **Underline Swash** · A hand-drawn brush stroke draws itself beneath one key word, holds, then fades and redraws. · _text, svg, underline, css-only_
+- `effects/circle-annotate.html` · **Circle Annotation** · A loose hand-drawn loop draws itself around one word in a sentence, like a note in the margin. · _text, svg, annotation, css-only_
+- `effects/color-fill-sweep.html` · **Color Fill** · A gray headline fills with a vivid gradient from left to right, holds, then fades back to gray. · _text, gradient, clip-path, css-only_
+- `effects/tracking-focus.html` · **Tracking Focus** · A wide, blurred word pulls its letters together into a sharp, tight headline, followed by a quiet subline. · _text, entrance, css-only, hero_
+- `effects/prism-words.html` · **Prism Words** · The last word of a sentence sits on a four-sided 3D prism that turns to show the next word every two seconds. · _text, 3d, rotating, css-only_
+- `effects/mirror-text.html` · **Mirror Reflection** · A softly floating headline with a blurred reflection that fades into a glossy floor line. · _text, reflection, css-only_
+- `effects/scatter-gather.html` · **Scatter & Gather** · Letters fly in from random positions and angles, snap into a word, then scatter outward again. · _text, letters, js, entrance_
+- `effects/echo-outline.html` · **Echo Outline** · Outlined copies of a solid word fan out diagonally behind it in a soft breathing rhythm. · _text, outline, css-only, poster_
+- `effects/heat-shimmer-text.html` · **Heat Shimmer Text** · A warm gradient headline shimmers gently as if seen through rising heat, using an animated SVG turbulence filter. · _text, svg-filter, distortion_
+- `effects/duotone-split.html` · **Duotone Split** · A slanted divider glides across the screen, flipping the word and background between dark and light. · _text, clip-path, css-only, hero_
+- `effects/redacted-reveal.html` · **Redacted Reveal** · Black bars slide off key words in a sentence one by one, then slide back to cover them again. · _text, reveal, css-only_
+- `effects/caption-highlight.html` · **Caption Highlight** · Words light up one at a time under a sliding pill, like live captions following speech. · _text, captions, js, highlight_
+- `effects/zoom-settle.html` · **Zoom Settle** · A word rushes in from huge and blurred, settles crisply into place, and a subline fades up beneath it. · _text, entrance, css-only, hero_
+- `effects/stamp-in.html` · **Stamp In** · A bordered label slams down at an angle like a rubber stamp, with a faint ring pulsing out on impact. · _text, badge, css-only, playful_
+- `effects/serif-line-mask.html` · **Serif Line Mask** · Three lines of light Garamond slide up out of hidden masks one after another, framed by a tracked eyebrow and a hairline rule. · _text, serif, mask, css-only, editorial_
+- `effects/verse-unfold.html` · **Unfolding Verse** · A four-line poem unfolds line by line like a folded card opening toward you, with indented couplets and tiny line numbers in the margin. · _text, serif, poem, 3d, css-only_
+- `effects/rack-focus-words.html` · **Rack Focus Words** · Like a camera pulling focus, a sharp plane drifts back and forth through an italic sentence while a rangefinder scale tracks it. · _text, blur, serif, js, cinematic_
+- `effects/spaced-caps-settle.html` · **Spaced Capitals Settle** · Wide-tracked Roman capitals drift in blurred and far apart, then tighten into a perfectly centered title over a gold hairline. · _text, tracking, serif, css-only, luxury_
+- `effects/italic-swash-reveal.html` · **Italic Swash Reveal** · A sweeping italic word is unveiled by a slanted wipe, then a gold swash draws itself beneath it and a tracked subtitle settles in. · _text, italic, svg, mask, css-only_
+- `effects/drawn-drop-cap.html` · **Drawn Drop Cap** · An oxblood Bodoni drop cap is traced in outline inside a gold frame, fills with ink, then the justified paragraph around it fades in. · _text, drop-cap, svg, editorial, css-only_
+- `effects/gold-foil-leaf.html` · **Gold Foil Leaf** · A heavy Bodoni word in burnished gold leaf: the metal slowly shifts, a bright glint sweeps across and tiny four-point sparkles bloom on its edges. · _text, gold, gradient, shine, css-only_
+- `effects/engraved-plate.html` · **Engraved Plate** · Lettering cut into a brushed steel plate with corner screws; a slowly moving light shifts the highlight and shadow inside every groove. · _text, metal, engraved, js, light_
+- `effects/blind-emboss.html` · **Blind Emboss** · Ivory lettering raised out of cotton paper in the same color, only visible through the soft highlights and shadows of a light circling above it. · _text, emboss, paper, js, light_
+- `effects/light-beam-reveal.html` · **Light Beam Reveal** · A dark stage where a single theatre beam sweeps side to side, lighting only the part of the serif title it touches and leaving a warm pool on the floor. · _text, light, spotlight, js, theatre_
+- `effects/collection-carousel.html` · **Collection Carousel** · The season word in a headline rolls through a list of collection names, each letter sliding up through a mask in a quick, elegant stagger. · _text, carousel, serif, letters, css-only_
+- `effects/grand-departures-board.html` · **Grand Departures Board** · A black-and-ivory split-flap board where every character clatters through the alphabet to its new letter, row by row, like a grand old station. · _text, split-flap, board, js, travel_
+- `effects/date-wheel-window.html` · **Date Wheel Window** · A sunray watch dial whose date wheel clicks forward one numeral at a time behind a framed window at three o'clock, while gold hands sweep. · _text, numerals, watch, js, dial_
+- `effects/serif-procession.html` · **Serif Procession** · Two slow bands of type glide past in opposite directions: large Garamond words alternating roman and italic, and a fine tracked caption line. · _text, marquee, serif, css-only, editorial_
+- `effects/gilded-fill.html` · **Gilded Fill** · A hairline gold outline of a Bodoni word fills with molten gold from the bottom up, a bright meniscus riding the surface, then drains away. · _text, gold, outline, fill, css-only_
+- `effects/watch-bezel-ring.html` · **Watch Bezel Ring** · A navy dive-style bezel with gold minute ticks and numerals slowly turns around a Latin inscription ring that rotates the other way, framing a serif title. · _text, circular, svg, watch, css-only_
+- `effects/character-ascent.html` · **Character Ascent** · Each letter of a Playfair word climbs out from under its own baseline with a slight tilt, warming from gold to ivory as it settles, then dissolves upward. · _text, letters, stagger, serif, css-only_
+- `effects/script-ink-writing.html` · **Script Ink Writing** · A copperplate script word is written left to right by a glowing nib: the outline is inked first, then the strokes fill with champagne gold. · _text, script, svg, handwriting, css-only_
+- `effects/ruled-title-card.html` · **Ruled Title Card** · A centered title card where gold hairlines grow outward from small diamonds above and below a Garamond title with an italic accent. · _text, title, rules, editorial, css-only_
+- `effects/chapter-index.html` · **Chapter Index** · A large Bodoni Roman numeral rolls to the next chapter while the italic chapter title and its note blur across, with a hairline timing each chapter. · _text, numerals, editorial, js, slider_
+- `effects/whispered-sentence.html` · **Whispered Sentence** · A long sentence is spoken word by word: each word lifts in softly as its letter-spacing tightens, with a hairline pacing the reading underneath. · _text, words, serif, css-only, reading_
+- `effects/soft-serif-morph.html` · **Soft Serif Morph** · A variable Fraunces word slowly breathes through its weight, softness and wonk axes, with three fine gauges showing each axis as it moves. · _text, variable-font, serif, css-only, axes_
+- `effects/pull-quote-reveal.html` · **Pull Quote Reveal** · An oversized gold quotation mark swings into place, then each line of an italic pull quote is underscored in turn by a soft champagne highlight. · _text, quote, editorial, highlight, css-only_
+- `effects/silk-fill-text.html` · **Silk Fill** · A deep italic Bodoni word filled with slowly rippling silk: rose, burgundy and champagne folds drift through the letters like fabric catching light. · _text, gradient, fabric, css-only, fashion_
+- `effects/letterpress-impression.html` · **Letterpress Impression** · An invitation card is struck by an unseen press: the card dips, navy ink bites into the paper with a crisp debossed edge, and the details settle. · _text, paper, print, css-only, invitation_
+- `effects/monogram-draw.html` · **Monogram Draw** · Two interlaced serif initials are traced inside a gold circle and a slowly turning ring of dots, then flood with a brushed gold fill. · _text, monogram, svg, gold, css-only_
+- `effects/candlelight-glow.html` · **Candlelight Glow** · A small flame sways above a warm italic title whose glow and pool of light waver softly, like a single candle on a dinner table. · _text, glow, warm, js, ambient_
+- `effects/venetian-slats.html` · **Venetian Slats** · Eight navy blind slats tilt open in a ripple to reveal a sunlit serif title behind them, hold, then close again from the top. · _text, reveal, 3d, blinds, css-only_
+- `effects/vapor-letters.html` · **Vapor Letters** · Letters of an italic Bodoni word drift up and dissolve into mist one by one, then condense back out of the haze, over slowly moving fog. · _text, blur, mist, letters, css-only_
+- `effects/deco-frame-title.html` · **Deco Frame Title** · A stepped Art Deco frame and sunburst fan trace themselves in gold around a spaced Marcellus title, then the title fades up inside. · _text, art-deco, svg, frame, css-only_
+- `effects/diamond-glints.html` · **Diamond Glints** · A silver Bodoni word with a cool light gliding across it, where tiny four-point glints bloom at random spots on the letters and fade, like a gemstone turning. · _text, sparkle, silver, js, jewellery_
+- `effects/velvet-curtain-title.html` · **Velvet Curtain Title** · Two folds of burgundy velvet draw apart under a scalloped valance to reveal an italic Playfair title lit by warm footlights, then close again. · _text, reveal, theatre, css-only, event_
+- `effects/terminal-session.html` · **Terminal Session** · A terminal window types a deploy command, then streams resolved packages, braille spinners, a block progress bar and green checks until the build is live. · _text, terminal, typing, cli, js_
+- `effects/streaming-answer.html` · **Streaming Answer** · A chat assistant thinks for a beat, then streams its answer token by token, each word resolving from a soft blur with a pulsing caret leading. · _text, ai, chat, streaming, js_
+- `effects/code-diff-reveal.html` · **Code Diff Reveal** · A code block shows its old version, then removed lines flash red and collapse while new lines slide open in green, as the change counter ticks. · _text, code, diff, review, js_
+- `effects/keyword-gradient-cycle.html` · **Keyword Gradient Cycle** · A product headline swaps its key word every few seconds, the new word rising out of a blur in a flowing gradient while its slot resizes smoothly. · _text, headline, gradient, rotate, js_
+- `effects/changelog-ticker.html` · **Changelog Ticker** · A product changelog where each new release slides in at the top with its version, coloured type tag and a glowing New badge, pushing older notes down. · _text, changelog, list, product, js_
+- `effects/feature-focus-list.html` · **Feature Focus List** · An auto-advancing feature list where the active item brightens, opens its description and fills a progress line while a matching preview swaps in beside it. · _text, features, tabs, list, js_
+- `effects/inline-chip-sentence.html` · **Inline Chip Sentence** · A large sentence assembles word by word with inline chips for people, channels, pull requests and dates springing into place between the words. · _text, chips, mentions, sentence, js_
+- `effects/ghost-autocomplete.html` · **Ghost Autocomplete** · A search field types a query while a faint ghost completion runs ahead of the caret, a Tab keycap presses to accept it and the matching suggestion lights up. · _text, search, autocomplete, input, js_
+- `effects/brush-stroke-reveal.html` · **Brush Stroke Reveal** · A loaded terracotta brush sweeps a ragged, streaky stroke across cream paper and the headline is revealed on top of the wet paint, followed by a dry second swipe. · _text, svg, brush, reveal, art_
+- `effects/hand-drawn-underline.html` · **Hand-drawn Underline** · A calm serif sentence gets marked up by hand: a double scribble underlines one word, a loose loop circles another, and an arrow points to a pencilled note. · _text, svg, hand-drawn, underline, sketch_
+- `effects/stop-motion-boil.html` · **Stop-motion Boil** · Hand-lettered words wobble at eight frames a second like a stop-motion title card: the outlines boil, letters shift a hair each frame and little doodled sparks twitch around them. · _text, svg-filter, stop-motion, hand-drawn, playful_
+- `effects/meadow-sway-letters.html` · **Meadow Sway Letters** · A word that grows from the grass: every letter bends from its base like a stem, gusts of wind ripple through it from left to right, and letters near the pointer lean away. · _text, js, wind, nature, interactive_
+- `effects/paper-cut-letters.html` · **Paper Cut Letters** · A chunky word built from five layers of cut coloured paper, each casting its own soft shadow, the stack shifting in parallax as the pointer moves like a handmade diorama. · _text, paper, parallax, layered, interactive_
+- `effects/risograph-misprint.html` · **Risograph Misprint** · A zine headline printed in fluorescent pink and blue risograph inks: halftone-graded letters overprint into purple, the speckled ink sits slightly off register and the plates drift a hair now and then. · _text, risograph, print, halftone, css_
+- `effects/sprouting-letters.html` · **Sprouting Letters** · Green stems push up out of the tops of each capital, unfurl a pair of leaves and open a small flower, holding for a moment before wilting back down to start again. · _text, css, botanical, growth, playful_
+- `effects/sand-written-tide.html` · **Sand Written Tide** · Letters are drawn into wet sand one by one, a wave rolls in and washes them away, the sand darkens and dries, and the word is written again. · _text, css, beach, water, handwriting_

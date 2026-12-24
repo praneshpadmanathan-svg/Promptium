@@ -1,0 +1,171 @@
+# Buttons & Hover (169 effects)
+
+- `effects/glow-border.html` · **Rotating Glow Border** · A pill button with a conic gradient border that spins and glows on hover. · _css, hover, ui_
+- `effects/magnetic-button.html` · **Magnetic Button** · The button leans toward the pointer as it gets close, then snaps back. · _css, hover, ui_
+- `effects/ripple-click.html` · **Ripple Click** · An ink ripple that spreads from exactly where you click. · _css, hover, ui_
+- `effects/liquid-fill.html` · **Liquid Fill** · On hover, color rises inside the button like liquid with a wavy surface. · _css, hover, ui_
+- `effects/shine-sweep.html` · **Shine Sweep** · A glossy reflection glides across the button on hover. · _css, hover, ui_
+- `effects/underline-slide.html` · **Underline Slide** · Navigation links whose underline grows from the left and exits to the right. · _css, hover, ui_
+- `effects/press-3d.html` · **3D Press** · A chunky button with depth that physically presses down when clicked. · _css, hover, ui_
+- `effects/gradient-shift.html` · **Gradient Shift** · A wide gradient that slides to reveal new colors on hover. · _css, hover, ui_
+- `effects/neon-button.html` · **Neon Tube** · An outlined button that lights up like a neon tube on hover. · _css, hover, ui_
+- `effects/arrow-nudge.html` · **Arrow Nudge** · A link whose arrow slides out and back in on hover, inviting the click. · _css, hover, ui_
+- `effects/border-draw.html` · **Border Draw** · The outline draws itself around the button on hover, corner by corner. · _css, hover, ui_
+- `effects/jelly.html` · **Jelly Wobble** · A soft button that squishes and wobbles like jelly when hovered. · _css, hover, ui_
+- `effects/glass-button.html` · **Glass Button** · A frosted glass pill floating over color, brightening on hover. · _css, hover, ui_
+- `effects/expand-icon.html` · **Expanding Pill** · A round icon button that expands into a labeled pill on hover. · _css, hover, ui_
+- `effects/split-text-button.html` · **Text Roll** · The label rolls up and is replaced by a copy rolling in from below. · _css, hover, ui_
+- `effects/spotlight-card-hover.html` · **Spotlight Cards** · A grid of cards whose borders and surfaces light up where the pointer is. · _css, hover, ui_
+- `effects/toggle-switch.html` · **Toggle Switch** · A smooth on/off switch with a springy knob, like a settings screen. · _css, hover, ui_
+- `effects/like-burst.html` · **Like Burst** · A heart button that pops with a ring of particles when liked. · _css, hover, ui_
+- `effects/tilt-card.html` · **3D Tilt Card** · A card that tilts toward the pointer in 3D, with a moving glare. · _css, hover, ui_
+- `effects/flip-card.html` · **Flip Card** · A card that flips over in 3D to show its back on hover. · _css, hover, ui_
+- `effects/cta-pulse.html` · **Pulsing CTA** · A call-to-action button with a soft halo that keeps pulsing to draw the eye. · _css, hover, ui_
+- `effects/segmented.html` · **Segmented Control** · A segmented picker whose highlight slides smoothly to the chosen option. · _css, hover, ui_
+- `effects/fill-from-left.html` · **Slide Fill** · Color slides in from the left behind the label on hover. · _css, hover, ui, button_
+- `effects/fill-from-center.html` · **Center Burst Fill** · A circle of color bursts out from the center and fills the button. · _css, hover, ui, button_
+- `effects/diagonal-wipe.html` · **Diagonal Wipe** · A slanted panel wipes across the button, flipping its colors. · _css, hover, ui, button_
+- `effects/curtain-split.html` · **Curtain Split** · Two panels close in from both sides like a curtain. · _css, hover, ui, button_
+- `effects/fill-up.html` · **Rise Fill** · Color rises from the bottom to fill the button. · _css, hover, ui, button_
+- `effects/lift-shadow.html` · **Lift** · The button rises and casts a soft, deeper shadow, like a physical key. · _css, hover, ui, button_
+- `effects/classic-pill.html` · **Classic Pill** · The classic blue pill button with a gentle brighten on hover and a press on click. · _css, hover, ui, button_
+- `effects/ghost-arrow.html` · **Ghost Arrow** · A ghost button whose arrow slides in from nowhere on hover. · _css, hover, ui, button_
+- `effects/icon-swap.html` · **Icon Swap** · The label slides out and an icon slides in to take its place. · _css, hover, ui, button_
+- `effects/bubbly.html` · **Bubble Pop** · Little bubbles fly out from the button's edges when it's hovered. · _css, hover, ui, button_
+- `effects/outline-offset.html` · **Offset Outline** · A crisp outline that sits offset from the button and snaps into place on hover. · _css, hover, ui, button_
+- `effects/brutalist.html` · **Brutalist Shadow** · A flat button with a hard offset shadow that collapses when you press it. · _css, hover, ui, button_
+- `effects/glitch-button.html` · **Glitch Button** · A button that briefly glitches with split color channels when hovered. · _css, hover, ui, button_
+- `effects/aurora-button.html` · **Aurora Button** · A dark button with a slow-moving aurora glow behind its glass surface. · _css, hover, ui, button_
+- `effects/shimmer-button.html` · **Shimmer Button** · A premium dark button with a fine light streak that circles its border. · _css, hover, ui, button_
+- `effects/pill-stroke-dash.html` · **Dashed Orbit** · A dashed outline that starts marching around the button on hover. · _css, hover, ui, button_
+- `effects/draw-svg-outline.html` · **Line Draw** · An outline traces itself all the way around the button on hover. · _css, hover, ui, button_
+- `effects/letters-wave-button.html` · **Letter Wave Button** · Each letter of the label hops in turn on hover. · _css, hover, ui, button_
+- `effects/text-scramble-button.html` · **Scramble Button** · The label scrambles into random characters and resolves back on hover. · _css, hover, ui, button_
+- `effects/cursor-glow-button.html` · **Cursor Glow** · A soft glow inside the button follows the pointer across its surface. · _css, hover, ui, button_
+- `effects/loading-button.html` · **Loading State** · Click to watch the button morph into a spinner, then into a success check. · _css, hover, ui, button_
+- `effects/copy-button.html` · **Copy Button** · A copy button that turns into a check mark and says Copied after a click. · _css, hover, ui, button_
+- `effects/hamburger-morph.html` · **Menu Morph** · A hamburger menu icon that morphs into a close X. · _css, hover, ui, button_
+- `effects/play-pause.html` · **Play Pause** · A circular play button that morphs smoothly into pause. · _css, hover, ui, button_
+- `effects/dark-mode-toggle.html` · **Sun Moon Toggle** · A theme toggle where the sun sets and becomes a crescent moon. · _css, hover, ui, button_
+- `effects/checkbox-draw.html` · **Animated Checkbox** · A checkbox whose tick draws itself when checked. · _css, hover, ui, button_
+- `effects/radio-group.html` · **Radio Pills** · A set of radio options where the selection grows into a filled dot. · _css, hover, ui, button_
+- `effects/star-rating.html` · **Star Rating** · Stars that light up and pop as you hover across them. · _css, hover, ui, button_
+- `effects/stepper.html` · **Number Stepper** · Plus and minus buttons where the number rolls up or down as it changes. · _css, hover, ui, button_
+- `effects/tabs-underline.html` · **Sliding Tabs** · Tabs with an underline that glides to the selected one. · _css, hover, ui, button_
+- `effects/nav-pill-hover.html` · **Hover Pill Nav** · Navigation where a soft pill background follows whichever link you hover. · _css, hover, ui, button_
+- `effects/link-highlight.html` · **Highlight Link** · Inline links get a highlighter swipe behind them on hover. · _css, hover, ui, button_
+- `effects/link-underline-wave.html` · **Wavy Underline** · A link whose underline turns into a moving wave on hover. · _css, hover, ui, button_
+- `effects/image-zoom-card.html` · **Image Zoom Card** · A card whose image slowly zooms in while the caption slides up on hover. · _css, hover, ui, button_
+- `effects/card-border-gradient.html` · **Gradient Border Card** · A card whose border lights up with a gradient that follows the pointer. · _css, hover, ui, button_
+- `effects/card-reveal-details.html` · **Reveal Card** · A product card that slides up a details panel with a button on hover. · _css, hover, ui, button_
+- `effects/card-lift-tilt.html` · **Hover Lift Grid** · A grid of cards where the hovered card lifts and the others dim. · _css, hover, ui, button_
+- `effects/avatar-stack.html` · **Avatar Stack** · Overlapping profile circles that spread apart when hovered. · _css, hover, ui, button_
+- `effects/badge-notify.html` · **Notification Bell** · A bell icon that rings and pops a badge count. · _css, hover, ui, button_
+- `effects/tooltip-pop.html` · **Tooltip** · A tooltip that springs up above a button on hover. · _css, hover, ui, button_
+- `effects/dropdown-reveal.html` · **Dropdown Menu** · A menu that unfolds with staggered items under a button. · _css, hover, ui, button_
+- `effects/fab-expand.html` · **Floating Action Menu** · A round plus button that fans out three action buttons. · _css, hover, ui, button_
+- `effects/search-expand.html` · **Expanding Search** · A search icon that expands into a full search field. · _css, hover, ui, button_
+- `effects/social-icons.html` · **Icon Hover Row** · A row of round icons that fill with color and rise on hover. · _css, hover, ui, button_
+- `effects/price-card-hover.html` · **Pricing Card** · A pricing card that scales up with a glowing ring when you hover, like the plan you should pick. · _css, hover, ui, button_
+- `effects/double-text-button.html` · **Double Label** · Two labels stacked inside one button: the second appears on hover with a different message. · _css, hover, ui, button_
+- `effects/swipe-to-confirm.html` · **Swipe to Confirm** · A slider you drag all the way across to confirm, with a shimmering hint. · _css, hover, ui, button_
+- `effects/float-label-input.html` · **Floating Label Field** · A text field whose placeholder label glides up and shrinks into a caption when the field is focused or filled. · _css, form, input, ui_
+- `effects/focus-halo.html` · **Focus Halo** · A search field whose focus ring blooms in from slightly outside, with a soft blue glow. · _css, form, input, focus_
+- `effects/center-underline-field.html` · **Center Underline Field** · A minimal field whose underline draws outward from the middle when focused, and its caption darkens. · _css, form, input, minimal_
+- `effects/value-bubble-slider.html` · **Value Bubble Slider** · A range slider with a filled track and a floating value bubble that rides along with the thumb. · _css, form, slider, ui_
+- `effects/smooth-accordion.html` · **Smooth Accordion** · An accordion whose panels open with a fluid height animation, a rotating chevron and softly rising text. · _css, accordion, ui, faq_
+- `effects/toast-stack.html` · **Toast Stack** · Frosted notifications that spring up from the corner, stack neatly and slide away on their own. · _css, toast, notification, ui_
+- `effects/dialog-zoom.html` · **Dialog Zoom** · A dialog that springs open from slightly below while the page behind it dims and blurs. · _css, modal, dialog, ui_
+- `effects/bottom-sheet.html` · **Bottom Sheet** · A sheet that slides up from the bottom of a phone screen while the page behind recedes and dims. · _css, sheet, mobile, ui_
+- `effects/autoplay-dots.html` · **Autoplay Dots** · Carousel indicators where the active dot stretches into a pill that fills up as the slide plays. · _css, carousel, pagination, ui_
+- `effects/sliding-pager.html` · **Sliding Pager** · Numbered pagination where a dark disc springs from page to page behind the numbers. · _css, pagination, navigation, ui_
+- `effects/breadcrumb-trail.html` · **Breadcrumb Trail** · Breadcrumbs that grow and shrink as you move through levels, each crumb sliding in behind a hairline chevron. · _css, breadcrumb, navigation, ui_
+- `effects/context-menu.html` · **Context Menu** · A frosted right-click menu that scales out from the pointer with its items cascading in. · _css, menu, context-menu, ui_
+- `effects/command-palette.html` · **Command Palette** · A search-anything palette that filters its results as you type, cascading matches in and highlighting the typed letters. · _css, search, command, ui_
+- `effects/filter-chips.html` · **Filter Chips** · Filter chips that fill in when selected while a checkmark draws itself in beside the label. · _css, chips, filter, ui_
+- `effects/tag-input.html` · **Tag Input** · A tag field where new tags pop in with a spring and removed ones shrink away, closing the gap smoothly. · _css, tags, input, form_
+- `effects/badge-odometer.html` · **Badge Odometer** · A notification badge whose number rolls like an odometer and bumps each time the count changes. · _css, badge, counter, ui_
+- `effects/stretch-toggle.html` · **Stretch Toggle** · Settings switches whose knob stretches as it travels and widens slightly while pressed, like a native control. · _css, toggle, switch, settings_
+- `effects/upload-dropzone.html` · **Upload Dropzone** · A file dropzone whose dashed border starts marching when a file hovers, then shows a file card with a progress bar and a drawn checkmark. · _css, upload, dropzone, form_
+- `effects/hold-to-confirm.html` · **Hold to Confirm** · A destructive button that fills with red while held and only confirms once the fill completes. · _css, hover, ui, button_
+- `effects/sliced-label.html` · **Sliced Label** · On hover the label splits along its middle, the halves sliding apart as a hairline draws between them. · _css, hover, ui, button_
+- `effects/blur-swap-label.html` · **Blur Swap** · Each letter of the label blurs and floats away in turn while the new label focuses into place from below. · _css, hover, ui, button_
+- `effects/stacked-layers.html` · **Stacked Layers** · On hover the button lifts and two outline layers fan out behind it, like a stack of cards. · _css, hover, ui, button_
+- `effects/gooey-button.html` · **Gooey Button** · Liquid blobs stretch out of the top and bottom edges on hover and snap back with an elastic, gooey join. · _css, hover, ui, button_
+- `effects/corner-brackets.html` · **Corner Brackets** · Four corner brackets float outside the label and close in on hover until they join into a frame. · _css, hover, ui, button_
+- `effects/dot-expand.html` · **Dot Expand** · A small dot beside the label swells to flood the whole button, flipping the text color as it spreads. · _css, hover, ui, button_
+- `effects/circle-to-pill.html` · **Circle to Pill** · A round arrow badge stretches into a full pill behind the label on hover, nudging the arrow forward. · _css, hover, ui, button_
+- `effects/shockwave-press.html` · **Shockwave Press** · Each click squashes the button and sends two soft rings rippling outward from its edges. · _css, hover, ui, button_
+- `effects/ink-sweep-link.html` · **Ink Sweep Link** · Inline links whose text color sweeps left to right like wet ink as a matching underline draws beneath. · _css, link, hover, text_
+- `effects/dotted-to-solid-link.html` · **Dotted to Solid Link** · Navigation links with a dotted underline that a solid line sweeps over on hover. · _css, link, hover, navigation_
+- `effects/card-fan.html` · **Card Fan** · A neat stack of cards that fans out on hover, the top card lifting while the others swing aside. · _css, card, hover, stack_
+- `effects/pressable-card.html` · **Pressable Card** · A content card that lifts on hover and physically sinks with a tighter shadow when pressed. · _css, card, press, hover_
+- `effects/selectable-cards.html` · **Selectable Cards** · Option cards that gain a blue ring and a springy check badge when chosen while the others step back. · _css, card, select, form_
+- `effects/swipe-row-actions.html` · **Swipe Row Actions** · List rows that slide aside to reveal Archive and Delete actions, which glide in with a slight parallax. · _css, list, swipe, mobile_
+- `effects/bell-ring.html` · **Bell Ring** · A notification bell that swings with a decaying wobble, its clapper trailing, as a red dot pops in. · _css, icon, notification, hover_
+- `effects/live-avatar-ring.html` · **Live Avatar Ring** · An avatar inside a slowly rotating gradient ring with a pulsing halo and a LIVE tag. · _css, avatar, status, ui_
+- `effects/otp-input.html` · **One-Time Code Input** · Six code boxes with a blinking caret; each digit pops in, and the row turns green once the code is complete. · _css, form, input, code_
+- `effects/strength-meter.html` · **Strength Meter** · A secret field whose four-segment meter fills and shifts from red to green as the entry gets stronger. · _css, form, meter, ui_
+- `effects/autocomplete.html` · **Autocomplete** · A search field whose suggestion list unfolds under it as you type, bolding the matched letters and moving the highlight. · _css, search, autocomplete, form_
+- `effects/character-ring.html` · **Character Count Ring** · A compose box with a ring that fills as you type, turning amber near the limit and red past it. · _css, form, counter, compose_
+- `effects/task-strike.html` · **Task Strike** · A to-do list where checking an item springs its circle green, draws the tick and strikes a line through the text. · _css, checkbox, list, todo_
+- `effects/snackbar-undo.html` · **Undo Snackbar** · Deleting a row folds it away and raises a snackbar with a draining timer; Undo brings the row back. · _css, snackbar, undo, ui_
+- `effects/sliding-panels.html` · **Direction-Aware Tabs** · Tabs whose content panels slide in from the side you are moving toward while an underline glides to the active tab. · _css, tabs, navigation, ui_
+- `effects/keycaps.html` · **Keycaps** · Soft keyboard keys that press down in sequence to type a word, with real key presses supported. · _css, keyboard, press, ui_
+- `effects/rotary-knob.html` · **Rotary Knob** · A tactile dial with a ring of ticks that light up as you drag it, like a hardware volume knob. · _css, knob, dial, slider_
+- `effects/bookmark-fill.html` · **Bookmark Fill** · A bookmark icon that fills from the top with a bounce and a small burst of sparks when saved. · _css, icon, save, hover_
+- `effects/side-drawer.html` · **Side Drawer** · A navigation drawer that glides in from the left with its links cascading after it, dimming the app behind. · _css, drawer, navigation, menu_
+- `effects/swatch-picker.html` · **Swatch Picker** · Color swatches that spring up with an offset ring when chosen while a preview card melts into the new color. · _css, color, picker, ui_
+- `effects/paper-plane-send.html` · **Paper Plane Send** · The plane icon takes off and loops back in from the left while the label rolls from Send to Sent. · _css, icon, send, hover_
+- `effects/download-drop.html` · **Download Drop** · The arrow dips and drops into the tray, the tray bounces, and a green checkmark draws itself in. · _css, icon, download, hover_
+- `effects/trash-lid.html` · **Trash Lid** · The bin's lid tips open, a sheet drops inside, and the lid settles shut again. · _css, icon, delete, hover_
+- `effects/crinkled-foil-button.html` · **Crinkled Foil Engraved Button** · A square-cornered call to action pressed in crinkled gold foil with engraved lettering; on hover the foil shifts and a bright sheen glides across it. · _css, hover, button, gold_
+- `effects/hairline-frame-button.html` · **Hairline Frame Draw** · A quiet text button whose gold hairline frame draws itself around it on hover, top and right from one corner, bottom and left from the other. · _css, hover, button, outline_
+- `effects/molten-gold-button.html` · **Molten Gold Fill** · On hover, viscous molten gold wells up inside an outlined pill as gooey blobs that merge into a full fill, turning the label dark. · _css, svg-filter, hover, gooey_
+- `effects/swash-underline-links.html` · **Swash Underline Links** · Serif navigation links whose underline is a calligraphic swash that draws itself in gold on hover and withdraws on leave. · _css, svg, links, underline_
+- `effects/ripple-distort-card.html` · **Ripple Distort Hover** · Hovering an image card sends a liquid ripple through it: an SVG displacement swells mid-transition and settles as the picture eases into a slight zoom. · _svg-filter, hover, image, distortion_
+- `effects/before-after-drag.html` · **Before & After Drag** · Drag the handle to compare an architect's blueprint sketch with the finished rendering of the same facade; it sways on its own until you take hold. · _interactive, compare, drag, architecture_
+- `effects/fullscreen-menu-reveal.html` · **Fullscreen Menu Reveal** · A Menu toggle wipes a navy panel down over the page, serif links rising out of masks one after another while the toggle morphs into a close cross. · _menu, navigation, clip-path, stagger_
+- `effects/curtain-page-transition.html` · **Curtain Page Transition** · Clicking through to the next page raises two layered panels, navy then gold with the house name, which cover the screen, swap the page and sweep away upward. · _page-transition, waapi, curtain, navigation_
+- `effects/circle-clip-transition.html` · **Circle Clip Transition** · The next page grows out of the exact point you click as an expanding circle, with a thin gold ring rippling out ahead of it. · _page-transition, clip-path, waapi, click_
+- `effects/blinds-page-transition.html` · **Blinds Page Transition** · Eight vertical blinds sweep closed from the left in a quick stagger, the page changes behind them, and they draw open again to the right. · _page-transition, waapi, stagger, blinds_
+- `effects/split-screen-transition.html` · **Split Screen Transition** · Two half-screen panels slide in from opposite ends, one from above and one from below, meet in the middle with the house name split across them, then carry on out. · _page-transition, waapi, split, navigation_
+- `effects/rotating-seal-button.html` · **Rotating Seal Button** · A circular seal of engraved lettering slowly turns around an arrow; on hover it spins faster, the centre fills with gold and the whole badge leans magnetically toward the pointer. · _svg, textpath, magnetic, button_
+- `effects/letterpress-button.html` · **Letterpress Button** · An ivory paper button with debossed lettering that lifts gently on hover, the ink warming to gold, and sinks into the sheet when pressed. · _css, hover, button, paper_
+- `effects/focus-collection-grid.html` · **Focus Collection Grid** · Hovering one tile of a collection grid dims and desaturates its siblings, while the focused plate zooms softly and its caption slides up from below. · _css, hover, grid, gallery_
+- `effects/gold-foil-sheen-button.html` · **Gold Foil Sheen** · A burnished gold-leaf button in tracked Cinzel capitals; on hover the metal shifts, it lifts slightly and a bright glint slides across. · _css, hover, button, gold, shine_
+- `effects/hairline-trace-button.html` · **Hairline Trace Outline** · A ghost pill button whose single gold hairline draws itself all the way around the rounded outline on hover while the label opens up. · _css, hover, button, svg, outline_
+- `effects/ink-pool-button.html` · **Ink Pool Fill** · A square ivory button where a pool of black ink spreads out from exactly where the pointer enters and drains back toward where it leaves. · _css, js, hover, button, fill_
+- `effects/roman-italic-swap-button.html` · **Roman to Italic Swap** · A tracked uppercase label rolls up and out while the same word rises in as a large gold italic serif, a typographic flourish on hover. · _css, hover, button, serif, italic_
+- `effects/circle-arrow-glide.html` · **Circle Arrow Glide** · A gold circle with an arrow sits beside the label; on hover the circle stretches into a full pill behind the text and the arrow passes straight through. · _css, hover, button, arrow, pill_
+- `effects/champagne-glass-button.html` · **Champagne Glass** · A frosted glass pill that fills with pale champagne on hover, a bright meniscus at the surface and fine bubbles streaming up through the label. · _css, hover, button, glass, bubbles_
+- `effects/dot-to-label-button.html` · **Dot to Label** · A small pulsing gold dot that unfurls into a full pill on hover, its label typing in letter by letter from left to right. · _css, hover, button, expand, letters_
+- `effects/tracking-expand-link.html` · **Tracking Expand** · A tracked uppercase link whose letters drift apart into a wide, airy spacing on hover while a gold hairline grows out from its center. · _css, hover, link, tracking, minimal_
+- `effects/swoop-underline-links.html` · **Swoop Underline Links** · Italic serif navigation links where a hand-drawn curved underline swoops in beneath the hovered link and the ink deepens to oxblood. · _css, hover, link, svg, navigation_
+- `effects/velvet-press-button.html` · **Velvet Press** · A burgundy velvet button with a fine pile texture and gold Cinzel label that lifts and glows on hover and sinks softly when pressed. · _css, hover, button, texture, press_
+- `effects/wax-seal-button.html` · **Wax Seal Ring** · A round burgundy wax-seal button with a pressed italic initial, circled by slowly turning inscription text that grows and turns gold on hover. · _css, hover, button, circular-text, seal_
+- `effects/serif-index-menu.html` · **Serif Index Menu** · A large Garamond menu where hovering one item dims the others, slides it forward, reveals its index number and swaps it to a gold italic. · _css, hover, menu, serif, navigation_
+- `effects/double-rule-frame-button.html` · **Double Rule Frame** · Two short gold rules above and below a spaced Marcellus label stretch to full width on hover, then the sides draw down to close a fine frame. · _css, hover, button, frame, lines_
+- `effects/brushed-steel-button.html` · **Brushed Steel Plate** · A brushed steel plate button with an engraved Cinzel label; on hover a cool band of light glides across the grain and the plate rises. · _css, hover, button, metal, shine_
+- `effects/shutter-fill-button.html` · **Shutter Fill** · A navy outline button whose fill closes in from top and bottom like two shutters meeting in the middle, turning the label ivory. · _css, hover, button, fill, minimal_
+- `effects/gilt-corner-brackets.html` · **Gilt Corner Brackets** · Four grey corner brackets float outside a serif label and spring inward on hover, turning gold to frame the button like a jewel setting. · _css, hover, button, frame, corners_
+- `effects/inverse-wipe-button.html` · **Inverse Wipe** · An ivory panel wipes across an outlined button using a difference blend, so the label inverts exactly at the moving edge. · _css, hover, button, blend-mode, wipe_
+- `effects/reserve-morph-button.html` · **Reserve Morph** · A champagne Reserve button that, when clicked, folds into a circle with a fine spinning arc and then confirms with a drawn check on deep green. · _css, js, button, loading, state_
+- `effects/collection-hover-preview.html` · **Collection Hover Preview** · A list of collection names where hovering a row dims the rest and a tilted color swatch card follows the pointer with a soft, lagging glide. · _hover, js, list, preview, navigation_
+- `effects/gold-ring-icon-button.html` · **Gold Ring Icon** · A round play button whose fine gold ring draws itself fully around on hover while the icon grows and the caption beside it opens up. · _css, hover, button, icon, ring_
+- `effects/beam-border-button.html` · **Beam Border Button** · A dark CTA whose hairline border carries two short comet beams racing around it, speeding up and blooming when hovered. · _css, hover, ui, button_
+- `effects/bento-hover-focus.html` · **Bento Hover Focus** · A bento grid of feature tiles where the hovered tile lifts, catches a pointer-tracked glow on its border and animates its little illustration while the rest dim. · _css, hover, bento, cards, spotlight_
+- `effects/glass-dock-magnify.html` · **Glass Dock Magnify** · A frosted glass dock of app icons that swell smoothly by distance to the pointer, lifting with a label tooltip and a dot under the active app. · _dock, hover, glass, magnify, js_
+- `effects/pricing-period-toggle.html` · **Pricing Period Toggle** · A monthly or yearly switch with a sliding pill and a savings badge, where each plan's price rolls digit by digit to its new value. · _pricing, toggle, digits, ui, js_
+- `effects/waitlist-signup-field.html` · **Waitlist Signup Field** · An email field with a glowing gradient focus ring whose button morphs into a spinner, then a check, as the row turns into a you're-in confirmation. · _form, input, button, state, js_
+- `effects/beam-nav-highlight.html` · **Beam Nav Highlight** · A pill navigation bar where a soft glowing capsule glides under the hovered link, topped by a thin light beam that slides with it. · _nav, hover, glow, pill, js_
+- `effects/stardust-cta.html` · **Stardust CTA** · A deep violet button filled with twinkling star particles drifting slowly inside it, which rush and brighten when hovered as a glow swells beneath. · _button, particles, ai, glow, canvas_
+- `effects/integration-connect-card.html` · **Integration Connect Card** · Hovering an integration card draws a dashed connection with a travelling pulse between two app tiles, and the status flips from Connect to Connected. · _card, hover, integration, svg, css_
+- `effects/sketchy-pencil-button.html` · **Sketchy Pencil Button** · A button drawn in pencil on paper: a double, wobbly outline that redraws itself on hover while diagonal graphite hatching scribbles in to fill it. · _button, svg, hand-drawn, sketch, paper_
+- `effects/sprouting-button.html` · **Sprouting Button** · A moss-green pill that comes alive on hover: small leaves sprout from its top edge one after another and a fresh green fill grows up from the soil line. · _button, css, botanical, growth, nature_
+- `effects/watercolor-fill-button.html` · **Watercolor Fill Button** · Hovering drops a wet wash of ultramarine into a paper button: the pigment spreads out from the left with ragged, darker drying edges and soft granulation. · _button, svg-filter, watercolor, paint, art_
+- `effects/clay-press-button.html` · **Clay Press Button** · A soft, puffy claymorphism button in apricot clay that squishes like modelling dough on hover and presses into a deep, rounded dent when clicked. · _button, css, clay, soft, playful_
+- `effects/origami-fold-button.html` · **Origami Fold Button** · A crisp paper button whose right half folds over along a centre crease on hover like an origami flap, revealing a second colour with soft shading in the fold. · _button, 3d, paper, origami, css_
+- `effects/ink-drop-button.html` · **Ink Drop Button** · On hover a bead of black ink drips down from the top edge into a pale button and spreads into a gooey pool that floods it, turning the label white. · _button, svg-filter, gooey, ink, css_
+- `effects/pebble-ripple-button.html` · **Pebble Ripple Button** · A smooth river-stone button resting on still water; hovering makes it dip slightly and sends three soft rings rippling outward across the surface. · _button, css, water, ripple, nature_
+- `effects/vine-underline-links.html` · **Vine Underline Links** · Navigation links for a garden studio where hovering grows a wavy green vine beneath the word, its leaves popping open one by one along the stem. · _links, svg, underline, botanical, nav_

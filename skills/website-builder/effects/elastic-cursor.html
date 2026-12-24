@@ -1,0 +1,15 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0b0d}canvas{display:block;width:100vw;height:100vh;touch-action:none}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=innerWidth,H=innerHeight,mx=W/2,my=H/2,auto=true,down=false;
+function size(){W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);if(typeof onSize==='function')onSize()}
+addEventListener('pointermove',e=>{auto=false;mx=e.clientX;my=e.clientY});addEventListener('pointerdown',e=>{down=true;mx=e.clientX;my=e.clientY});addEventListener('pointerup',()=>down=false);
+function pt(t){if(!auto)return;const s=RM?.25:1;mx=W/2+Math.sin(t*.0011*s)*W*.32+Math.sin(t*.0029*s)*W*.05;my=H/2+Math.sin(t*.0017*s+1)*H*.28}
+let px=W/2,py=H/2,vx=0,vy=0;
+function frame(){x.clearRect(0,0,W,H);x.fillStyle='#ffffff14';for(let gx=14;gx<W;gx+=28)for(let gy=14;gy<H;gy+=28)x.fillRect(gx,gy,1.5,1.5);
+ vx=(vx+(mx-px)*.16)*.7;vy=(vy+(my-py)*.16)*.7;px+=vx;py+=vy;const sp=Math.min(Math.hypot(vx,vy),40),s=1+sp/32;
+ x.save();x.translate(px,py);x.rotate(Math.atan2(vy,vx));x.scale(s,1/Math.sqrt(s));x.beginPath();x.arc(0,0,20,0,7);x.fillStyle='#ffffff10';x.fill();x.lineWidth=1.5/Math.sqrt(s);x.strokeStyle='#f5f5f7';x.stroke();x.restore();
+ x.fillStyle='#0a84ff';x.beginPath();x.arc(mx,my,4,0,7);x.fill()}
+addEventListener('resize',size);size();(function L(t){pt(t);frame(t);requestAnimationFrame(L)})(0);
+</script>

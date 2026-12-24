@@ -1,0 +1,16 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#f3f3f1}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+const N=260;
+function spawn(p){p.x=R()*w;p.y=R()*h;p.vx=0;p.vy=0;p.k=.6+R()*.8;}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;P=Array.from({length:N},()=>{const p={};spawn(p);p.init=true;return p})}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+
+(function loop(ms){T=ms/1000;x.fillStyle='rgba(243,243,241,.35)';x.fillRect(0,0,w,h);
+ for(const p of P){const tx=m.x<0?w/2+Math.sin(T*.6)*w*.28:m.x,ty=m.x<0?h/2+Math.sin(T*1.1)*h*.22:m.y;const dx=tx-p.x,dy=ty-p.y,dd=Math.hypot(dx,dy)+1;p.vx+=(dx/dd*.25*p.k-dy/dd*.1+(R()-.5)*.8)*d;p.vy+=(dy/dd*.25*p.k+dx/dd*.1+(R()-.5)*.8)*d;p.vx*=.95;p.vy*=.95;p.x+=p.vx;p.y+=p.vy;}
+ for(const p of P){x.fillStyle='#1d1d1f';x.fillRect(p.x,p.y,1.6*d,1.6*d);}
+ requestAnimationFrame(loop)})(0);
+</script>

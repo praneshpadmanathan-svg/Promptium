@@ -1,0 +1,9 @@
+<div id="s"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff8ec;cursor:crosshair}#s span{position:fixed;font-size:28px;pointer-events:none;animation:f 1.2s ease-out forwards}@keyframes f{to{transform:translate(var(--dx),-80px) rotate(var(--r)) scale(.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+const s=document.getElementById('s'),E=['✨','🌸','⭐','💫','🎈','🍀'];let last=0,auto=true;function pop(px,py){const e=document.createElement('span');e.textContent=E[Math.random()*E.length|0];e.style.left=px-14+'px';e.style.top=py-14+'px';e.style.setProperty('--dx',(Math.random()-.5)*80+'px');e.style.setProperty('--r',(Math.random()-.5)*120+'deg');s.appendChild(e);setTimeout(()=>e.remove(),1200)}addEventListener('pointermove',e=>{auto=false;const n=performance.now();if(n-last>45){last=n;pop(e.clientX,e.clientY)}});(function l(t){if(auto){if(t-last>90){last=t;pop(innerWidth/2+Math.cos(t/800)*innerWidth*.3,innerHeight/2+Math.sin(t/600)*innerHeight*.25)}requestAnimationFrame(l)}})(0);
+</script>

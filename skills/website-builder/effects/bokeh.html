@@ -1,0 +1,12 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0705}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2);let w,h,b=[];const N=40,HUES=[28,40,12,200];
+function mk(y){const r=(10+Math.random()*50)*d;return{x:Math.random()*w,y:y??h+r,r,vy:(.15+Math.random()*.4)*d,hue:HUES[Math.random()*HUES.length|0],a:.08+Math.random()*.25,ph:Math.random()*6}}
+function size(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;b=Array.from({length:N},()=>mk(Math.random()*h))}addEventListener('resize',size);size();
+(function loop(t){x.clearRect(0,0,w,h);x.globalCompositeOperation='lighter';
+ for(const o of b){o.y-=o.vy;o.x+=Math.sin(t/2000+o.ph)*.2*d;if(o.y<-o.r)Object.assign(o,mk());
+  const g=x.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r);g.addColorStop(0,`hsla(${o.hue},90%,65%,${o.a})`);g.addColorStop(.7,`hsla(${o.hue},90%,60%,${o.a*.8})`);g.addColorStop(1,'transparent');
+  x.fillStyle=g;x.beginPath();x.arc(o.x,o.y,o.r,0,7);x.fill()}
+ x.globalCompositeOperation='source-over';requestAnimationFrame(loop)})(0);
+</script>

@@ -1,0 +1,11 @@
+<div class="sky"></div><div class="floor"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#07030f;perspective:320px}
+.sky{position:fixed;inset:0 0 50% 0;background:radial-gradient(ellipse at 50% 100%,#ff3d9a55,transparent 60%)}
+.floor{--line:#ff4fd8;position:fixed;left:-50%;right:-50%;top:50%;height:120%;transform-origin:top;transform:rotateX(75deg);
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+background-size:48px 48px;animation:roll 1.4s linear infinite;
+-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%);mask-image:linear-gradient(to bottom,transparent,#000 30%)}
+@keyframes roll{to{background-position:0 48px}}
+@media (prefers-reduced-motion:reduce){.floor{animation:none}}
+</style>

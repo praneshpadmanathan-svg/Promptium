@@ -1,0 +1,6 @@
+<div class="glow"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:linear-gradient(160deg,#f7f1e6,#e9dcc4 45%,#d3bc94)}body::before{content:'';position:fixed;inset:-50%;background:linear-gradient(115deg,#0000 40%,#fffaf0aa 48%,#fff 50%,#fffaf0aa 52%,#0000 60%);mix-blend-mode:soft-light;animation:sh 11s ease-in-out infinite alternate}body::after{content:'';position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:multiply}.glow{position:fixed;width:70vmax;height:70vmax;left:-15vmax;top:-30vmax;border-radius:50%;background:radial-gradient(closest-side,#fff8ea,#fff8ea00);animation:dr 20s ease-in-out infinite alternate}@keyframes sh{from{transform:translateX(-30%)}to{transform:translateX(30%)}}@keyframes dr{to{transform:translate(40vmax,30vmax)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>

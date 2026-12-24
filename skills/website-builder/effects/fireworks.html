@@ -1,0 +1,11 @@
+<canvas id="c"></canvas>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#02030a}canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),d=Math.min(devicePixelRatio,2),R=Math.random;let w,h,P=[],m={x:-1e4,y:-1e4,down:false},T=0;
+let size=function(){w=c.width=innerWidth*d;h=c.height=innerHeight*d};size();addEventListener('resize',()=>size());
+addEventListener('pointermove',e=>{m.x=e.clientX*d;m.y=e.clientY*d});addEventListener('pointerleave',()=>{m.x=m.y=-1e4});
+addEventListener('pointerdown',()=>m.down=true);addEventListener('pointerup',()=>m.down=false);
+let F=[];function boom(bx,by){const hue=R()*360;for(let i=0;i<90;i++){const a=R()*6.283,s=(R()*4+1)*d;F.push({x:bx,y:by,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:`hsl(${hue+R()*30},100%,65%)`})}}
+addEventListener('pointerdown',e=>boom(e.clientX*d,e.clientY*d));setInterval(()=>boom(w*(.2+R()*.6),h*(.15+R()*.4)),900);
+(function l2(){x.fillStyle='rgba(2,3,10,.2)';x.fillRect(0,0,w,h);for(const p of F){p.vy+=.05*d;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.l-=.012;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.fillRect(p.x,p.y,2*d,2*d)}x.globalAlpha=1;F=F.filter(p=>p.l>0);requestAnimationFrame(l2)})();
+</script>

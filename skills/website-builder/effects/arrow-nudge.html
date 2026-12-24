@@ -1,0 +1,7 @@
+<a class="fx" href="#">Learn more <i>&rsaquo;</i></a>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#fff;color:#0066cc;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.fx{color:#0066cc;padding:0;font-size:21px;font-weight:400;text-decoration:none;display:inline-flex;gap:4px;overflow:hidden}.fx i{font-style:normal;display:inline-block;transition:transform .35s}.fx:hover i,.fx.demo i{animation:nu .6s cubic-bezier(.6,0,.3,1)}@keyframes nu{50%{transform:translateX(18px);opacity:0}51%{transform:translateX(-18px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>

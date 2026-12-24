@@ -1,0 +1,7 @@
+<label class="fx se"><input placeholder="Search"><i>&#9906;</i></label>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;display:grid;place-items:center;background:#0b0b0d;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.fx{font:600 17px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:16px 30px;border-radius:980px;border:0;cursor:pointer;position:relative}.se{padding:0;background:#2c2c2e;height:52px;width:52px;overflow:hidden;transition:width .45s cubic-bezier(.7,0,.2,1)}.se input{position:absolute;inset:0;border:0;background:none;color:#fff;font:inherit;font-size:16px;padding:0 20px 0 50px;outline:none}.se i{position:absolute;left:0;top:0;width:52px;height:52px;display:grid;place-items:center;font-style:normal;font-size:22px;transform:rotate(-45deg);pointer-events:none}.se:hover,.se.demo,.se:focus-within{width:260px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(()=>{const els=document.querySelectorAll('.fx');let on=false;const id=setInterval(()=>{on=!on;els.forEach(e=>e.classList.toggle('demo',on))},1400);addEventListener('pointermove',()=>{clearInterval(id);els.forEach(e=>e.classList.remove('demo'))},{once:true})})()</script>
