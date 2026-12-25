@@ -9,6 +9,7 @@
 <img alt="Effects" src="https://img.shields.io/badge/effects-1035-111?style=flat-square">
 <img alt="Themes" src="https://img.shields.io/badge/themes-12-111?style=flat-square">
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
+<a href="https://github.com/praneshpadmanathan-svg/promptium-claude-skill/actions/workflows/check.yml"><img alt="Check" src="https://img.shields.io/github/actions/workflow/status/praneshpadmanathan-svg/promptium-claude-skill/check.yml?branch=main&style=flat-square&label=check"></a>
 <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill%20%2B%20plugin-c96442?style=flat-square">
 <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-111?style=flat-square">
 </p>
@@ -64,10 +65,10 @@ Rebuild everything: `cd src && ORIGIN=https://promptium-jet.vercel.app python3 b
 
 ## Contributing
 
-**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are in the [changelog](CHANGELOG.md).
+**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md) the [code of conduct](CODE_OF_CONDUCT.md) and the [accessibility statement](ACCESSIBILITY.md). Changes are in the [changelog](CHANGELOG.md).
 
 ## License
 
-MIT, free for personal and commercial use. Fonts used by the font effects are Google Fonts under the SIL Open Font License.
+MIT, free for personal and commercial use. Fonts used by the font effects are Google Fonts under the SIL Open Font License. The gallery's own fonts, Geist and Instrument Serif, are under the same license, with the texts in `src/fonts/`.
 
 Made by Pranesh. If this helps you, a star helps other people find it.

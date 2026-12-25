@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 · December 25, 2026
 
 - Contributors can add an effect as one file in `community/`, with credit on its page.
 - `src/check.py` checks contributed effects, and GitHub runs it on every pull request.
+- The bundled Geist and Instrument Serif fonts now come with their license texts.
+- Added an accessibility statement with known limits.
 - Rebuilding without changes no longer changes the skill zip.
 
 ## 1.1.0 · December 25, 2026
