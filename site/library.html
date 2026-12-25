@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Promptium · 1035 web effects, ready for AI</title>
+<title>Promptium Library · 1035 Free Web Effects for Claude and AI Website Builders</title>
 <meta name="claude:search" content="A minimal, premium gallery of 1035 live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects. Each card plays live; open one to see it full size, read its code and copy an AI-ready prompt or link. Like a component library or effects gallery for developers and AI coding tools.">
 <meta name="description" content="Promptium is a library of 1035 copy-ready web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects and loaders. Give any AI a link and it builds the effect for you.">
 <meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, loaders, ui animations, ai prompts, vibe coding">
@@ -416,7 +416,7 @@ function open(f){cur=f;lastFocus=document.activeElement;paused=true;[...live].fo
  $('#sh-params').innerHTML='';getParams(f).then(ps=>{if(cur===f)$('#sh-params').innerHTML=ps.map(([k,v])=>`<div><b>${esc(k)}</b> ${esc(v)}</div>`).join('');});
  $('#sh-code').textContent='Loading code…';getCode(f).then(c=>{if(cur===f)$('#sh-code').textContent=c});$('#sh-link').textContent=mdURL(f);$('#open-full').href=demo(f.slug);
  const fr=$('#sh-frame');fr.src='about:blank';setTimeout(()=>fr.src=demo(f.slug),30);$('#scrim').classList.add('open');$('#sheet').classList.add('open');document.body.style.overflow='hidden';document.title=`${f.name} · Promptium`;setTimeout(()=>$('#close').focus(),50)}
-function close(){paused=false;setTimeout(()=>document.querySelectorAll('.pv').forEach(pv=>{if(pv.__in)play(pv)}),450);if(lastFocus&&lastFocus.focus)lastFocus.focus();$('#scrim').classList.remove('open');$('#sheet').classList.remove('open');document.body.style.overflow='';setTimeout(()=>{if(!cur)$('#sh-frame').src='about:blank'},400);cur=null;document.title='Promptium · '+FX.length+' web effects, ready for AI';if(location.hash.startsWith('#fx/'))history.replaceState(null,'',location.pathname+location.search)}
+function close(){paused=false;setTimeout(()=>document.querySelectorAll('.pv').forEach(pv=>{if(pv.__in)play(pv)}),450);if(lastFocus&&lastFocus.focus)lastFocus.focus();$('#scrim').classList.remove('open');$('#sheet').classList.remove('open');document.body.style.overflow='';setTimeout(()=>{if(!cur)$('#sh-frame').src='about:blank'},400);cur=null;document.title='Promptium Library · '+FX.length+' Free Web Effects for Claude and AI Website Builders';if(location.hash.startsWith('#fx/'))history.replaceState(null,'',location.pathname+location.search)}
 function route(){const m=location.hash.match(/^#fx\/(.+)$/);if(m){const f=FX.find(x=>x.slug===m[1]);if(f)open(f)}else if(cur)close()}
 addEventListener('hashchange',route);route();
 {const c=new URLSearchParams(location.search).get('cat');if(c){const b=[...chips.querySelectorAll('.chip')].find(x=>x.firstChild.textContent===c);if(b){b.click();setTimeout(()=>{b.scrollIntoView({inline:'center',block:'nearest'});document.getElementById('library')&&document.getElementById('library').scrollIntoView()},60)}}}
