@@ -57,13 +57,14 @@ Every effect also has an AI-readable page, for example `https://promptium-jet.ve
 - `skills/website-builder/` — the skill: `SKILL.md`, the design guide and a catalog per category in `references/`, every effect in `effects/`, every theme in `themes/`
 - `.claude-plugin/` — Claude Code plugin and marketplace files
 - `site/` — the live gallery (served by Vercel)
+- `community/` — effects from contributors, one file each
 - `src/` — the source of every effect and theme, plus `build.py`, which builds the site and the skill
 
 Rebuild everything: `cd src && ORIGIN=https://promptium-jet.vercel.app python3 build.py ../site`
 
 ## Contributing
 
-New effects, themes and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are in the [changelog](CHANGELOG.md).
+**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are in the [changelog](CHANGELOG.md).
 
 ## License
 

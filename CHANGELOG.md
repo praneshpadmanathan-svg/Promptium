@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Contributors can add an effect as one file in `community/`, with credit on its page.
+- `src/check.py` checks contributed effects, and GitHub runs it on every pull request.
+- Rebuilding without changes no longer changes the skill zip.
+
 ## 1.1.0 · December 25, 2026
 
 - 42 new effects: 7 each in Cards, Charts & Data, Image & Media, Navigation & Menus, Page Transitions and Forms & Inputs (1,035 total).

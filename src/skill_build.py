@@ -87,7 +87,12 @@ def build(FX, CATS, THEMES, src_dir, repo_root, site_url):
     # zip for Claude.ai upload (also served by the site)
     zp = os.path.join(repo_root, "dist", "website-builder-skill.zip"); os.makedirs(os.path.dirname(zp), exist_ok=True)
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for root, _, files in os.walk(sk):
+        for root, dirs, files in os.walk(sk):
+            dirs.sort()
             for fn in sorted(files):
-                full = os.path.join(root, fn); z.write(full, os.path.join("website-builder", os.path.relpath(full, sk)))
+                full = os.path.join(root, fn)
+                # fixed date, so the zip only changes when its contents do
+                info = zipfile.ZipInfo(os.path.join("website-builder", os.path.relpath(full, sk)), (2026, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED; info.external_attr = 0o644 << 16
+                z.writestr(info, open(full, "rb").read(), compresslevel=9)
     return zp

@@ -1,4 +1,4 @@
-import json, os, shutil, html, sys
+import hashlib, json, os, shutil, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import fx1, fx2, fx3, fx4, fx5, fx6, fx7, fx8, fx9, fx10, fx11, fx12, fx13, fx14
 from fx1 import FX
@@ -10,6 +10,7 @@ import fx15  # lighting batch (free)
 import fx18, fx19, fx20  # tech, nature and new-category batches (free)
 import fx21, fx22  # Dec 25: cards, charts, media, nav, transitions, forms
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
+import community; community.load(FX)  # one file per effect in community/
 import datetime
 PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "")  # Premium is free for everyone until this date (inclusive)
 PROMO = bool(PROMO_UNTIL) and datetime.date.today() <= datetime.date.fromisoformat(PROMO_UNTIL)
@@ -42,6 +43,9 @@ def standalone(f):
 GLFB = """<script>(function(){var t=document.createElement('canvas');if(t.getContext('webgl')||t.getContext('experimental-webgl'))return;var s=document.createElement('style');s.textContent='canvas{opacity:0}body{background:radial-gradient(60% 80% at 30% 30%,#5e5ce6aa,transparent),radial-gradient(60% 80% at 75% 70%,#ff375f88,transparent),#07070a!important;animation:fbg 8s ease-in-out infinite alternate}@keyframes fbg{to{background-position:40px 30px,-40px -20px,0 0}}body::after{content:"Live preview needs WebGL";position:fixed;left:50%;bottom:18px;transform:translateX(-50%);font:500 12px system-ui;color:#fff9;letter-spacing:.02em}';document.head.appendChild(s)})()</script>"""
 RMFB = """<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script>"""
 
+def credit(f):
+    return f"Contributed by: https://github.com/{f['author']}\n\n" if f.get("author") else ""
+
 def spec(f):
     params = "\n".join(f"- `{k}`: {v}" for k, v in f["params"])
     return f"""# {f['name']} ({f['cat']})
@@ -52,7 +56,7 @@ Source: {ORIGIN}/fx/{f['slug']}.md · Live demo: {ORIGIN}/fx/run.html#{f['slug']
 
 Tags: {', '.join(f['tags'])}
 
-License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
+{credit(f)}License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 
 ## Instructions for the AI implementing this
 
@@ -113,7 +117,7 @@ for f in FX: open(os.path.join(OUT, "fx", "d", f["slug"] + ".html"), "w").write(
 json.dump([f["slug"] for f in FX], open(os.path.join(OUT, "fx", "slugs.json"), "w"), separators=(",",":"))
 open(os.path.join(OUT, "fx", "run.html"), "w").write("""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Promptium demo</title><style>html,body{margin:0;background:#000}</style></head><body><script>
 (async()=>{const s=decodeURIComponent(location.hash.slice(1));const r=await fetch('index.json?v=__V__');const all=await r.json();const h=all[s];if(!h){document.body.style.cssText='color:#888;font:14px system-ui;display:grid;place-items:center;height:100vh';document.body.textContent='Effect not found';return}document.open();document.write(h);document.close()})();
-</script></body></html>""".replace("__V__", str(len(FX)) + "-" + str(abs(hash("".join(f["code"] for f in FX))) % 10**8)))
+</script></body></html>""".replace("__V__", str(len(FX)) + "-" + hashlib.sha256("".join(f["code"] for f in FX).encode()).hexdigest()[:8]))
 
 tpl = open(os.path.join(os.path.dirname(__file__), "index.template.html")).read()
 counts = {c: sum(1 for f in FX if f["cat"] == c) for c in CATS}
