@@ -80,14 +80,19 @@ def build(FX, CATS, THEMES, src_dir, repo_root, site_url):
     # Claude Code plugin + marketplace
     cp = os.path.join(repo_root, ".claude-plugin"); os.makedirs(cp, exist_ok=True)
     desc = f"{len(FX)} studio-quality web effects and {len(THEMES)} animated site themes that Claude can build into any website."
-    json.dump({"name": "website-builder", "description": desc, "version": "1.1.0", "author": {"name": "Pranesh"}, "homepage": site_url, "repository": REPO_URL, "license": "MIT",
+    json.dump({"name": "website-builder", "description": desc, "version": "1.2.0", "author": {"name": "Pranesh"}, "homepage": site_url, "repository": REPO_URL, "license": "MIT",
                "keywords": ["website", "web design", "animations", "landing page", "css", "webgl", "ui", "frontend"]}, open(os.path.join(cp, "plugin.json"), "w"), indent=2)
     json.dump({"name": "promptium", "owner": {"name": "Pranesh"}, "metadata": {"description": "A free Claude skill with " + str(len(FX)) + " web effects and " + str(len(THEMES)) + " animated site themes for building premium websites."}, "plugins": [{"name": "website-builder", "source": "./", "description": desc}]},
               open(os.path.join(cp, "marketplace.json"), "w"), indent=2)
     # zip for Claude.ai upload (also served by the site)
     zp = os.path.join(repo_root, "dist", "website-builder-skill.zip"); os.makedirs(os.path.dirname(zp), exist_ok=True)
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for root, _, files in os.walk(sk):
+        for root, dirs, files in os.walk(sk):
+            dirs.sort()
             for fn in sorted(files):
-                full = os.path.join(root, fn); z.write(full, os.path.join("website-builder", os.path.relpath(full, sk)))
+                full = os.path.join(root, fn)
+                # fixed date, so the zip only changes when its contents do
+                info = zipfile.ZipInfo(os.path.join("website-builder", os.path.relpath(full, sk)), (2026, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED; info.external_attr = 0o644 << 16
+                z.writestr(info, open(full, "rb").read(), compresslevel=9)
     return zp

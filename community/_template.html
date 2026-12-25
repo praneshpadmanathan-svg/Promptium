@@ -1,0 +1,18 @@
+<!--
+slug: your-effect-name
+name: Your Effect Name
+category: Backgrounds
+summary: One sentence saying what people see, between 30 and 250 characters.
+tags: ambient, css-only, hero
+author: your-github-username
+params:
+  --speed: how fast it moves (default 12s)
+  --a / --b: the two colors
+-->
+<div class="your-effect"></div>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#07070a}
+.your-effect{position:fixed;inset:0;--speed:12s;--a:#2e7bff;--b:#00e0b8;background:linear-gradient(120deg,var(--a),var(--b));background-size:200% 200%;animation:your-effect var(--speed) ease-in-out infinite alternate}
+@keyframes your-effect{to{background-position:100% 100%}}
+@media (prefers-reduced-motion:reduce){.your-effect{animation:none}}
+</style>

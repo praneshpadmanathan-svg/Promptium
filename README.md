@@ -9,6 +9,7 @@
 <img alt="Effects" src="https://img.shields.io/badge/effects-1035-111?style=flat-square">
 <img alt="Themes" src="https://img.shields.io/badge/themes-12-111?style=flat-square">
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
+<a href="https://github.com/praneshpadmanathan-svg/promptium-claude-skill/actions/workflows/check.yml"><img alt="Check" src="https://img.shields.io/github/actions/workflow/status/praneshpadmanathan-svg/promptium-claude-skill/check.yml?branch=main&style=flat-square&label=check"></a>
 <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill%20%2B%20plugin-c96442?style=flat-square">
 <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-111?style=flat-square">
 </p>
@@ -57,16 +58,17 @@ Every effect also has an AI-readable page, for example `https://promptium-jet.ve
 - `skills/website-builder/` — the skill: `SKILL.md`, the design guide and a catalog per category in `references/`, every effect in `effects/`, every theme in `themes/`
 - `.claude-plugin/` — Claude Code plugin and marketplace files
 - `site/` — the live gallery (served by Vercel)
+- `community/` — effects from contributors, one file each
 - `src/` — the source of every effect and theme, plus `build.py`, which builds the site and the skill
 
 Rebuild everything: `cd src && ORIGIN=https://promptium-jet.vercel.app python3 build.py ../site`
 
 ## Contributing
 
-New effects, themes and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are in the [changelog](CHANGELOG.md).
+**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md) and the [accessibility statement](ACCESSIBILITY.md). Changes are in the [changelog](CHANGELOG.md).
 
 ## License
 
-MIT, free for personal and commercial use. Fonts used by the font effects are Google Fonts under the SIL Open Font License.
+MIT, free for personal and commercial use. Fonts used by the font effects are Google Fonts under the SIL Open Font License. The gallery's own fonts, Geist and Instrument Serif, are under the same license, with the texts in `src/fonts/`.
 
 Made by Pranesh. If this helps you, a star helps other people find it.
