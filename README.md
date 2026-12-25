@@ -65,7 +65,7 @@ Rebuild everything: `cd src && ORIGIN=https://promptium-jet.vercel.app python3 b
 
 ## Contributing
 
-**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md) the [code of conduct](CODE_OF_CONDUCT.md) and the [accessibility statement](ACCESSIBILITY.md). Changes are in the [changelog](CHANGELOG.md).
+**Add an effect in one file:** copy `community/_template.html`, write your effect, run `python3 src/check.py`, open a pull request. You get credited on its page. New themes and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md) and the [accessibility statement](ACCESSIBILITY.md). Changes are in the [changelog](CHANGELOG.md).
 
 ## License
 
