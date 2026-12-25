@@ -186,7 +186,7 @@ footer{position:relative;z-index:2;padding:30px 4vw 40px;display:flex;justify-co
  <div class="secure reveal"><span>Bank-grade encryption</span><span>Freeze your card in one tap</span><span>Real people on support, all day</span></div>
 </section>
 </main>
-<footer><span>Ferrow is a fictional demo brand.</span><span>© Ferrow</span></footer>
+<footer><span>Ferrow is a fictional demo brand.</span><span>© Ferrow</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></footer>
 <script>
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const h1=document.getElementById('h1');h1.innerHTML=h1.innerHTML.split(/(<span class="hl">.*?<\/span>|\s+)/).map((s,i)=>!s.trim()?s:`<span class="w"><span style="animation-delay:${.15+i*.06}s">${s}</span></span>`).join('');

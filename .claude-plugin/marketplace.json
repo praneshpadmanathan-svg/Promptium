@@ -4,13 +4,13 @@
     "name": "Pranesh"
   },
   "metadata": {
-    "description": "A free Claude skill with 993 web effects and 12 animated site themes for building premium websites."
+    "description": "A free Claude skill with 1035 web effects and 12 animated site themes for building premium websites."
   },
   "plugins": [
     {
       "name": "website-builder",
       "source": "./",
-      "description": "993 premium web effects and 12 animated site themes that Claude can build into any website."
+      "description": "1035 studio-quality web effects and 12 animated site themes that Claude can build into any website."
     }
   ]
 }

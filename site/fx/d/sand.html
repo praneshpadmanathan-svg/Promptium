@@ -14,4 +14,4 @@ const S=4;let gw,gh,G;size=function(){w=c.width=innerWidth*d;h=c.height=innerHei
 for(let yy=gh-2;yy>=0;yy--)for(let xx=0;xx<gw;xx++){const i=yy*gw+xx,v=G[i];if(!v)continue;const b=i+gw;if(!G[b]){G[b]=v;G[i]=0}else{const dir=R()<.5?-1:1,nx=xx+dir;if(nx>=0&&nx<gw&&!G[b+dir]){G[b+dir]=v;G[i]=0}}}
 x.fillStyle='#111';x.fillRect(0,0,w,h);for(let i=0;i<G.length;i++)if(G[i]){x.fillStyle=`hsl(${G[i]-1},70%,60%)`;x.fillRect((i%gw)*S*d,((i/gw)|0)*S*d,S*d,S*d)}if(G.filter(Boolean).length>gw*gh*.5)G.fill(0);requestAnimationFrame(l2)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

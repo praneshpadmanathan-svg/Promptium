@@ -44,7 +44,7 @@ nav .c{padding:8px 16px;border-radius:999px;background:var(--fg);color:#020205;f
 @media(max-width:700px){nav .l{display:none}}
 main{position:relative;z-index:2}
 section{min-height:100vh;display:grid;place-items:center;padding:16vh 6vw}
-.hero{text-align:center}
+.hero{text-align:center;position:relative}
 .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--hot);opacity:0;animation:fade 1.4s .3s var(--ease) forwards}
 h1{font-size:clamp(54px,11vw,170px);line-height:.88;letter-spacing:-.055em;font-weight:500;margin:22px 0 0}
 h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}

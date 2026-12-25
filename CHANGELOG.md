@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 · December 25, 2026
+
+- 42 new effects: 7 each in Cards, Charts & Data, Image & Media, Navigation & Menus, Page Transitions and Forms & Inputs (1,035 total).
+- Fixes from a full QA pass: phone layout of the library nav and filters, search results hidden behind the filter bar, the home page category carousel, gaps and overlaps on the home page, theme previews, the Thornwick theme's header.
+- Shader previews show a soft fallback when a browser has no WebGL.
+- Animations slow down for people who turn on reduced motion.
+- Theme pages now have share previews and are listed in the sitemap.
+- Removed the last leftover Premium code. Everything is free.
+
 ## 1.0.0 · December 24, 2026
 
 First public release of Promptium as a Claude skill.

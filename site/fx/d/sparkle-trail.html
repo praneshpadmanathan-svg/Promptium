@@ -15,4 +15,4 @@ function star(cx,cy,r){x.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,rr
  x.clearRect(0,0,w,h);for(const s of p){s.vy+=GRAVITY*d;s.x+=s.vx;s.y+=s.vy;s.life-=.018;x.globalAlpha=Math.max(0,s.life)*(.6+.4*Math.sin(t*20+s.r));x.fillStyle=s.c;star(s.x,s.y,s.r*s.life)}
  p=p.filter(s=>s.life>0);x.globalAlpha=1;requestAnimationFrame(loop)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

@@ -169,7 +169,7 @@ header nav a:hover::after,header nav a:focus-visible::after{transform:scaleX(1);
 <section class="contact" id="contact" aria-labelledby="c-h">
  <div class="lbl" style="color:#ebe6dd88" id="c-h">(05) Start a project</div>
  <a class="big" href="#contact">Let's build <i>something</i><br><span class="u">quiet.</span></a>
- <div class="foot"><span>Studio 4, Harbour Yard</span><span>Open Monday to Friday, 9 to 6</span><span>© Morrow Kell</span></div>
+ <div class="foot"><span>Studio 4, Harbour Yard</span><span>Open Monday to Friday, 9 to 6</span><span>© Morrow Kell</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></div>
 </section>
 </main>
 <script>

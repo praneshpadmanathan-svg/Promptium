@@ -92,6 +92,15 @@ footer{position:relative;z-index:2;padding:30px 4vw 40px;display:flex;justify-co
 .reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important}}
 </style>
+<meta property="og:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptium: every effect, one link away. A black hole with a glowing ring on a starfield.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:site_name" content="Promptium">
+<meta property="og:title" content="Hollowpine · Independent game studio">
+<meta property="og:type" content="website">
 </head>
 <body>
 <canvas id="pt" aria-hidden="true"></canvas>
@@ -130,7 +139,7 @@ footer{position:relative;z-index:2;padding:30px 4vw 40px;display:flex;justify-co
  <a class="btn p cut reveal" href="#playtest" data-scr>Join the playtest</a>
 </section>
 </main>
-<footer><span>Hollowpine Games</span><span>Made by hand in a converted mill</span><span>© Hollowpine</span></footer>
+<footer><span>Hollowpine Games</span><span>Made by hand in a converted mill</span><span>© Hollowpine</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></footer>
 <script type="x-shader/x-fragment" id="fs">
 precision highp float;
 uniform vec2 r,m;uniform float t,s;uniform vec3 c1,c2;

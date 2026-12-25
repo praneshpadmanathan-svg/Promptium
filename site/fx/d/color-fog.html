@@ -13,4 +13,4 @@ const o=document.createElement('canvas'),ox=o.getContext('2d');o.width=64;o.heig
 function frame(){for(let j=0;j<40;j++)for(let i=0;i<64;i++){const v=(Math.sin(i*.13+T*.25)+Math.sin(j*.19-T*.2)+Math.sin((i+j)*.09+T*.15)+Math.sin(Math.hypot(i-32,j-20)*.18-T*.3))/4,u=Math.sin(i*.07-j*.11+T*.12),k=(j*64+i)*4;im.data[k]=200+v*55;im.data[k+1]=150+u*60-v*20;im.data[k+2]=210+u*40;im.data[k+3]=255}ox.putImageData(im,0,0);x.imageSmoothingEnabled=true;x.drawImage(o,0,0,w,h)}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

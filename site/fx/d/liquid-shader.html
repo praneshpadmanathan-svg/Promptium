@@ -18,7 +18,7 @@ const pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,vs));g.attachSha
 g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
 const l=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
 const ur=g.getUniformLocation(pr,'r'),ut=g.getUniformLocation(pr,'t');
-function size(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;g.viewport(0,0,c.width,c.height)}addEventListener('resize',size);size();
+function size(){c.width=innerWidth*Math.min(devicePixelRatio||1,2);c.height=innerHeight*Math.min(devicePixelRatio||1,2);g.viewport(0,0,c.width,c.height)}addEventListener('resize',size);size();
 (function loop(ms){g.uniform2f(ur,c.width,c.height);g.uniform1f(ut,ms/1000);g.drawArrays(g.TRIANGLES,0,3);requestAnimationFrame(loop)})(0);
 </script>
-</body></html>
+<script>(function(){var t=document.createElement('canvas');if(t.getContext('webgl')||t.getContext('experimental-webgl'))return;var s=document.createElement('style');s.textContent='canvas{opacity:0}body{background:radial-gradient(60% 80% at 30% 30%,#5e5ce6aa,transparent),radial-gradient(60% 80% at 75% 70%,#ff375f88,transparent),#07070a!important;animation:fbg 8s ease-in-out infinite alternate}@keyframes fbg{to{background-position:40px 30px,-40px -20px,0 0}}body::after{content:"Live preview needs WebGL";position:fixed;left:50%;bottom:18px;transform:translateX(-50%);font:500 12px system-ui;color:#fff9;letter-spacing:.02em}';document.head.appendChild(s)})()</script><script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

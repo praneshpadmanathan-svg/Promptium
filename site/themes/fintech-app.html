@@ -104,6 +104,15 @@ footer{position:relative;z-index:2;padding:30px 4vw 40px;display:flex;justify-co
 .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important}}
 </style>
+<meta property="og:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptium: every effect, one link away. A black hole with a glowing ring on a starfield.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:site_name" content="Promptium">
+<meta property="og:title" content="Ferrow · Money that moves with you">
+<meta property="og:type" content="website">
 </head>
 <body>
 <canvas id="mesh" aria-hidden="true"></canvas>
@@ -163,7 +172,7 @@ footer{position:relative;z-index:2;padding:30px 4vw 40px;display:flex;justify-co
  <div class="secure reveal"><span>Bank-grade encryption</span><span>Freeze your card in one tap</span><span>Real people on support, all day</span></div>
 </section>
 </main>
-<footer><span>Ferrow is a fictional demo brand.</span><span>© Ferrow</span></footer>
+<footer><span>Ferrow is a fictional demo brand.</span><span>© Ferrow</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></footer>
 <script>
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const h1=document.getElementById('h1');h1.innerHTML=h1.innerHTML.split(/(<span class="hl">.*?<\/span>|\s+)/).map((s,i)=>!s.trim()?s:`<span class="w"><span style="animation-delay:${.15+i*.06}s">${s}</span></span>`).join('');

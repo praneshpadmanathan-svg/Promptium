@@ -15,4 +15,4 @@ let last=0;(function loop(t){if(t-last>45){last=t;x.fillStyle='rgba(0,0,0,.08)';
   if(y>h&&Math.random()>.975)drops[i]=0;drops[i]++}}
  requestAnimationFrame(loop)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

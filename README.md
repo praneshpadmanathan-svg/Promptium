@@ -2,11 +2,11 @@
 
 <h1 align="center">Promptium · Claude Website Builder skill</h1>
 
-<p align="center"><b>A free Claude skill that makes every website Claude builds look premium.</b><br>993 tested web effects, 12 complete animated site themes, and a design guide that teaches Claude to pick only what looks best.</p>
+<p align="center"><b>A free Claude skill that makes every website Claude builds look premium.</b><br>1,035 tested web effects, 12 complete animated site themes, and a design guide that teaches Claude to pick only what looks best.</p>
 
 <p align="center">
 <a href="https://promptium-jet.vercel.app"><img alt="Live gallery" src="https://img.shields.io/badge/live%20gallery-promptium-d4a85a?style=flat-square"></a>
-<img alt="Effects" src="https://img.shields.io/badge/effects-993-111?style=flat-square">
+<img alt="Effects" src="https://img.shields.io/badge/effects-1035-111?style=flat-square">
 <img alt="Themes" src="https://img.shields.io/badge/themes-12-111?style=flat-square">
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
 <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill%20%2B%20plugin-c96442?style=flat-square">
@@ -30,7 +30,7 @@ Ask Claude for "a landing page for my bakery" and, with this skill installed, it
 
 | | |
 |---|---|
-| **993 effects in 16 categories** | Backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover, cards, navigation and menus, page transitions, forms, image and media, charts, loaders, 3D, scroll |
+| **1,035 effects in 16 categories** | Backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover, cards, navigation and menus, page transitions, forms, image and media, charts, loaders, 3D, scroll |
 | **12 whole-site themes** | A black hole observatory, an aurora retreat, a watchmaker, an AI startup, deep ocean research, an architecture studio, a music festival, a coffee roastery, a fashion lookbook, a fintech app, a gaming studio, a botanical garden |
 | **Zero dependencies** | Plain HTML, CSS and JavaScript that Claude adapts to React, Next.js, Vue, Svelte, Astro or plain HTML |
 | **Built well** | Respects reduced motion, caps pixel ratio, pauses when hidden, accessible text |

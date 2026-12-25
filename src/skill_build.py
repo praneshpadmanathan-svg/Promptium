@@ -79,8 +79,8 @@ def build(FX, CATS, THEMES, src_dir, repo_root, site_url):
     shutil.copy(os.path.join(repo_root, "LICENSE"), os.path.join(sk, "LICENSE.txt"))
     # Claude Code plugin + marketplace
     cp = os.path.join(repo_root, ".claude-plugin"); os.makedirs(cp, exist_ok=True)
-    desc = f"{len(FX)} premium web effects and {len(THEMES)} animated site themes that Claude can build into any website."
-    json.dump({"name": "website-builder", "description": desc, "version": "1.0.0", "author": {"name": "Pranesh"}, "homepage": site_url, "repository": REPO_URL, "license": "MIT",
+    desc = f"{len(FX)} studio-quality web effects and {len(THEMES)} animated site themes that Claude can build into any website."
+    json.dump({"name": "website-builder", "description": desc, "version": "1.1.0", "author": {"name": "Pranesh"}, "homepage": site_url, "repository": REPO_URL, "license": "MIT",
                "keywords": ["website", "web design", "animations", "landing page", "css", "webgl", "ui", "frontend"]}, open(os.path.join(cp, "plugin.json"), "w"), indent=2)
     json.dump({"name": "promptium", "owner": {"name": "Pranesh"}, "metadata": {"description": "A free Claude skill with " + str(len(FX)) + " web effects and " + str(len(THEMES)) + " animated site themes for building premium websites."}, "plugins": [{"name": "website-builder", "source": "./", "description": desc}]},
               open(os.path.join(cp, "marketplace.json"), "w"), indent=2)

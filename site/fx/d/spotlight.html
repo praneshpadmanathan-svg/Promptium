@@ -15,4 +15,4 @@ addEventListener('pointermove',e=>{auto=false;tx=e.clientX;ty=e.clientY});
 (function loop(t){if(auto){tx=innerWidth/2+Math.cos(t/900)*innerWidth*.3;ty=innerHeight/2+Math.sin(t/700)*innerHeight*.25}
  cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;s.style.setProperty('--x',cx+'px');s.style.setProperty('--y',cy+'px');requestAnimationFrame(loop)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

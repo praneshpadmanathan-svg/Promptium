@@ -30,7 +30,7 @@ License: MIT (free for personal and commercial use). See https://promptium-jet.v
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh}</style>
 <script>
 const c=document.getElementById('c'),x=c.getContext('2d');let w,h,stars=[],speed=2,target=2;const COUNT=600;
-function size(){w=c.width=innerWidth*devicePixelRatio;h=c.height=innerHeight*devicePixelRatio}
+function size(){w=c.width=innerWidth*Math.min(devicePixelRatio||1,2);h=c.height=innerHeight*Math.min(devicePixelRatio||1,2)}
 addEventListener('resize',size);size();
 for(let i=0;i<COUNT;i++)stars.push({x:(Math.random()-.5)*w,y:(Math.random()-.5)*h,z:Math.random()*w});
 addEventListener('pointerdown',()=>target=24);addEventListener('pointerup',()=>target=2);

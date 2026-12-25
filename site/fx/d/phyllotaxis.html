@@ -13,4 +13,4 @@ function frame(){x.fillStyle='rgba(10,9,8,.35)';x.fillRect(0,0,w,h);const N=900,
  for(let i=0;i<N;i++){const k=i/N,rr=Math.sqrt(k)*s,a=i*ga+T*.08,sz=(1+k*2.4)*d*(.85+.15*Math.sin(T*1.5-k*12));x.fillStyle=`hsl(${35+k*20},${70-k*20}%,${78-k*30}%)`;x.beginPath();x.arc(w/2+Math.cos(a)*rr,h/2+Math.sin(a)*rr,sz,0,7);x.fill()}}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

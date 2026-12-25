@@ -8,6 +8,7 @@ _N2 = len(FX)
 PREMIUM = set()  # everything is free (Dec 24, 2026)
 import fx15  # lighting batch (free)
 import fx18, fx19, fx20  # tech, nature and new-category batches (free)
+import fx21, fx22  # Dec 25: cards, charts, media, nav, transitions, forms
 PREMIUM_URL = os.environ.get("PREMIUM_URL", "")
 import datetime
 PROMO_UNTIL = os.environ.get("PROMO_UNTIL", "")  # Premium is free for everyone until this date (inclusive)
@@ -34,8 +35,12 @@ def standalone(f):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(f['name'])} · {SITE}</title><meta name="robots" content="noindex"></head>
 <body>
-{f['code']}</body></html>
+{f['code']}{GLFB if 'webgl' in f['code'] else ''}{RMFB if ('requestAnimationFrame' in f['code'] and 'prefers-reduced-motion' not in f['code']) else ''}</body></html>
 """
+
+# gallery-only helpers (not part of the code handed to an AI)
+GLFB = """<script>(function(){var t=document.createElement('canvas');if(t.getContext('webgl')||t.getContext('experimental-webgl'))return;var s=document.createElement('style');s.textContent='canvas{opacity:0}body{background:radial-gradient(60% 80% at 30% 30%,#5e5ce6aa,transparent),radial-gradient(60% 80% at 75% 70%,#ff375f88,transparent),#07070a!important;animation:fbg 8s ease-in-out infinite alternate}@keyframes fbg{to{background-position:40px 30px,-40px -20px,0 0}}body::after{content:"Live preview needs WebGL";position:fixed;left:50%;bottom:18px;transform:translateX(-50%);font:500 12px system-ui;color:#fff9;letter-spacing:.02em}';document.head.appendChild(s)})()</script>"""
+RMFB = """<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script>"""
 
 def spec(f):
     params = "\n".join(f"- `{k}`: {v}" for k, v in f["params"])
@@ -176,7 +181,8 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 th = open(os.path.join(os.path.dirname(__file__), "themes.template.html")).read()
 th = th.replace("__THEMES__", json.dumps(THEMES).replace("</", "<\\/")).replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX)))
 open(os.path.join(OUT, "themes.html"), "w").write(th)
-for _p in ("index.html", "library.html", "themes.html", "legal.html"): add_og(_p)
+for _p in ["index.html", "library.html", "themes.html", "legal.html"] + [f"themes/{t['slug']}.html" for t in THEMES]: add_og(_p)
+open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls + [f"{ORIGIN}/themes/{t['slug']}.html" for t in THEMES] + [f"{ORIGIN}/themes/{t['slug']}.md" for t in THEMES]) + "</urlset>\n")
 # ---- the Claude skill ----
 import skill_build
 _zip = skill_build.build(FX, CATS, THEMES, os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ORIGIN)

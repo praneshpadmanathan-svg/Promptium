@@ -41,7 +41,7 @@ const pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,vs));g.attachSha
 g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
 const l=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
 const ur=g.getUniformLocation(pr,'r'),ut=g.getUniformLocation(pr,'t');
-function size(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;g.viewport(0,0,c.width,c.height)}addEventListener('resize',size);size();
+function size(){c.width=innerWidth*Math.min(devicePixelRatio||1,2);c.height=innerHeight*Math.min(devicePixelRatio||1,2);g.viewport(0,0,c.width,c.height)}addEventListener('resize',size);size();
 (function loop(ms){g.uniform2f(ur,c.width,c.height);g.uniform1f(ut,ms/1000);g.drawArrays(g.TRIANGLES,0,3);requestAnimationFrame(loop)})(0);
 </script>
 ```

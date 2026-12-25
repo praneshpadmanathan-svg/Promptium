@@ -20,4 +20,4 @@ function frame(){x.clearRect(0,0,w,h);let g=x.createRadialGradient(cx,cy,R0*.2,c
  x.globalCompositeOperation='source-over';x.strokeStyle='rgba(255,255,255,.18)';x.lineWidth=2*d;x.beginPath();x.arc(cx,cy,R0,3.6,4.6);x.stroke()}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

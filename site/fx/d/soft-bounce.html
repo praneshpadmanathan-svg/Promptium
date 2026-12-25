@@ -17,4 +17,4 @@ function frame(){x.clearRect(0,0,w,h);
  for(const b of B){x.fillStyle='rgba(0,0,0,.07)';x.beginPath();x.ellipse(b.x,h-2*d,b.r*(.6+.4*b.y/h),b.r*.15,0,0,7);x.fill();const g=x.createRadialGradient(b.x-b.r*.35,b.y-b.r*.4,b.r*.1,b.x,b.y,b.r);g.addColorStop(0,'#fff');g.addColorStop(.25,b.c);g.addColorStop(1,b.c);x.fillStyle=g;x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.fill()}}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

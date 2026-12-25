@@ -17,4 +17,4 @@ function frame(){for(let k=0;k<8;k++){const dt=.0016;acc();for(const b of B){b.v
  B.forEach((b,i)=>{const t=tr[i];t.push([w/2+b.x*s,h/2+b.y*s]);if(t.length>170)t.shift();x.strokeStyle=COL[i];for(let k=1;k<t.length;k++){x.globalAlpha=k/t.length*.8;x.beginPath();x.moveTo(t[k-1][0],t[k-1][1]);x.lineTo(t[k][0],t[k][1]);x.stroke()}x.globalAlpha=1;x.shadowBlur=16*d;x.shadowColor=COL[i];x.fillStyle=COL[i];x.beginPath();x.arc(w/2+b.x*s,h/2+b.y*s,5*d,0,7);x.fill();x.shadowBlur=0})}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

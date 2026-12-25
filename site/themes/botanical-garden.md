@@ -44,7 +44,7 @@ a{color:inherit;text-decoration:none}
 .vines .lf.on{transform:scale(1)}
 .vines .bl{fill:var(--acc);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform 1.1s var(--ease),fill .6s}
 .vines .bl.on{transform:scale(1)}
-nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 nav b{font-family:"Libre Caslon Display",serif;font-weight:400;font-size:22px}
 nav .l{display:flex;gap:26px;font-size:14px}
 nav .l a{opacity:.8}nav .l a:hover{opacity:1}
@@ -159,7 +159,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;paddin
  <div class="hrs"><div><span>Spring and summer</span><b>9:00 to 19:00</b></div><div><span>Autumn</span><b>9:00 to 17:30</b></div><div><span>Winter</span><b>10:00 to 16:00</b></div><div><span>Glasshouses close</span><b>30 min earlier</b></div></div>
 </section>
 </main>
-<footer><span>Thornwick Botanic Garden</span><span>Garden Lane, Thornwick</span><span>© Thornwick</span></footer>
+<footer><span>Thornwick Botanic Garden</span><span>Garden Lane, Thornwick</span><span>© Thornwick</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></footer>
 <script>
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
 // ---- season palettes: bg, ink, accent, leaf, card, petal ----

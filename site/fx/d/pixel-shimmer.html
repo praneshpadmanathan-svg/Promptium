@@ -13,4 +13,4 @@ let G=[],cs=16,cols=0,rows=0;onsize=()=>{cs=16*d;cols=Math.ceil(w/cs);rows=Math.
 function frame(){x.clearRect(0,0,w,h);for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const q=G[j*cols+i];if(R()<.004)q.t=R()<.7?R()*.15:.25+R()*.45;q.a+=(q.t-q.a)*.03;const wv=.5+.5*Math.sin(i*.12+j*.08-T*.8);x.fillStyle=`hsla(${220+wv*40},70%,${55+wv*15}%,${q.a})`;x.fillRect(i*cs+d,j*cs+d,cs-2*d,cs-2*d)}}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

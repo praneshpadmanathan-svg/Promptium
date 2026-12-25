@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Promptium Themes · Prebuilt animated sites your AI can build</title>
-<meta name="description" content="Prebuilt, fully animated website themes with an AI link each. Promptium is a free library of 993 live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover effects. Each one has a link your AI can read and build.">
+<meta name="description" content="Prebuilt, fully animated website themes with an AI link each. Promptium is a free library of 1035 live web effects: animated backgrounds, WebGL shaders, particles, cursor trails, text, fonts, buttons and hover effects. Each one has a link your AI can read and build.">
 <meta name="keywords" content="web effects, css animations, animated backgrounds, webgl shaders, cursor trail effect, text animation, hover effects, button animations, loaders, ai prompts, vibe coding, llms.txt">
 <link rel="canonical" href="https://promptium-jet.vercel.app/themes.html">
 <link rel="alternate" type="text/plain" title="LLM index" href="llms.txt">
 <meta property="og:title" content="Promptium · Every effect, one link away">
-<meta property="og:description" content="993 live web effects. Hand your AI one link and it builds the effect into your site.">
+<meta property="og:description" content="1035 live web effects. Hand your AI one link and it builds the effect into your site.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://promptium-jet.vercel.app/">
 <meta name="theme-color" content="#0a0a09">
@@ -73,7 +73,7 @@ h1 i.s{font-size:1.08em}
 .t{position:relative;border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transition:translate .6s var(--ease),box-shadow .6s}
 .t:hover{translate:0 -6px;box-shadow:inset 0 0 0 1px #d9c4a066,0 30px 80px #0009}
 .t .shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(circle at 50% 50%,#1b1a2a,#0a0a09)}
-.t .shot iframe{position:absolute;inset:0;width:250%;height:250%;transform:scale(.4);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .8s}
+.t .shot iframe{position:absolute;inset:0;width:200%;height:200%;transform:scale(.5);transform-origin:0 0;border:0;pointer-events:none;opacity:0;transition:opacity .8s}
 .t .shot iframe.ready{opacity:1}
 .t .shot::after{content:"Live preview";position:absolute;left:16px;top:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#000a;backdrop-filter:blur(8px);color:#f3efe8cc}
 .t .b{padding:26px 28px 28px}
@@ -89,6 +89,7 @@ h1 i.s{font-size:1.08em}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--mute);margin-top:100px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:860px){.tg{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <meta property="og:image" content="https://promptium-jet.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
@@ -115,8 +116,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const tg=document.getElementById('tg');
 TH.forEach(t=>{const a=document.createElement('article');a.className='t';
  a.innerHTML=`<div class="shot" data-s="${t.slug}"></div><div class="b"><div class="k">${esc(t.kind)}</div><h2>${esc(t.name)}</h2><p>${esc(t.summary)}</p><ul>${t.animations.slice(0,6).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="act"><button class="btn p" data-copy="${t.slug}">Copy AI link</button><a class="btn g" href="themes/${t.slug}.html" target="_blank" rel="noopener">Open full site &rarr;</a></div></div>`;tg.appendChild(a)});
-const live=new Set(),MAX=3;
-const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting){if(s.querySelector('iframe'))return;if(live.size>=MAX){const o=live.values().next().value;o.querySelector('iframe')?.remove();live.delete(o)}const i=document.createElement('iframe');i.title=s.dataset.s;i.tabIndex=-1;i.setAttribute('aria-hidden','true');i.onload=()=>i.classList.add('ready');i.src=`themes/${s.dataset.s}.html`;s.appendChild(i);live.add(s)}else{s.querySelector('iframe')?.remove();live.delete(s)}}),{rootMargin:'100px 0px'});
+const live=new Set(),vis=new Set(),MAX=4;
+const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting){vis.add(s);if(s.querySelector('iframe'))return;if(live.size>=MAX){const o=[...live].find(x=>!vis.has(x))||live.values().next().value;o.querySelector('iframe')?.remove();live.delete(o)}const i=document.createElement('iframe');i.title=s.dataset.s;i.tabIndex=-1;i.setAttribute('aria-hidden','true');i.setAttribute('scrolling','no');i.onload=()=>i.classList.add('ready');i.src=`themes/${s.dataset.s}.html`;s.appendChild(i);live.add(s)}else{vis.delete(s);s.querySelector('iframe')?.remove();live.delete(s)}}),{rootMargin:'0px'});
 document.querySelectorAll('.shot').forEach(s=>io.observe(s));
 function toast(m){const el=document.getElementById('toast');el.textContent=m;el.classList.add('on');clearTimeout(el.t);el.t=setTimeout(()=>el.classList.remove('on'),2000)}
 tg.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const u=`${base}/themes/${b.dataset.copy}.md`;try{await navigator.clipboard.writeText(u)}catch{}toast('AI link copied. Paste it into your AI with what your site is about.')});

@@ -141,7 +141,7 @@ footer{position:relative;z-index:2;padding:8vh 4vw;display:flex;justify-content:
  </div>
 </section>
 </main>
-<footer><span>Lumen Drift · Saltflat Valley</span><span>All ages until 10 PM · Bring water</span><span>© Lumen Drift</span></footer>
+<footer><span>Lumen Drift · Saltflat Valley</span><span>All ages until 10 PM · Bring water</span><span>© Lumen Drift</span><span><a href="https://promptium-jet.vercel.app/themes.html" style="color:inherit">A Promptium theme</a></span></footer>
 <script type="x-shader/x-fragment" id="fs">
 precision highp float;
 uniform vec2 r;uniform float t,b,s;

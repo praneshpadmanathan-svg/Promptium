@@ -13,4 +13,4 @@ const c=document.getElementById('grain'),x=c.getContext('2d');c.width=256;c.heig
 const img=x.createImageData(256,256);
 (function loop(t){if(t-last>1000/FPS){last=t;const a=img.data;for(let i=0;i<a.length;i+=4){const v=Math.random()*255;a[i]=a[i+1]=a[i+2]=v;a[i+3]=255}x.putImageData(img,0,0)}requestAnimationFrame(loop)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

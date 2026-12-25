@@ -20,4 +20,4 @@ function frame(){x.clearRect(0,0,w,h);for(const q of N){q.x=q.bx+Math.sin(T*.3+q
  for(const q of N){x.fillStyle=`rgba(200,225,255,${.3+q.g*.65})`;x.beginPath();x.arc(q.x,q.y,(2+q.g*2.5)*d,0,7);x.fill()}}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>

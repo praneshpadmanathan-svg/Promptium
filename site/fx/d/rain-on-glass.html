@@ -22,4 +22,4 @@ function frame(){x.drawImage(bgc,0,0);for(let i=0;i<3;i++)drop(sx,R()*w,R()*h,(.
  x.drawImage(sc,0,0);for(const q of drops)drop(x,q.x,q.y,q.r)}
 size();(function L(ms){T=ms/1000;frame();requestAnimationFrame(L)})(0);
 </script>
-</body></html>
+<script>(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=window.requestAnimationFrame.bind(window),n=0;window.requestAnimationFrame=function(cb){return n++<90?r(cb):setTimeout(function(){r(cb)},120)}})()</script></body></html>
